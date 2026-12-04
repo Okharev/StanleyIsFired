@@ -177,6 +177,7 @@ GameObject:
   - component: {fileID: 2838911215549786226}
   - component: {fileID: 5254978970097017920}
   - component: {fileID: 8619420553368868842}
+  - component: {fileID: 7729802892121565959}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -302,3 +303,18 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &7729802892121565959
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8383031960131834019}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dabefe2f9137d9948aa4ae44eca04c6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraRotate
+  _player: {fileID: 5803277781707127935}
+  _sensibiltyX: 10
+  _sensibiltyY: 10
