@@ -1,4 +1,5 @@
 ﻿using UnityEngine;
+using UnityEngine.Events;
 
 namespace OfficeDestruction
 {
@@ -18,6 +19,8 @@ namespace OfficeDestruction
         private float _defaultLinearDamping;
         private float _defaultAngularDamping;
         private bool _defaultUseGravity;
+        
+        UnityEvent<GameObject> OnGrab;
 
         public bool CanBeGrabbed => _canBeGrabbed && _rb != null && !_rb.isKinematic;
         public Rigidbody Body => _rb;
@@ -45,6 +48,8 @@ namespace OfficeDestruction
             _rb.collisionDetectionMode = CollisionDetectionMode.ContinuousDynamic;
             _rb.linearDamping = 2.5f;
             _rb.angularDamping = 4f;
+
+            OnGrab?.Invoke(this.gameObject);
         }
 
         public void OnReleased(bool wasThrown, Vector3 throwImpulse)

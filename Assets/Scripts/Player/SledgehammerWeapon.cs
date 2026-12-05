@@ -1,4 +1,4 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using OfficeDestruction;
 using UnityEngine;
 
@@ -353,7 +353,7 @@ namespace Player
                 if (!_hitColliderIds.Add(colId)) continue;
 
                 Vector3 hitPoint = hit.point.sqrMagnitude > 1e-6f ? hit.point : col.ClosestPoint(currentHeadPos);
-                bool cleavedThrough = DeliverImpact(col, hitPoint, strikeDir * _remainingImpulse);
+                bool cleavedThrough = DeliverImpact(col, hitPoint, hit.normal, strikeDir * _remainingImpulse);
 
                 TriggerImpactFeedback(cleavedThrough, _remainingImpulse);
 
@@ -374,8 +374,16 @@ namespace Player
             return false;
         }
 
-        private bool DeliverImpact(Collider col, Vector3 hitPoint, Vector3 impulse)
+        private bool DeliverImpact(Collider col, Vector3 hitPoint, Vector3 hitNormal, Vector3 impulse)
         {
+            // 0. Generic IImpactReceiver (NPCs, FractureImpactAdapter, BreakablePartProxy, DebrisShardProxy, etc.)
+            if (col.TryGetComponent(out IImpactReceiver receiver) ||
+                (receiver = col.GetComponentInParent<IImpactReceiver>()) != null)
+            {
+                var payload = new ImpactPayload(hitPoint, hitNormal, impulse, transform.root.gameObject);
+                return receiver.ReceiveImpact(in payload).CleavedThrough;
+            }
+
             // 1. Compound destructible assembly part
             if (col.TryGetComponent(out BreakablePartProxy partProxy) && partProxy.Assembly != null)
             {
