@@ -5,6 +5,14 @@ using UnityEngine;
 
 namespace OfficeDestruction
 {
+    public enum PartBreakability : byte
+    {
+        BreakAndFracture = 0, // Default: can detach as intact chunk AND Voronoi-fracture
+        DetachOnly       = 1, // Can break off as an intact chunk, never Voronoi-fractures
+        FractureOnly     = 2, // Never detaches whole; only shatters (e.g. glass pane inside fixed frame)
+        Indestructible   = 3  // Never detaches or fractures (still transmits stress unless blocked)
+    }
+
     [Serializable]
     public struct PartNode
     {
@@ -12,6 +20,22 @@ namespace OfficeDestruction
         public MeshFilter MeshFilter;
         public MeshRenderer Renderer;
         public MaterialProfile Profile;
+
+        [Header("Destruction Rules")]
+        public PartBreakability Breakability;
+        [Tooltip("Prevents BFS structural stress from passing through this part to connected joints.")]
+        public bool BlockStressTransmission;
+        [Tooltip("Keeps the island containing this part on the root Rigidbody during island splits.")]
+        public bool IsAssemblyAnchor;
+
+        [Header("FBX Submesh Filtering")]
+        [Tooltip("When enabled, only the selected submeshes of this part's mesh are Voronoi-fracturable; unselected submeshes remain intact.")]
+        public bool UseSubmeshFilter;
+        [SubmeshMask("MeshFilter", "Renderer")]
+        public int FracturableSubmeshMask;
+
+        [HideInInspector]
+        public bool PartialFractureConsumed;
 
         [Header("Anisotropic Wood Strength & Grain")]
         public Vector3 StrongAxisLocal;
@@ -36,7 +60,6 @@ namespace OfficeDestruction
         public bool IsBroken;
     }
 
-// In CompoundPropAssembly.cs
     public sealed class BreakablePartProxy : MonoBehaviour, IImpactReceiver
     {
         public CompoundPropAssembly Assembly { get; private set; }
@@ -53,21 +76,39 @@ namespace OfficeDestruction
             if (Assembly == null)
                 return new ImpactResult(false, false, ImpactSurfaceType.GenericSolid);
 
-            Assembly.ApplyDirectHit(PartIndex, payload.Point, payload.Impulse);
-            bool broken = !gameObject.activeInHierarchy;
-            return new ImpactResult(cleavedThrough: broken, shattered: broken, ImpactSurfaceType.Wood);
+            bool brokenOrShattered = Assembly.ApplyDirectHit(
+                PartIndex,
+                payload.Point,
+                payload.Impulse,
+                impactor: null,
+                cause: BreakCause.DirectHit,
+                instigator: payload.Instigator);
+
+            return new ImpactResult(
+                cleavedThrough: brokenOrShattered,
+                shattered: brokenOrShattered,
+                Assembly.Surface);
         }
     }
 
-[RequireComponent(typeof(Rigidbody))]
-    public sealed class CompoundPropAssembly : MonoBehaviour
+    [RequireComponent(typeof(Rigidbody))]
+    public sealed class CompoundPropAssembly : MonoBehaviour, IBreakable
     {
+        [Header("Scoring / Economy")]
+        [SerializeField] private ImpactSurfaceType _surface = ImpactSurfaceType.Wood;
+        [SerializeField, Range(0f, 1f)]
+        [Tooltip("0 = award full DestructibleValue on the first broken/fractured part or sheared joint. >0 = require this fraction of initial breakable mass to be destroyed.")]
+        private float _scoreBreakThreshold = 0f;
+
+        [Header("Structure")]
         [SerializeField] private PartNode[] _nodes;
         [SerializeField] private StructuralEdge[] _edges;
         [SerializeField] private bool _debugLogImpacts = false;
 
         private Rigidbody _rb;
         private ulong _activeMask;
+        private float _initialBreakableMass;
+        private bool _isBroken;
         private Vector3 _preCollisionVel;
         private Vector3 _preCollisionAngVel;
 
@@ -81,6 +122,9 @@ namespace OfficeDestruction
         private static readonly ulong[] _adjBuffer = new ulong[64];
 
         public Rigidbody Body => _rb;
+        public ImpactSurfaceType Surface => _surface;
+        public bool IsBroken => _isBroken;
+        public event Action<BreakContext> OnBroken;
 
         private void Awake()
         {
@@ -105,6 +149,8 @@ namespace OfficeDestruction
             DebrisRingBuffer.EnsureExists();
 
             float totalMass = 0f;
+            float breakableMass = 0f;
+
             for (int i = 0; i < _nodes.Length; i++)
             {
                 ref PartNode node = ref _nodes[i];
@@ -115,15 +161,22 @@ namespace OfficeDestruction
                 }
 
                 _colliderIdToIndex[node.Collider.GetEntityId()] = i;
-                contactMgr.Register(node.Collider, ComputePreSolverCap(i));
+
+                if (TryComputePreSolverCap(i, out float cap))
+                    contactMgr.Register(node.Collider, cap);
+                else
+                    contactMgr.Unregister(node.Collider);
 
                 var proxy = node.Collider.GetComponent<BreakablePartProxy>();
                 if (proxy == null) proxy = node.Collider.gameObject.AddComponent<BreakablePartProxy>();
                 proxy.Bind(this, i);
 
                 totalMass += node.Mass;
+                if (node.Breakability != PartBreakability.Indestructible)
+                    breakableMass += node.Mass;
             }
 
+            _initialBreakableMass = breakableMass;
             _rb.mass = Mathf.Max(0.25f, totalMass);
             _rb.ResetCenterOfMass();
             _rb.ResetInertiaTensor();
@@ -150,14 +203,25 @@ namespace OfficeDestruction
             }
         }
 
-        public void ApplyDirectHit(
+        public bool ApplyDirectHit(
             int partIndex,
             Vector3 hitPoint,
             Vector3 incomingImpulse,
             FractureImpactor impactor = null,
-            BreakCause cause = BreakCause.DirectHit)
+            BreakCause cause = BreakCause.DirectHit,
+            GameObject instigator = null)
         {
-            ProcessImpact(partIndex, hitPoint, incomingImpulse, false, false, Vector3.up, 0f, impactor, cause);
+            return ProcessImpact(
+                partIndex,
+                hitPoint,
+                incomingImpulse,
+                fromPhysXCollision: false,
+                isStaticSurface: false,
+                surfaceNormal: Vector3.up,
+                staticClosingSpeed: 0f,
+                impactor: impactor,
+                cause: cause,
+                instigator: instigator);
         }
 
         private void OnCollisionEnter(Collision collision)
@@ -209,7 +273,8 @@ namespace OfficeDestruction
                 ProcessImpact(
                     hitPartIndex, avgPoint, avgNormal * totalImpactMag,
                     fromPhysXCollision: true, isStaticSurface: true, surfaceNormal: avgNormal,
-                    staticClosingSpeed: closingSpeed, impactor: null, BreakCause.PhysicsCollision);
+                    staticClosingSpeed: closingSpeed, impactor: null, BreakCause.PhysicsCollision,
+                    instigator: collision.gameObject);
                 return;
             }
 
@@ -246,13 +311,18 @@ namespace OfficeDestruction
             Vector3 impactDir = relVel.sqrMagnitude > 1e-4f ? relVel.normalized : avgNormal;
             if (Vector3.Dot(impactDir, avgNormal) < 0f) impactDir = avgNormal;
 
+            GameObject collisionInstigator = impactor != null
+                ? impactor.gameObject
+                : (collision.rigidbody != null ? collision.rigidbody.gameObject : collision.gameObject);
+
             ProcessImpact(
                 hitPartIndex, avgPoint, impactDir * dynImpactMag,
                 fromPhysXCollision: true, isStaticSurface: false, surfaceNormal: avgNormal,
-                staticClosingSpeed: 0f, impactor: impactor, BreakCause.PhysicsCollision);
+                staticClosingSpeed: 0f, impactor: impactor, BreakCause.PhysicsCollision,
+                instigator: collisionInstigator);
         }
 
-        private void ProcessImpact(
+        private bool ProcessImpact(
             int partIndex,
             Vector3 hitPoint,
             Vector3 incomingImpulse,
@@ -261,38 +331,41 @@ namespace OfficeDestruction
             Vector3 surfaceNormal,
             float staticClosingSpeed,
             FractureImpactor impactor,
-            BreakCause cause)
+            BreakCause cause,
+            GameObject instigator)
         {
-            if ((uint)partIndex >= (uint)_nodes.Length) return;
-            if ((_activeMask & (1UL << partIndex)) == 0UL) return;
+            if ((uint)partIndex >= (uint)_nodes.Length) return false;
+            if ((_activeMask & (1UL << partIndex)) == 0UL) return false;
 
             float impulseMag = incomingImpulse.magnitude;
-            if (impulseMag < 0.25f) return;
+            if (impulseMag < 0.25f) return false;
 
             Vector3 hitDir = incomingImpulse / impulseMag;
             ref PartNode node = ref _nodes[partIndex];
-            if (node.Profile == null) return;
+            if (node.Profile == null) return false;
 
-            // Bending/snap resists strongly along the grain; crushing/shattering only scales moderately (35%)
             float axialMult = ComputeAxialMult(in node, hitDir);
             float shatterAxialMult = Mathf.Lerp(1f, axialMult, 0.35f);
 
             float effBreak = node.BreakImpulseThreshold * axialMult;
             float effShatter = node.ShatterImpulseThreshold * shatterAxialMult;
 
-            node.Durability -= impulseMag;
+            bool canDetach = CanNodeDetach(in node);
+            bool canVoronoi = CanNodeVoronoiFracture(in node);
 
-            bool shouldShatter = node.Profile.AllowVoronoiShatter &&
+            if (canDetach || canVoronoi)
+                node.Durability -= impulseMag;
+
+            bool shouldShatter = canVoronoi &&
                                  (impulseMag >= effShatter || (node.Durability <= 0f && impulseMag >= effShatter * 0.55f));
-            bool shouldBreakPart = shouldShatter || node.Durability <= 0f || impulseMag >= effBreak;
+            bool shouldBreakPart = shouldShatter || (canDetach && (node.Durability <= 0f || impulseMag >= effBreak));
 
             if (_debugLogImpacts)
             {
                 Debug.Log(
-                    $"[CompoundProp] '{node.Collider.name}' hit={impulseMag:F1} N*s | " +
+                    $"[CompoundProp] '{node.Collider.name}' mode={node.Breakability} hit={impulseMag:F1} N*s | " +
                     $"effBreak={effBreak:F1}, effShatter={effShatter:F1}, dur={node.Durability:F1} | " +
-                    $"break={shouldBreakPart}, shatter={shouldShatter} | " +
-                    $"readable={node.MeshFilter != null && node.MeshFilter.sharedMesh != null && node.MeshFilter.sharedMesh.isReadable}",
+                    $"break={shouldBreakPart}, shatter={shouldShatter}, submeshFilter={node.UseSubmeshFilter}",
                     node.Collider);
             }
 
@@ -312,17 +385,24 @@ namespace OfficeDestruction
                     : (incomingImpulse - parentImpulse) * (1f - node.Profile.FractureDamping);
 
                 float overflow = Mathf.Min(Mathf.Max(0f, impulseMag - refThreshold * 0.35f), refThreshold * 1.5f);
-                if (overflow > 1.5f)
+                if (!node.BlockStressTransmission && overflow > 1.5f)
                     PropagateStress(partIndex, hitPoint, hitDir, overflow);
 
-                SeverEdgesForPart(partIndex);
                 float intensity = Mathf.InverseLerp(refThreshold * 0.7f, Mathf.Max(refThreshold + 2f, effShatter * 1.6f), impulseMag);
-                EjectPart(partIndex, hitPoint, partImpulse, shouldShatter, intensity, fromPhysXCollision, isStaticSurface, surfaceNormal, cause);
 
-                Vector3 islandScatter = isStaticSurface
-                    ? surfaceNormal * (staticClosingSpeed * 0.35f)
-                    : hitDir * (impulseMag * 0.15f);
-                ResolveConnectedIslands(hitPoint, islandScatter, fromPhysXCollision);
+                bool handledAsPartialSubmesh = shouldShatter && TryShatterPartialSubmesh(
+                    partIndex, hitPoint, partImpulse, intensity, fromPhysXCollision, isStaticSurface, surfaceNormal, cause);
+
+                if (!handledAsPartialSubmesh)
+                {
+                    SeverEdgesForPart(partIndex);
+                    EjectPart(partIndex, hitPoint, partImpulse, shouldShatter, intensity, fromPhysXCollision, isStaticSurface, surfaceNormal, cause);
+
+                    Vector3 islandScatter = isStaticSurface
+                        ? surfaceNormal * (staticClosingSpeed * 0.35f)
+                        : hitDir * (impulseMag * 0.15f);
+                    ResolveConnectedIslands(hitPoint, islandScatter, fromPhysXCollision);
+                }
 
                 if (!fromPhysXCollision && _activeMask != 0UL)
                     _rb.AddForceAtPosition(parentImpulse, socketWorld, ForceMode.Impulse);
@@ -335,12 +415,13 @@ namespace OfficeDestruction
             }
             else
             {
-                // Apply matching directional resistance to joints so angled hits don't bypass shattering
                 bool severedJoint = TryShearConnectedEdges(partIndex, impulseMag, shatterAxialMult);
-                if (!isStaticSurface && impulseMag > 3.0f)
-                    PropagateStress(partIndex, hitPoint, hitDir, Mathf.Min(impulseMag * 0.50f, effBreak));
+                bool stressBrokeSomething = false;
 
-                if (severedJoint)
+                if (!node.BlockStressTransmission && !isStaticSurface && impulseMag > 3.0f)
+                    stressBrokeSomething = PropagateStress(partIndex, hitPoint, hitDir, Mathf.Min(impulseMag * 0.50f, effBreak));
+
+                if (severedJoint || stressBrokeSomething)
                 {
                     anyStructuralChange = true;
                     ResolveConnectedIslands(hitPoint, hitDir * (impulseMag * 0.15f), fromPhysXCollision);
@@ -350,12 +431,45 @@ namespace OfficeDestruction
                     _rb.AddForceAtPosition(incomingImpulse, hitPoint, ForceMode.Impulse);
             }
 
-            if (anyStructuralChange && _activeMask != 0UL)
-                RecalculateMassAndInertia();
+            if (anyStructuralChange)
+            {
+                TryReportAssemblyBroken(hitPoint, instigator);
+
+                if (_activeMask != 0UL)
+                    RecalculateMassAndInertia();
+            }
+
+            return anyStructuralChange;
         }
 
-        private void PropagateStress(int originIndex, Vector3 hitPoint, Vector3 hitDir, float initialEnergy)
+        private void TryReportAssemblyBroken(Vector3 worldPoint, GameObject instigator)
         {
+            if (_isBroken) return;
+
+            if (_scoreBreakThreshold > 0f && _initialBreakableMass > 1e-4f && _activeMask != 0UL)
+            {
+                float remainingBreakableMass = 0f;
+                ulong tmp = _activeMask;
+                while (tmp != 0UL)
+                {
+                    int idx = TrailingZeroCount(tmp);
+                    tmp &= tmp - 1UL;
+                    if (_nodes[idx].Breakability != PartBreakability.Indestructible)
+                        remainingBreakableMass += _nodes[idx].Mass;
+                }
+
+                float brokenRatio = 1f - (remainingBreakableMass / _initialBreakableMass);
+                if (brokenRatio < _scoreBreakThreshold)
+                    return;
+            }
+
+            _isBroken = true;
+            OnBroken?.Invoke(new BreakContext(worldPoint, BreakReason.Fractured, _surface, instigator));
+        }
+
+        private bool PropagateStress(int originIndex, Vector3 hitPoint, Vector3 hitDir, float initialEnergy)
+        {
+            bool anyChange = false;
             int head = 0, tail = 0;
             ulong visited = 1UL << originIndex;
 
@@ -371,7 +485,11 @@ namespace OfficeDestruction
                 if ((_activeMask & bit) == 0UL || (visited & bit) != 0UL) continue;
 
                 float transmitted = initialEnergy * edge.StressTransfer;
-                if (transmitted >= edge.JointStrength) edge.IsBroken = true;
+                if (transmitted >= edge.JointStrength)
+                {
+                    edge.IsBroken = true;
+                    anyChange = true;
+                }
 
                 if (transmitted > 1.5f)
                 {
@@ -396,15 +514,22 @@ namespace OfficeDestruction
                 float effBreak = node.BreakImpulseThreshold * axialMult;
                 float effShatter = node.ShatterImpulseThreshold * Mathf.Lerp(1f, axialMult, 0.35f);
 
-                node.Durability -= energy;
-                if (node.Durability <= 0f || energy >= effBreak || energy >= effShatter)
-                {
-                    bool shatter = node.Profile.AllowVoronoiShatter &&
-                                   (energy >= effShatter || (node.Durability <= 0f && energy >= effShatter * 0.55f));
-                    float intensity = Mathf.InverseLerp(effBreak * 0.7f, Mathf.Max(effBreak + 2f, effShatter * 1.5f), energy);
-                    Vector3 residual = hitDir * (energy * (1f - node.Profile.FractureDamping));
+                bool canDetach = CanNodeDetach(in node);
+                bool canVoronoi = CanNodeVoronoiFracture(in node);
 
-                    float nextEnergyBase = Mathf.Max(0f, energy - Mathf.Min(effBreak, effShatter) * 0.45f);
+                if (canDetach || canVoronoi)
+                    node.Durability -= energy;
+
+                bool shatter = canVoronoi &&
+                               (energy >= effShatter || (node.Durability <= 0f && energy >= effShatter * 0.55f));
+                bool breaks = shatter || (canDetach && (node.Durability <= 0f || energy >= effBreak));
+
+                if (!node.BlockStressTransmission)
+                {
+                    float nextEnergyBase = breaks
+                        ? Mathf.Max(0f, energy - Mathf.Min(effBreak, effShatter) * 0.45f)
+                        : energy * 0.65f;
+
                     if (nextEnergyBase > 1.5f)
                     {
                         for (int e = 0; e < _edges.Length; e++)
@@ -419,6 +544,11 @@ namespace OfficeDestruction
                             if ((_activeMask & bit) == 0UL || (visited & bit) != 0UL) continue;
 
                             float hopEnergy = nextEnergyBase * edge.StressTransfer;
+                            if (hopEnergy >= edge.JointStrength)
+                            {
+                                edge.IsBroken = true;
+                                anyChange = true;
+                            }
                             if (hopEnergy > 1.5f)
                             {
                                 visited |= bit;
@@ -428,11 +558,91 @@ namespace OfficeDestruction
                             }
                         }
                     }
+                }
 
-                    SeverEdgesForPart(idx);
-                    EjectPart(idx, hitPoint, residual, shatter, intensity, false, false, Vector3.up, BreakCause.StressPropagation);
+                if (breaks)
+                {
+                    anyChange = true;
+                    float intensity = Mathf.InverseLerp(effBreak * 0.7f, Mathf.Max(effBreak + 2f, effShatter * 1.5f), energy);
+                    Vector3 residual = hitDir * (energy * (1f - node.Profile.FractureDamping));
+
+                    bool handledPartial = shatter && TryShatterPartialSubmesh(
+                        idx, hitPoint, residual, intensity, false, false, Vector3.up, BreakCause.StressPropagation);
+
+                    if (!handledPartial)
+                    {
+                        SeverEdgesForPart(idx);
+                        EjectPart(idx, hitPoint, residual, shatter, intensity, false, false, Vector3.up, BreakCause.StressPropagation);
+                    }
                 }
             }
+
+            return anyChange;
+        }
+
+        private bool TryShatterPartialSubmesh(
+            int partIndex,
+            Vector3 hitPoint,
+            Vector3 partImpulse,
+            float shatterIntensity,
+            bool fromPhysXCollision,
+            bool isStaticSurface,
+            Vector3 surfaceNormal,
+            BreakCause cause)
+        {
+            ref PartNode node = ref _nodes[partIndex];
+            if (!node.UseSubmeshFilter || node.PartialFractureConsumed)
+                return false;
+            if (node.MeshFilter == null || node.MeshFilter.sharedMesh == null || node.Renderer == null)
+                return false;
+
+            PartitionedMeshResult partition = SubmeshFracturePartitioner.GetOrBuild(
+                node.MeshFilter.sharedMesh,
+                node.Renderer.sharedMaterials,
+                node.FracturableSubmeshMask);
+
+            if (!partition.IsPartialSplit)
+                return false;
+
+            Vector3 center = node.Collider.bounds.center;
+            ComputeInheritedVelocities(center, fromPhysXCollision, isStaticSurface, surfaceNormal, node.Profile,
+                out Vector3 inheritedVel, out Vector3 inheritedAngVel);
+
+            float fracturableMass = Mathf.Max(0.05f, node.Mass * Mathf.Clamp(partition.FracturableAreaRatio, 0.05f, 0.95f));
+            bool queued = DebrisRingBuffer.EnsureExists().EnqueueVoronoiFracture(
+                node.Collider.transform,
+                partition.FracturableMesh,
+                partition.FracturableMaterials,
+                node.Collider.center,
+                node.Collider.size,
+                fracturableMass,
+                node.StrongAxisLocal,
+                inheritedVel,
+                inheritedAngVel,
+                hitPoint,
+                partImpulse,
+                Mathf.Clamp01(shatterIntensity),
+                node.MaxShardOverride,
+                generation: 1,
+                node.Profile);
+
+            // Swap this live part to the intact remainder without removing it from the assembly
+            node.MeshFilter.sharedMesh = partition.IntactMesh;
+            node.Renderer.sharedMaterials = partition.IntactMaterials;
+            node.PartialFractureConsumed = true;
+            node.Mass = Mathf.Max(0.05f, node.Mass - fracturableMass);
+            node.Durability = node.BreakImpulseThreshold;
+
+            if (BreakableContactManager.TryGetInstance(out var contactMgr))
+            {
+                if (TryComputePreSolverCap(partIndex, out float newCap))
+                    contactMgr.Register(node.Collider, newCap);
+                else
+                    contactMgr.Unregister(node.Collider);
+            }
+
+            DestructionEvents.RaisePartBroken(new PartBrokenSignal(center, partImpulse, queued, cause));
+            return true;
         }
 
         private void EjectPart(
@@ -450,22 +660,8 @@ namespace OfficeDestruction
             ref PartNode node = ref _nodes[partIndex];
 
             Vector3 center = node.Collider.bounds.center;
-            Vector3 inheritedVel = fromPhysXCollision
-                ? _preCollisionVel + Vector3.Cross(_preCollisionAngVel, center - _rb.worldCenterOfMass)
-                : _rb.GetPointVelocity(center);
-            Vector3 inheritedAngVel = fromPhysXCollision ? _preCollisionAngVel : _rb.angularVelocity;
-
-            if (isStaticSurface)
-            {
-                float vn = Vector3.Dot(inheritedVel, surfaceNormal);
-                if (vn < 0f)
-                {
-                    Vector3 normalComp = surfaceNormal * vn;
-                    Vector3 tangentComp = inheritedVel - normalComp;
-                    inheritedVel = tangentComp * 0.72f - normalComp * node.Profile.StaticBounceRatio;
-                }
-                inheritedAngVel *= 0.65f;
-            }
+            ComputeInheritedVelocities(center, fromPhysXCollision, isStaticSurface, surfaceNormal, node.Profile,
+                out Vector3 inheritedVel, out Vector3 inheritedAngVel);
 
             if (BreakableContactManager.TryGetInstance(out var contactMgr))
                 contactMgr.Unregister(node.Collider);
@@ -476,29 +672,50 @@ namespace OfficeDestruction
             var pool = DebrisRingBuffer.EnsureExists();
             bool didShatter = false;
 
-            if (shatterVoronoi && node.MeshFilter != null && node.MeshFilter.sharedMesh != null)
+            if (shatterVoronoi && CanNodeVoronoiFracture(in node) && node.MeshFilter != null && node.MeshFilter.sharedMesh != null)
             {
-                didShatter = pool.EnqueueVoronoiFracture(
-                    node.Collider.transform,
-                    node.MeshFilter.sharedMesh,
-                    node.Renderer.sharedMaterials,
-                    node.Collider.center,
-                    node.Collider.size,
-                    node.Mass,
-                    node.StrongAxisLocal,
-                    inheritedVel,
-                    inheritedAngVel,
-                    hitPoint,
-                    partImpulse,
-                    Mathf.Clamp01(shatterIntensity),
-                    node.MaxShardOverride,
-                    generation: 1,
-                    node.Profile);
+                Mesh meshToSlice = node.MeshFilter.sharedMesh;
+                Material[] matsToSlice = node.Renderer.sharedMaterials;
+
+                if (node.UseSubmeshFilter)
+                {
+                    PartitionedMeshResult partition = SubmeshFracturePartitioner.GetOrBuild(
+                        meshToSlice, matsToSlice, node.FracturableSubmeshMask);
+                    meshToSlice = partition.FracturableMesh;
+                    matsToSlice = partition.FracturableMaterials;
+                }
+
+                if (meshToSlice != null)
+                {
+                    didShatter = pool.EnqueueVoronoiFracture(
+                        node.Collider.transform,
+                        meshToSlice,
+                        matsToSlice,
+                        node.Collider.center,
+                        node.Collider.size,
+                        node.Mass,
+                        node.StrongAxisLocal,
+                        inheritedVel,
+                        inheritedAngVel,
+                        hitPoint,
+                        partImpulse,
+                        Mathf.Clamp01(shatterIntensity),
+                        node.MaxShardOverride,
+                        generation: 1,
+                        node.Profile);
+                }
             }
 
             if (!didShatter)
             {
+                bool disableSecondaryBreak = node.Breakability == PartBreakability.DetachOnly ||
+                                             node.Breakability == PartBreakability.Indestructible ||
+                                             node.PartialFractureConsumed ||
+                                             node.UseSubmeshFilter;
+
+                byte spawnGeneration = disableSecondaryBreak ? byte.MaxValue : (byte)0;
                 Transform tr = node.Collider.transform;
+
                 pool.SpawnIntactChunk(
                     tr.position,
                     tr.rotation,
@@ -512,7 +729,7 @@ namespace OfficeDestruction
                     Mathf.Max(node.Durability, node.ShatterImpulseThreshold * 0.65f),
                     node.ShatterImpulseThreshold * 0.85f,
                     node.MaxShardOverride,
-                    generation: 0,
+                    generation: spawnGeneration,
                     inheritedVel,
                     inheritedAngVel,
                     hitPoint,
@@ -521,6 +738,33 @@ namespace OfficeDestruction
             }
 
             DestructionEvents.RaisePartBroken(new PartBrokenSignal(center, partImpulse, didShatter, cause));
+        }
+
+        private void ComputeInheritedVelocities(
+            Vector3 worldPoint,
+            bool fromPhysXCollision,
+            bool isStaticSurface,
+            Vector3 surfaceNormal,
+            MaterialProfile profile,
+            out Vector3 inheritedVel,
+            out Vector3 inheritedAngVel)
+        {
+            inheritedVel = fromPhysXCollision
+                ? _preCollisionVel + Vector3.Cross(_preCollisionAngVel, worldPoint - _rb.worldCenterOfMass)
+                : _rb.GetPointVelocity(worldPoint);
+            inheritedAngVel = fromPhysXCollision ? _preCollisionAngVel : _rb.angularVelocity;
+
+            if (isStaticSurface)
+            {
+                float vn = Vector3.Dot(inheritedVel, surfaceNormal);
+                if (vn < 0f)
+                {
+                    Vector3 normalComp = surfaceNormal * vn;
+                    Vector3 tangentComp = inheritedVel - normalComp;
+                    inheritedVel = tangentComp * 0.72f - normalComp * profile.StaticBounceRatio;
+                }
+                inheritedAngVel *= 0.65f;
+            }
         }
 
         private void ResolveConnectedIslands(Vector3 origin, Vector3 residualImpulse, bool fromPhysXCollision)
@@ -546,8 +790,9 @@ namespace OfficeDestruction
 
             ulong unvisited = _activeMask;
             int islandCount = 0;
-            int heaviestIsland = 0;
-            float heaviestMass = -1f;
+            int retainedIsland = 0;
+            bool retainedHasAnchor = false;
+            float retainedMass = -1f;
 
             while (unvisited != 0UL)
             {
@@ -572,20 +817,26 @@ namespace OfficeDestruction
                 unvisited &= ~island;
 
                 float mass = 0f;
+                bool hasAnchor = false;
                 ulong mTmp = island;
                 while (mTmp != 0UL)
                 {
                     int idx = TrailingZeroCount(mTmp);
                     mTmp &= mTmp - 1UL;
                     mass += _nodes[idx].Mass;
+                    if (_nodes[idx].IsAssemblyAnchor) hasAnchor = true;
                 }
 
                 _islandMasks[islandCount] = island;
                 _islandMasses[islandCount] = mass;
-                if (mass > heaviestMass)
+
+                bool beatsCurrent = (hasAnchor && !retainedHasAnchor) ||
+                                    (hasAnchor == retainedHasAnchor && mass > retainedMass);
+                if (beatsCurrent)
                 {
-                    heaviestMass = mass;
-                    heaviestIsland = islandCount;
+                    retainedHasAnchor = hasAnchor;
+                    retainedMass = mass;
+                    retainedIsland = islandCount;
                 }
                 islandCount++;
             }
@@ -594,7 +845,7 @@ namespace OfficeDestruction
 
             for (int k = 0; k < islandCount; k++)
             {
-                if (k == heaviestIsland) continue;
+                if (k == retainedIsland) continue;
 
                 ulong mask = _islandMasks[k];
                 int partCount = PopCount(mask);
@@ -639,7 +890,9 @@ namespace OfficeDestruction
             splitRb.collisionDetectionMode = _rb.collisionDetectionMode;
 
             var splitAssembly = splitObj.AddComponent<CompoundPropAssembly>();
+            splitAssembly._surface = _surface;
             splitAssembly._debugLogImpacts = _debugLogImpacts;
+            splitAssembly._isBroken = true; // Never re-score split sub-assemblies
 
             Span<int> oldToNew = stackalloc int[64];
             oldToNew.Fill(-1);
@@ -729,6 +982,26 @@ namespace OfficeDestruction
             }
         }
 
+        private static bool CanNodeDetach(in PartNode node)
+        {
+            return node.Breakability == PartBreakability.BreakAndFracture ||
+                   node.Breakability == PartBreakability.DetachOnly;
+        }
+
+        private static bool CanNodeVoronoiFracture(in PartNode node)
+        {
+            if (node.Profile == null || !node.Profile.AllowVoronoiShatter)
+                return false;
+            if (node.PartialFractureConsumed)
+                return false;
+            if (node.Breakability != PartBreakability.BreakAndFracture &&
+                node.Breakability != PartBreakability.FractureOnly)
+                return false;
+            if (node.UseSubmeshFilter && node.FracturableSubmeshMask == 0)
+                return false;
+            return true;
+        }
+
         private static float ComputeAxialMult(in PartNode node, Vector3 hitDir)
         {
             if (node.AxialStrengthMult <= 1f || node.StrongAxisLocal.sqrMagnitude < 1e-4f)
@@ -754,16 +1027,28 @@ namespace OfficeDestruction
             return count > 0 ? sum / count : fallback;
         }
 
-        private float ComputePreSolverCap(int partIndex)
+        private bool TryComputePreSolverCap(int partIndex, out float cap)
         {
-            float minCap = Mathf.Min(_nodes[partIndex].BreakImpulseThreshold, _nodes[partIndex].ShatterImpulseThreshold);
+            ref readonly PartNode node = ref _nodes[partIndex];
+            cap = float.PositiveInfinity;
+
+            if (CanNodeDetach(in node))
+                cap = Mathf.Min(cap, node.BreakImpulseThreshold);
+            if (CanNodeVoronoiFracture(in node))
+                cap = Mathf.Min(cap, node.ShatterImpulseThreshold);
+
             for (int e = 0; e < _edges.Length; e++)
             {
                 if (_edges[e].IsBroken) continue;
                 if (_edges[e].NodeA == partIndex || _edges[e].NodeB == partIndex)
-                    minCap = Mathf.Min(minCap, _edges[e].JointStrength);
+                    cap = Mathf.Min(cap, _edges[e].JointStrength);
             }
-            return Mathf.Max(0.5f, minCap);
+
+            if (float.IsPositiveInfinity(cap))
+                return false;
+
+            cap = Mathf.Max(0.5f, cap);
+            return true;
         }
 
         private void RecalculateMassAndInertia()
@@ -802,5 +1087,4 @@ namespace OfficeDestruction
             return count;
         }
     }
-
 }

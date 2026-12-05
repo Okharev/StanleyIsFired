@@ -99,79 +99,76 @@ PrefabInstance:
       addedObject: {fileID: 2769175633071309826}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 7476842802521387108}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 2353233708335392636}
     - targetCorrespondingSourceObject: {fileID: -2273902915279794873, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1931014564978923905}
+      addedObject: {fileID: 5582739797798692457}
     - targetCorrespondingSourceObject: {fileID: 4490680429319748464, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 7454460919444316246}
+      addedObject: {fileID: 2292203142436600808}
     - targetCorrespondingSourceObject: {fileID: -4951415434784773869, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1119911236283095476}
+      addedObject: {fileID: 796575636388804404}
     - targetCorrespondingSourceObject: {fileID: 1706394233977863100, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 113302933309757470}
+      addedObject: {fileID: 4636326894156599719}
     - targetCorrespondingSourceObject: {fileID: 1396257245166005637, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 4137212821760440644}
+      addedObject: {fileID: 1095741390987074296}
     - targetCorrespondingSourceObject: {fileID: 8425334999742199422, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 3205709515277154984}
+      addedObject: {fileID: 3135746496095081069}
     - targetCorrespondingSourceObject: {fileID: -3310580972251299165, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 2632236456232069649}
+      addedObject: {fileID: 3181374287953846697}
     - targetCorrespondingSourceObject: {fileID: -2675984794524753229, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1225573859932937756}
+      addedObject: {fileID: 2541955347805767636}
     - targetCorrespondingSourceObject: {fileID: -1374370513243848400, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 4609945062965849680}
+      addedObject: {fileID: 6663316145660328244}
     - targetCorrespondingSourceObject: {fileID: 4450908951402061483, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 4161784375587661708}
+      addedObject: {fileID: 383092217990173582}
     - targetCorrespondingSourceObject: {fileID: 429340125561778761, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1954623214104006127}
+      addedObject: {fileID: 3148836407703095964}
     - targetCorrespondingSourceObject: {fileID: 431033310057569065, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 4509540725566507836}
+      addedObject: {fileID: 2128820988702965365}
     - targetCorrespondingSourceObject: {fileID: 8686959662456251666, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 3246419301623148764}
+      addedObject: {fileID: 4203844589176001181}
     - targetCorrespondingSourceObject: {fileID: -6028312799891753758, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 567558753254564102}
+      addedObject: {fileID: 4701174385292642806}
     - targetCorrespondingSourceObject: {fileID: -6822582045128078898, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1577278138764620460}
+      addedObject: {fileID: 913854969683283250}
     - targetCorrespondingSourceObject: {fileID: -8201805940848696598, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 4617826342633269058}
+      addedObject: {fileID: 7118148097469140845}
     - targetCorrespondingSourceObject: {fileID: -4342792540296878986, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 3027155912305443133}
+      addedObject: {fileID: 5890739713270304920}
     - targetCorrespondingSourceObject: {fileID: 3531504196433366752, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 7984715924270330040}
+      addedObject: {fileID: 3369558103967076268}
     - targetCorrespondingSourceObject: {fileID: 2128679465704939112, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 3803227405090947552}
+      addedObject: {fileID: 9046125094960534113}
     - targetCorrespondingSourceObject: {fileID: -3240943859759636219, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 2730965829526830727}
+      addedObject: {fileID: 6391213047379443890}
     - targetCorrespondingSourceObject: {fileID: 2350796882207114007, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 7555205472220611235}
+      addedObject: {fileID: 2528638683406419173}
     - targetCorrespondingSourceObject: {fileID: -8517449632600380767, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 2236772268927144167}
+      addedObject: {fileID: 8108973727536083799}
     - targetCorrespondingSourceObject: {fileID: -2512098774703816128, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 3997053069430470592}
+      addedObject: {fileID: 5039584146136805411}
     - targetCorrespondingSourceObject: {fileID: -9070748969904699067, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1507832977934078856}
@@ -191,11 +188,6 @@ MeshRenderer:
   m_CorrespondingSourceObject: {fileID: 2216058597461641885, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!23 &328392188317852368 stripped
-MeshRenderer:
-  m_CorrespondingSourceObject: {fileID: -7036853314095076580, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
-  m_PrefabInstance: {fileID: 1933941743932656076}
-  m_PrefabAsset: {fileID: 0}
 --- !u!23 &345823746749323705 stripped
 MeshRenderer:
   m_CorrespondingSourceObject: {fileID: 2169082559852744821, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
@@ -206,7 +198,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 2128679465704939112, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &3803227405090947552
+--- !u!65 &9046125094960534113
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -237,7 +229,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1396257245166005637, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &4137212821760440644
+--- !u!65 &1095741390987074296
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -263,7 +255,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1706394233977863100, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &113302933309757470
+--- !u!65 &4636326894156599719
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -299,7 +291,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: -8517449632600380767, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &2236772268927144167
+--- !u!65 &8108973727536083799
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -325,7 +317,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: -8201805940848696598, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &4617826342633269058
+--- !u!65 &7118148097469140845
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -416,27 +408,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.PhysicsGrabbable
   _profile: {fileID: 11400000, guid: 38cd96c65b383d14da0e27199cb77f32, type: 2}
   _canBeGrabbed: 1
---- !u!65 &7476842802521387108
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1591974179478631581}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 0.95543677, y: 1.1476533, z: 1}
-  m_Center: {x: -0.0017139614, y: 0.5708785, z: 0}
 --- !u!114 &2353233708335392636
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -450,1884 +421,1943 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.CompoundPropAssembly
   _nodes:
-  - Collider: {fileID: 1931014564978923905}
-    MeshFilter: {fileID: 5635996861066387471}
-    Renderer: {fileID: 328392188317852368}
-    Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
-    StrongAxisLocal: {x: 0, y: 1, z: 0}
-    AxialStrengthMult: 2
-    Durability: 32
-    BreakImpulseThreshold: 23
-    ShatterImpulseThreshold: 21
-    Mass: 0.25
-    MaxShardOverride: 14
-  - Collider: {fileID: 7454460919444316246}
-    MeshFilter: {fileID: 5693462690009286418}
-    Renderer: {fileID: 5043199554931644344}
-    Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
-    StrongAxisLocal: {x: 0, y: 1, z: 0}
-    AxialStrengthMult: 2
-    Durability: 50
-    BreakImpulseThreshold: 36
-    ShatterImpulseThreshold: 33
-    Mass: 0.45016465
-    MaxShardOverride: 14
-  - Collider: {fileID: 1119911236283095476}
-    MeshFilter: {fileID: 5948909362095510490}
-    Renderer: {fileID: 2016052405903301166}
-    Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
-    StrongAxisLocal: {x: 0, y: 1, z: 0}
-    AxialStrengthMult: 2
-    Durability: 51
-    BreakImpulseThreshold: 36
-    ShatterImpulseThreshold: 33
-    Mass: 0.51827013
-    MaxShardOverride: 14
-  - Collider: {fileID: 113302933309757470}
-    MeshFilter: {fileID: 4152140977209634681}
-    Renderer: {fileID: 4328571601521341483}
-    Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
-    StrongAxisLocal: {x: 0, y: 1, z: 0}
-    AxialStrengthMult: 2
-    Durability: 32
-    BreakImpulseThreshold: 23
-    ShatterImpulseThreshold: 21
-    Mass: 0.25
-    MaxShardOverride: 14
-  - Collider: {fileID: 4137212821760440644}
-    MeshFilter: {fileID: 5148145535119119238}
-    Renderer: {fileID: 9007883736502738558}
-    Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
-    StrongAxisLocal: {x: 0, y: 1, z: 0}
-    AxialStrengthMult: 2
-    Durability: 48
-    BreakImpulseThreshold: 34
-    ShatterImpulseThreshold: 32
-    Mass: 0.4676415
-    MaxShardOverride: 14
-  - Collider: {fileID: 3205709515277154984}
+  - Collider: {fileID: 3135746496095081069}
     MeshFilter: {fileID: 4868623210656455480}
     Renderer: {fileID: 1553002028035069985}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 2
     Durability: 41
     BreakImpulseThreshold: 29
     ShatterImpulseThreshold: 27
-    Mass: 0.3389864
+    Mass: 1.5254388
     MaxShardOverride: 14
-  - Collider: {fileID: 2632236456232069649}
+  - Collider: {fileID: 3181374287953846697}
     MeshFilter: {fileID: 641251808690071381}
     Renderer: {fileID: 2405331929819710648}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 2
     Durability: 50
     BreakImpulseThreshold: 36
     ShatterImpulseThreshold: 33
-    Mass: 0.48581812
+    Mass: 2.1861815
     MaxShardOverride: 14
-  - Collider: {fileID: 1225573859932937756}
+  - Collider: {fileID: 2541955347805767636}
     MeshFilter: {fileID: 1338999558565630508}
     Renderer: {fileID: 5040830221493845745}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 2
     Durability: 34
     BreakImpulseThreshold: 24
     ShatterImpulseThreshold: 22
-    Mass: 0.27442676
+    Mass: 1.2349204
     MaxShardOverride: 14
-  - Collider: {fileID: 4609945062965849680}
+  - Collider: {fileID: 6663316145660328244}
     MeshFilter: {fileID: 8185260993499848469}
     Renderer: {fileID: 7207307369284326032}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 3.2
     Durability: 38
     BreakImpulseThreshold: 17
     ShatterImpulseThreshold: 34
-    Mass: 0.33741248
+    Mass: 1.5183562
     MaxShardOverride: 8
-  - Collider: {fileID: 4161784375587661708}
+  - Collider: {fileID: 383092217990173582}
     MeshFilter: {fileID: 7616237641250317510}
     Renderer: {fileID: 3469622346653983581}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 0, z: 1}
     AxialStrengthMult: 2
     Durability: 27
     BreakImpulseThreshold: 19
     ShatterImpulseThreshold: 18
-    Mass: 0.25
+    Mass: 0.63696635
     MaxShardOverride: 14
-  - Collider: {fileID: 1954623214104006127}
+  - Collider: {fileID: 3148836407703095964}
     MeshFilter: {fileID: 8426019886518826783}
     Renderer: {fileID: 8569865861055340764}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 0, z: 1}
     AxialStrengthMult: 2
     Durability: 49
     BreakImpulseThreshold: 35
     ShatterImpulseThreshold: 32
-    Mass: 0.39980397
+    Mass: 1.7991178
     MaxShardOverride: 14
-  - Collider: {fileID: 4509540725566507836}
+  - Collider: {fileID: 2128820988702965365}
     MeshFilter: {fileID: 5057816260112698409}
     Renderer: {fileID: 5539298533529740069}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 1, y: 0, z: 0}
     AxialStrengthMult: 2
     Durability: 27
     BreakImpulseThreshold: 19
     ShatterImpulseThreshold: 18
-    Mass: 0.25
+    Mass: 0.6454935
     MaxShardOverride: 14
-  - Collider: {fileID: 3246419301623148764}
+  - Collider: {fileID: 4203844589176001181}
     MeshFilter: {fileID: 7211368098789424819}
     Renderer: {fileID: 141199325169798977}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 0, z: 1}
     AxialStrengthMult: 2
     Durability: 54
     BreakImpulseThreshold: 39
     ShatterImpulseThreshold: 36
-    Mass: 0.43775225
+    Mass: 1.9698851
     MaxShardOverride: 14
-  - Collider: {fileID: 567558753254564102}
+  - Collider: {fileID: 4701174385292642806}
     MeshFilter: {fileID: 5995951300715842213}
     Renderer: {fileID: 345823746749323705}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 1, y: 0, z: 0}
     AxialStrengthMult: 2
     Durability: 52
     BreakImpulseThreshold: 37
     ShatterImpulseThreshold: 34
-    Mass: 0.42476648
+    Mass: 1.9114491
     MaxShardOverride: 14
-  - Collider: {fileID: 1577278138764620460}
+  - Collider: {fileID: 913854969683283250}
     MeshFilter: {fileID: 1791971373130057296}
     Renderer: {fileID: 294906922547610449}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 1, y: 0, z: 0}
     AxialStrengthMult: 2
     Durability: 27
     BreakImpulseThreshold: 19
     ShatterImpulseThreshold: 18
-    Mass: 0.25
+    Mass: 0.64265335
     MaxShardOverride: 14
-  - Collider: {fileID: 4617826342633269058}
+  - Collider: {fileID: 7118148097469140845}
     MeshFilter: {fileID: 1084885682710387577}
     Renderer: {fileID: 2007222668108824788}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 0, z: 1}
     AxialStrengthMult: 2
     Durability: 54
     BreakImpulseThreshold: 38
     ShatterImpulseThreshold: 35
-    Mass: 0.43439394
+    Mass: 1.9547727
     MaxShardOverride: 14
-  - Collider: {fileID: 3027155912305443133}
+  - Collider: {fileID: 5890739713270304920}
     MeshFilter: {fileID: 5911500605231169989}
     Renderer: {fileID: 3284626352463954179}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 0, z: 1}
     AxialStrengthMult: 2
     Durability: 54
     BreakImpulseThreshold: 38
     ShatterImpulseThreshold: 35
-    Mass: 0.43439394
+    Mass: 1.9547727
     MaxShardOverride: 14
-  - Collider: {fileID: 7984715924270330040}
+  - Collider: {fileID: 3369558103967076268}
     MeshFilter: {fileID: 2857411852068708715}
     Renderer: {fileID: 4671637707783291266}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 3.2
     Durability: 26
     BreakImpulseThreshold: 12
     ShatterImpulseThreshold: 23
-    Mass: 0.25
+    Mass: 0.847296
     MaxShardOverride: 8
-  - Collider: {fileID: 3803227405090947552}
+  - Collider: {fileID: 9046125094960534113}
     MeshFilter: {fileID: 3057086383271052111}
     Renderer: {fileID: 2491315548001485978}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 3.2
     Durability: 26
     BreakImpulseThreshold: 12
     ShatterImpulseThreshold: 24
-    Mass: 0.25
+    Mass: 0.880048
     MaxShardOverride: 8
-  - Collider: {fileID: 2730965829526830727}
+  - Collider: {fileID: 6391213047379443890}
     MeshFilter: {fileID: 253940455683512338}
     Renderer: {fileID: 2079614041260298125}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 3.2
     Durability: 27
     BreakImpulseThreshold: 12
     ShatterImpulseThreshold: 24
-    Mass: 0.25
+    Mass: 0.88951004
     MaxShardOverride: 8
-  - Collider: {fileID: 7555205472220611235}
+  - Collider: {fileID: 2528638683406419173}
     MeshFilter: {fileID: 7568574900481285775}
     Renderer: {fileID: 8858497985213448856}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 3.2
     Durability: 31
     BreakImpulseThreshold: 14
     ShatterImpulseThreshold: 28
-    Mass: 0.2757374
+    Mass: 1.2408183
     MaxShardOverride: 8
-  - Collider: {fileID: 2236772268927144167}
+  - Collider: {fileID: 8108973727536083799}
     MeshFilter: {fileID: 8154102432811350114}
     Renderer: {fileID: 8901642594129814979}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 3.2
     Durability: 31
     BreakImpulseThreshold: 14
     ShatterImpulseThreshold: 28
-    Mass: 0.2757374
+    Mass: 1.2408183
     MaxShardOverride: 8
-  - Collider: {fileID: 3997053069430470592}
+  - Collider: {fileID: 5039584146136805411}
     MeshFilter: {fileID: 3920219098952869025}
     Renderer: {fileID: 8489875763336524542}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 2
     Durability: 50
     BreakImpulseThreshold: 35
     ShatterImpulseThreshold: 33
-    Mass: 0.6364123
+    Mass: 2.8638554
     MaxShardOverride: 14
   - Collider: {fileID: 1507832977934078856}
     MeshFilter: {fileID: 8759020824943615987}
     Renderer: {fileID: 8163053885220905165}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 0, z: 1}
     AxialStrengthMult: 2
     Durability: 78
     BreakImpulseThreshold: 55
     ShatterImpulseThreshold: 51
-    Mass: 2.3355482
+    Mass: 10.509967
     MaxShardOverride: 14
   _edges:
   - NodeA: 0
     NodeB: 1
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.02188924, y: 0.73007977, z: -0.18637466}
+    JointLocalPos: {x: 0.021889236, y: 0.73007977, z: -0.18637638}
     IsBroken: 0
   - NodeA: 0
     NodeB: 2
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.027488798, y: 0.73007977, z: -0.02633667}
+    JointLocalPos: {x: 0.027488794, y: 0.73007977, z: -0.026335372}
     IsBroken: 0
   - NodeA: 0
     NodeB: 3
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0012394041, y: 0.73007977, z: -0.014713287}
+    JointLocalPos: {x: 0.0012394004, y: 0.73007977, z: -0.014713852}
     IsBroken: 0
   - NodeA: 0
     NodeB: 4
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.022255912, y: 0.73007977, z: 0.0061149597}
+    JointLocalPos: {x: -0.022255916, y: 0.73007977, z: 0.0061154813}
     IsBroken: 0
   - NodeA: 0
     NodeB: 5
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0012394041, y: 0.73007977, z: 0.018016815}
+    JointLocalPos: {x: 0.0012394022, y: 0.73007977, z: 0.018016305}
     IsBroken: 0
   - NodeA: 0
     NodeB: 6
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.004867807, y: 0.73007977, z: -0.18637466}
+    JointLocalPos: {x: -0.004867809, y: 0.73007977, z: -0.18637638}
     IsBroken: 0
   - NodeA: 0
     NodeB: 7
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0012394041, y: 0.73007977, z: -0.031780243}
+    JointLocalPos: {x: 0.0012394004, y: 0.73007977, z: -0.031781107}
     IsBroken: 0
   - NodeA: 0
     NodeB: 8
     JointStrength: 18
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0012394041, y: 0.73007977, z: -0.18235779}
+    JointLocalPos: {x: 0.0012394004, y: 0.73007977, z: -0.1823577}
     IsBroken: 0
   - NodeA: 0
     NodeB: 9
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0012394041, y: 0.73007977, z: -0.0063705444}
+    JointLocalPos: {x: 0.001239402, y: 0.73007977, z: -0.0063715787}
     IsBroken: 0
   - NodeA: 0
     NodeB: 10
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0012394041, y: 0.73007977, z: -0.009880066}
+    JointLocalPos: {x: 0.001239402, y: 0.73007977, z: -0.00988101}
     IsBroken: 0
   - NodeA: 0
     NodeB: 11
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0012394041, y: 0.73007977, z: -0.05691147}
+    JointLocalPos: {x: 0.001239402, y: 0.73007977, z: -0.056911893}
     IsBroken: 0
   - NodeA: 0
     NodeB: 12
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0012394041, y: 0.73007977, z: -0.18637466}
+    JointLocalPos: {x: 0.001239402, y: 0.73007977, z: -0.18637638}
     IsBroken: 0
   - NodeA: 0
     NodeB: 13
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0012394041, y: 0.73007977, z: -0.010543823}
+    JointLocalPos: {x: 0.001239402, y: 0.73007977, z: -0.010542115}
     IsBroken: 0
   - NodeA: 0
     NodeB: 14
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0012394041, y: 0.73007977, z: -0.02640915}
+    JointLocalPos: {x: 0.001239402, y: 0.73007977, z: -0.02640968}
     IsBroken: 0
   - NodeA: 0
     NodeB: 15
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0012394041, y: 0.73007977, z: -0.18637466}
+    JointLocalPos: {x: 0.001239402, y: 0.73007977, z: -0.18637638}
     IsBroken: 0
   - NodeA: 0
     NodeB: 16
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0012394041, y: 0.73007977, z: -0.18637466}
+    JointLocalPos: {x: 0.001239402, y: 0.73007977, z: -0.18637638}
     IsBroken: 0
   - NodeA: 0
     NodeB: 17
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.011395708, y: 0.73007977, z: -0.02640915}
+    JointLocalPos: {x: 0.011395711, y: 0.73007977, z: -0.026409687}
     IsBroken: 0
   - NodeA: 0
     NodeB: 18
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0012394041, y: 0.73007977, z: -0.012023926}
+    JointLocalPos: {x: 0.0012394022, y: 0.73007977, z: -0.012024282}
     IsBroken: 0
   - NodeA: 0
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0012394041, y: 0.73007977, z: -0.035079956}
+    JointLocalPos: {x: 0.0012394022, y: 0.73007977, z: -0.03507983}
     IsBroken: 0
   - NodeA: 0
     NodeB: 20
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0012394041, y: 0.73007977, z: -0.18637466}
+    JointLocalPos: {x: 0.0012394022, y: 0.73007977, z: -0.18637638}
     IsBroken: 0
   - NodeA: 0
     NodeB: 21
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0012394041, y: 0.73007977, z: -0.18637466}
+    JointLocalPos: {x: 0.0012394022, y: 0.73007977, z: -0.18637638}
     IsBroken: 0
   - NodeA: 0
     NodeB: 22
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01035209, y: 0.73007977, z: -0.18637466}
+    JointLocalPos: {x: 0.010352086, y: 0.73007977, z: -0.18637638}
     IsBroken: 0
   - NodeA: 0
     NodeB: 23
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0012394041, y: 0.507349, z: -0.18637466}
+    JointLocalPos: {x: 0.001239402, y: 0.507349, z: -0.18637638}
     IsBroken: 0
   - NodeA: 1
     NodeB: 2
     JointStrength: 38
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18314244, y: 0.67644083, z: -0.02633667}
+    JointLocalPos: {x: 0.18314244, y: 0.67644083, z: -0.026335372}
     IsBroken: 0
   - NodeA: 1
     NodeB: 3
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.06995146, y: 0.67644083, z: -0.014713287}
+    JointLocalPos: {x: 0.069951475, y: 0.67644083, z: -0.014713852}
     IsBroken: 0
   - NodeA: 1
     NodeB: 5
     JointStrength: 30
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.015485987, y: 0.67644083, z: 0.019428253}
+    JointLocalPos: {x: 0.015485991, y: 0.67644083, z: 0.019427966}
     IsBroken: 0
   - NodeA: 1
     NodeB: 7
     JointStrength: 25
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.054559782, y: 0.67644083, z: -0.031780243}
+    JointLocalPos: {x: 0.054559793, y: 0.67644083, z: -0.031781107}
     IsBroken: 0
   - NodeA: 1
     NodeB: 8
     JointStrength: 18
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.061135218, y: 0.67644083, z: -0.113140106}
+    JointLocalPos: {x: 0.06113523, y: 0.67644083, z: -0.113140635}
     IsBroken: 0
   - NodeA: 1
     NodeB: 9
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.03991054, y: 0.67644083, z: -0.0063705444}
+    JointLocalPos: {x: 0.039910525, y: 0.67644083, z: -0.0063715787}
     IsBroken: 0
   - NodeA: 1
     NodeB: 10
     JointStrength: 37
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01615353, y: 0.67644083, z: -0.009880066}
+    JointLocalPos: {x: 0.016153518, y: 0.67644083, z: -0.00988101}
     IsBroken: 0
   - NodeA: 1
     NodeB: 11
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.014296666, y: 0.67644083, z: -0.05691147}
+    JointLocalPos: {x: 0.014296656, y: 0.67644083, z: -0.056911893}
     IsBroken: 0
   - NodeA: 1
     NodeB: 12
     JointStrength: 38
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.016153648, y: 0.67644083, z: -0.113140106}
+    JointLocalPos: {x: 0.016153652, y: 0.67644083, z: -0.113140635}
     IsBroken: 0
   - NodeA: 1
     NodeB: 13
     JointStrength: 38
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18314244, y: 0.67644083, z: -0.010543823}
+    JointLocalPos: {x: 0.18314244, y: 0.67644083, z: -0.010542115}
     IsBroken: 0
   - NodeA: 1
     NodeB: 14
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18314244, y: 0.67644083, z: -0.02640915}
+    JointLocalPos: {x: 0.18314244, y: 0.67644083, z: -0.02640968}
     IsBroken: 0
   - NodeA: 1
     NodeB: 15
     JointStrength: 38
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18314244, y: 0.67644083, z: -0.113140106}
+    JointLocalPos: {x: 0.18314244, y: 0.67644083, z: -0.113140635}
     IsBroken: 0
   - NodeA: 1
     NodeB: 16
     JointStrength: 38
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18314244, y: 0.67644083, z: -0.113140106}
+    JointLocalPos: {x: 0.18314244, y: 0.67644083, z: -0.113140635}
     IsBroken: 0
   - NodeA: 1
     NodeB: 17
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18314244, y: 0.67644083, z: -0.02640915}
+    JointLocalPos: {x: 0.18314244, y: 0.67644083, z: -0.026409687}
     IsBroken: 0
   - NodeA: 1
     NodeB: 18
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.044225857, y: 0.67644083, z: -0.012023926}
+    JointLocalPos: {x: 0.044225853, y: 0.67644083, z: -0.012024282}
     IsBroken: 0
   - NodeA: 1
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.03528981, y: 0.67644083, z: -0.035079956}
+    JointLocalPos: {x: 0.035289813, y: 0.67644083, z: -0.03507983}
     IsBroken: 0
   - NodeA: 1
     NodeB: 20
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.037707582, y: 0.67644083, z: -0.113140106}
+    JointLocalPos: {x: 0.03770758, y: 0.67644083, z: -0.113140635}
     IsBroken: 0
   - NodeA: 1
     NodeB: 21
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.037707582, y: 0.67644083, z: -0.113140106}
+    JointLocalPos: {x: 0.03770758, y: 0.67644083, z: -0.113140635}
     IsBroken: 0
   - NodeA: 1
     NodeB: 22
     JointStrength: 37
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18314244, y: 0.67644083, z: -0.113140106}
+    JointLocalPos: {x: 0.18314244, y: 0.67644083, z: -0.113140635}
     IsBroken: 0
   - NodeA: 1
     NodeB: 23
     JointStrength: 38
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18314244, y: 0.507349, z: -0.113140106}
+    JointLocalPos: {x: 0.18314244, y: 0.507349, z: -0.113140635}
     IsBroken: 0
   - NodeA: 2
     NodeB: 3
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.06995146, y: 0.7034936, z: 0.107372284}
+    JointLocalPos: {x: 0.069951475, y: 0.7034936, z: 0.1073709}
     IsBroken: 0
   - NodeA: 2
     NodeB: 5
     JointStrength: 30
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.018285766, y: 0.7034936, z: 0.107372284}
+    JointLocalPos: {x: 0.01828577, y: 0.7034936, z: 0.1073709}
     IsBroken: 0
   - NodeA: 2
     NodeB: 7
     JointStrength: 25
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.054559782, y: 0.7034936, z: 0.1032753}
+    JointLocalPos: {x: 0.054559793, y: 0.7034936, z: 0.10327424}
     IsBroken: 0
   - NodeA: 2
     NodeB: 8
     JointStrength: 18
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.061135218, y: 0.7034936, z: 0.016342163}
+    JointLocalPos: {x: 0.06113523, y: 0.7034936, z: 0.016340377}
     IsBroken: 0
   - NodeA: 2
     NodeB: 9
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.03991054, y: 0.7034936, z: 0.107372284}
+    JointLocalPos: {x: 0.039910525, y: 0.7034936, z: 0.1073709}
     IsBroken: 0
   - NodeA: 2
     NodeB: 10
     JointStrength: 37
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.018953308, y: 0.7034936, z: 0.107372284}
+    JointLocalPos: {x: 0.018953297, y: 0.7034936, z: 0.1073709}
     IsBroken: 0
   - NodeA: 2
     NodeB: 11
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.017096445, y: 0.7034936, z: 0.024188995}
+    JointLocalPos: {x: 0.017096434, y: 0.7034936, z: 0.024189185}
     IsBroken: 0
   - NodeA: 2
     NodeB: 12
     JointStrength: 38
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.018953428, y: 0.7034936, z: 0.010353088}
+    JointLocalPos: {x: 0.018953431, y: 0.7034936, z: 0.010352651}
     IsBroken: 0
   - NodeA: 2
     NodeB: 13
     JointStrength: 38
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18367712, y: 0.7034936, z: 0.107372284}
+    JointLocalPos: {x: 0.1836771, y: 0.7034936, z: 0.1073709}
     IsBroken: 0
   - NodeA: 2
     NodeB: 14
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18367712, y: 0.7034936, z: 0.054317474}
+    JointLocalPos: {x: 0.1836771, y: 0.7034936, z: 0.054315727}
     IsBroken: 0
   - NodeA: 2
     NodeB: 15
     JointStrength: 38
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18367712, y: 0.7034936, z: 0.010292053}
+    JointLocalPos: {x: 0.1836771, y: 0.7034936, z: 0.010290394}
     IsBroken: 0
   - NodeA: 2
     NodeB: 16
     JointStrength: 38
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18367712, y: 0.7034936, z: 0.010292053}
+    JointLocalPos: {x: 0.1836771, y: 0.7034936, z: 0.010290394}
     IsBroken: 0
   - NodeA: 2
     NodeB: 17
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18367712, y: 0.7034936, z: 0.054317474}
+    JointLocalPos: {x: 0.1836771, y: 0.7034936, z: 0.054315727}
     IsBroken: 0
   - NodeA: 2
     NodeB: 18
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.044225857, y: 0.7034936, z: 0.107372284}
+    JointLocalPos: {x: 0.044225853, y: 0.7034936, z: 0.1073709}
     IsBroken: 0
   - NodeA: 2
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.03528981, y: 0.7034936, z: 0.049568176}
+    JointLocalPos: {x: 0.035289813, y: 0.7034936, z: 0.049568243}
     IsBroken: 0
   - NodeA: 2
     NodeB: 20
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.037707582, y: 0.7034936, z: 0.013866425}
+    JointLocalPos: {x: 0.03770758, y: 0.7034936, z: 0.013866002}
     IsBroken: 0
   - NodeA: 2
     NodeB: 21
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.037707582, y: 0.7034936, z: 0.013866425}
+    JointLocalPos: {x: 0.03770758, y: 0.7034936, z: 0.013866002}
     IsBroken: 0
   - NodeA: 2
     NodeB: 22
     JointStrength: 37
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18367712, y: 0.7034936, z: 0.012748718}
+    JointLocalPos: {x: 0.1836771, y: 0.7034936, z: 0.012747975}
     IsBroken: 0
   - NodeA: 2
     NodeB: 23
     JointStrength: 38
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18367712, y: 0.507349, z: 0.107372284}
+    JointLocalPos: {x: 0.1836771, y: 0.507349, z: 0.1073709}
     IsBroken: 0
   - NodeA: 3
     NodeB: 4
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.022255912, y: 0.7500485, z: 0.12595749}
+    JointLocalPos: {x: -0.022255916, y: 0.7500485, z: 0.12595874}
     IsBroken: 0
   - NodeA: 3
     NodeB: 5
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0090827495, y: 0.7500485, z: 0.12595749}
+    JointLocalPos: {x: 0.009082746, y: 0.7500485, z: 0.12595874}
     IsBroken: 0
   - NodeA: 3
     NodeB: 6
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.004867807, y: 0.7500485, z: -0.0139045715}
+    JointLocalPos: {x: -0.0048678108, y: 0.7500485, z: -0.013902981}
     IsBroken: 0
   - NodeA: 3
     NodeB: 7
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01212658, y: 0.7500485, z: 0.1032753}
+    JointLocalPos: {x: 0.012126587, y: 0.7500485, z: 0.10327424}
     IsBroken: 0
   - NodeA: 3
     NodeB: 8
     JointStrength: 18
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01212658, y: 0.7500485, z: 0.016342163}
+    JointLocalPos: {x: 0.012126587, y: 0.7500485, z: 0.016340377}
     IsBroken: 0
   - NodeA: 3
     NodeB: 9
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01212658, y: 0.74965537, z: 0.12595749}
+    JointLocalPos: {x: 0.012126587, y: 0.74965537, z: 0.12595874}
     IsBroken: 0
   - NodeA: 3
     NodeB: 10
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.010417804, y: 0.74965525, z: 0.12595749}
+    JointLocalPos: {x: 0.0104178, y: 0.7496552, z: 0.12595874}
     IsBroken: 0
   - NodeA: 3
     NodeB: 11
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.006704077, y: 0.74965537, z: 0.024188995}
+    JointLocalPos: {x: 0.0067040734, y: 0.74965537, z: 0.024189185}
     IsBroken: 0
   - NodeA: 3
     NodeB: 12
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.010418072, y: 0.7496555, z: 0.010353088}
+    JointLocalPos: {x: 0.010418069, y: 0.74965554, z: 0.010352651}
     IsBroken: 0
   - NodeA: 3
     NodeB: 13
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01212658, y: 0.74965537, z: 0.12595749}
+    JointLocalPos: {x: 0.012126587, y: 0.74965537, z: 0.12595874}
     IsBroken: 0
   - NodeA: 3
     NodeB: 14
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01212658, y: 0.74965537, z: 0.054317474}
+    JointLocalPos: {x: 0.012126587, y: 0.74965537, z: 0.054315727}
     IsBroken: 0
   - NodeA: 3
     NodeB: 15
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01212658, y: 0.74965537, z: 0.010292053}
+    JointLocalPos: {x: 0.012126587, y: 0.74965537, z: 0.010290394}
     IsBroken: 0
   - NodeA: 3
     NodeB: 16
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01212658, y: 0.74965537, z: 0.010292053}
+    JointLocalPos: {x: 0.012126587, y: 0.74965537, z: 0.010290394}
     IsBroken: 0
   - NodeA: 3
     NodeB: 17
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01212658, y: 0.7500485, z: 0.054317474}
+    JointLocalPos: {x: 0.012126587, y: 0.7500485, z: 0.054315727}
     IsBroken: 0
   - NodeA: 3
     NodeB: 18
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01212658, y: 0.7500485, z: 0.12595749}
+    JointLocalPos: {x: 0.012126587, y: 0.7500485, z: 0.12595874}
     IsBroken: 0
   - NodeA: 3
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01212658, y: 0.7500485, z: 0.049568176}
+    JointLocalPos: {x: 0.012126587, y: 0.7500485, z: 0.049568243}
     IsBroken: 0
   - NodeA: 3
     NodeB: 20
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01212658, y: 0.7500485, z: 0.013866425}
+    JointLocalPos: {x: 0.012126587, y: 0.7500485, z: 0.013866002}
     IsBroken: 0
   - NodeA: 3
     NodeB: 21
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01212658, y: 0.7500485, z: 0.013866425}
+    JointLocalPos: {x: 0.012126587, y: 0.7500485, z: 0.013866002}
     IsBroken: 0
   - NodeA: 3
     NodeB: 22
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01212658, y: 0.7500485, z: 0.012748718}
+    JointLocalPos: {x: 0.012126587, y: 0.7500485, z: 0.012747975}
     IsBroken: 0
   - NodeA: 3
     NodeB: 23
     JointStrength: 24
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01212658, y: 0.507349, z: 0.12595749}
+    JointLocalPos: {x: 0.012126587, y: 0.507349, z: 0.12595874}
     IsBroken: 0
   - NodeA: 4
     NodeB: 5
     JointStrength: 30
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.13393337, y: 0.7034936, z: 0.103248596}
+    JointLocalPos: {x: -0.13393337, y: 0.7034936, z: 0.10324885}
     IsBroken: 0
   - NodeA: 4
     NodeB: 6
     JointStrength: 36
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.2162501, y: 0.7034936, z: -0.003894806}
+    JointLocalPos: {x: -0.2162501, y: 0.7034936, z: -0.0038937498}
     IsBroken: 0
   - NodeA: 4
     NodeB: 7
     JointStrength: 25
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.21625009, y: 0.7034936, z: 0.103248596}
+    JointLocalPos: {x: -0.21625009, y: 0.7034936, z: 0.10324884}
     IsBroken: 0
   - NodeA: 4
     NodeB: 8
     JointStrength: 18
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.16887467, y: 0.7034936, z: 0.016342163}
+    JointLocalPos: {x: -0.16887467, y: 0.7034936, z: 0.016340377}
     IsBroken: 0
   - NodeA: 4
     NodeB: 9
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.040086284, y: 0.7034936, z: 0.103248596}
+    JointLocalPos: {x: -0.040086277, y: 0.7034936, z: 0.10324884}
     IsBroken: 0
   - NodeA: 4
     NodeB: 10
     JointStrength: 36
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.2162501, y: 0.7034936, z: 0.103248596}
+    JointLocalPos: {x: -0.2162501, y: 0.7034936, z: 0.10324884}
     IsBroken: 0
   - NodeA: 4
     NodeB: 11
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.2162501, y: 0.7034936, z: 0.024188995}
+    JointLocalPos: {x: -0.2162501, y: 0.7034936, z: 0.024189185}
     IsBroken: 0
   - NodeA: 4
     NodeB: 12
     JointStrength: 36
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.2162501, y: 0.7034936, z: 0.010353088}
+    JointLocalPos: {x: -0.2162501, y: 0.7034936, z: 0.010352651}
     IsBroken: 0
   - NodeA: 4
     NodeB: 13
     JointStrength: 36
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.016249985, y: 0.7034936, z: 0.103248596}
+    JointLocalPos: {x: -0.016249988, y: 0.7034936, z: 0.10324884}
     IsBroken: 0
   - NodeA: 4
     NodeB: 14
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.014536053, y: 0.7034936, z: 0.054317474}
+    JointLocalPos: {x: -0.014536056, y: 0.7034936, z: 0.054315727}
     IsBroken: 0
   - NodeA: 4
     NodeB: 15
     JointStrength: 36
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.01643534, y: 0.7034936, z: 0.010292053}
+    JointLocalPos: {x: -0.016435344, y: 0.7034936, z: 0.010290394}
     IsBroken: 0
   - NodeA: 4
     NodeB: 16
     JointStrength: 36
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.01643534, y: 0.7034936, z: 0.010292053}
+    JointLocalPos: {x: -0.016435344, y: 0.7034936, z: 0.010290394}
     IsBroken: 0
   - NodeA: 4
     NodeB: 18
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.039999813, y: 0.7034936, z: 0.103248596}
+    JointLocalPos: {x: -0.039999817, y: 0.7034936, z: 0.10324884}
     IsBroken: 0
   - NodeA: 4
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.2162501, y: 0.7034936, z: 0.049568176}
+    JointLocalPos: {x: -0.2162501, y: 0.7034936, z: 0.049568243}
     IsBroken: 0
   - NodeA: 4
     NodeB: 20
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.09231727, y: 0.7034936, z: 0.013866425}
+    JointLocalPos: {x: -0.09231727, y: 0.7034936, z: 0.013866002}
     IsBroken: 0
   - NodeA: 4
     NodeB: 21
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.09231727, y: 0.7034936, z: 0.013866425}
+    JointLocalPos: {x: -0.09231727, y: 0.7034936, z: 0.013866002}
     IsBroken: 0
   - NodeA: 4
     NodeB: 23
     JointStrength: 36
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.2162501, y: 0.507349, z: 0.103248596}
+    JointLocalPos: {x: -0.2162501, y: 0.507349, z: 0.10324884}
     IsBroken: 0
   - NodeA: 5
     NodeB: 7
     JointStrength: 25
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.062425315, y: 0.7034936, z: 0.1032753}
+    JointLocalPos: {x: -0.06242531, y: 0.7034936, z: 0.10327424}
     IsBroken: 0
   - NodeA: 5
     NodeB: 8
     JointStrength: 18
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.062425315, y: 0.7034936, z: 0.020946503}
+    JointLocalPos: {x: -0.06242531, y: 0.7034936, z: 0.020946331}
     IsBroken: 0
   - NodeA: 5
     NodeB: 9
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.040086284, y: 0.7034936, z: 0.216568}
+    JointLocalPos: {x: -0.040086277, y: 0.7034936, z: 0.216569}
     IsBroken: 0
   - NodeA: 5
     NodeB: 10
     JointStrength: 30
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.062425315, y: 0.7034936, z: 0.216568}
+    JointLocalPos: {x: -0.06242531, y: 0.7034936, z: 0.216569}
     IsBroken: 0
   - NodeA: 5
     NodeB: 11
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.062425315, y: 0.7034936, z: 0.024868011}
+    JointLocalPos: {x: -0.06242531, y: 0.7034936, z: 0.024870735}
     IsBroken: 0
   - NodeA: 5
     NodeB: 12
     JointStrength: 30
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.062425315, y: 0.7034936, z: 0.017951965}
+    JointLocalPos: {x: -0.06242531, y: 0.7034936, z: 0.017952468}
     IsBroken: 0
   - NodeA: 5
     NodeB: 13
     JointStrength: 30
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010244057, y: 0.7034936, z: 0.216568}
+    JointLocalPos: {x: -0.010244058, y: 0.7034936, z: 0.216569}
     IsBroken: 0
   - NodeA: 5
     NodeB: 14
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.0068161935, y: 0.7034936, z: 0.054317474}
+    JointLocalPos: {x: -0.0068161953, y: 0.7034936, z: 0.054315727}
     IsBroken: 0
   - NodeA: 5
     NodeB: 15
     JointStrength: 30
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010614768, y: 0.7034936, z: 0.017921448}
+    JointLocalPos: {x: -0.0106147695, y: 0.7034936, z: 0.01792134}
     IsBroken: 0
   - NodeA: 5
     NodeB: 16
     JointStrength: 30
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010614768, y: 0.7034936, z: 0.017921448}
+    JointLocalPos: {x: -0.0106147695, y: 0.7034936, z: 0.01792134}
     IsBroken: 0
   - NodeA: 5
     NodeB: 17
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.010239229, y: 0.7034936, z: 0.054317474}
+    JointLocalPos: {x: 0.010239229, y: 0.7034936, z: 0.054315727}
     IsBroken: 0
   - NodeA: 5
     NodeB: 18
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.039999813, y: 0.7034936, z: 0.216568}
+    JointLocalPos: {x: -0.039999817, y: 0.7034936, z: 0.216569}
     IsBroken: 0
   - NodeA: 5
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.062425315, y: 0.7034936, z: 0.049568176}
+    JointLocalPos: {x: -0.06242531, y: 0.7034936, z: 0.049568243}
     IsBroken: 0
   - NodeA: 5
     NodeB: 20
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.062425315, y: 0.7034936, z: 0.01971054}
+    JointLocalPos: {x: -0.06242531, y: 0.7034936, z: 0.019709144}
     IsBroken: 0
   - NodeA: 5
     NodeB: 21
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.062425315, y: 0.7034936, z: 0.01971054}
+    JointLocalPos: {x: -0.06242531, y: 0.7034936, z: 0.019709144}
     IsBroken: 0
   - NodeA: 5
     NodeB: 22
     JointStrength: 30
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.00971742, y: 0.7034936, z: 0.01914978}
+    JointLocalPos: {x: 0.009717416, y: 0.7034936, z: 0.01915013}
     IsBroken: 0
   - NodeA: 5
     NodeB: 23
     JointStrength: 30
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.062425315, y: 0.507349, z: 0.216568}
+    JointLocalPos: {x: -0.06242531, y: 0.507349, z: 0.216569}
     IsBroken: 0
   - NodeA: 6
     NodeB: 7
     JointStrength: 25
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.1683798, y: 0.6899413, z: -0.031780243}
+    JointLocalPos: {x: -0.1683798, y: 0.6899413, z: -0.031781107}
     IsBroken: 0
   - NodeA: 6
     NodeB: 8
     JointStrength: 18
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.1683798, y: 0.6899413, z: -0.13680267}
+    JointLocalPos: {x: -0.1683798, y: 0.6899413, z: -0.13680367}
     IsBroken: 0
   - NodeA: 6
     NodeB: 9
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.040086284, y: 0.6899413, z: -0.010135651}
+    JointLocalPos: {x: -0.040086277, y: 0.6899413, z: -0.0101372795}
     IsBroken: 0
   - NodeA: 6
     NodeB: 10
     JointStrength: 37
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.1683798, y: 0.6899413, z: -0.011890411}
+    JointLocalPos: {x: -0.1683798, y: 0.6899413, z: -0.011891996}
     IsBroken: 0
   - NodeA: 6
     NodeB: 11
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.1683798, y: 0.6899413, z: -0.05691147}
+    JointLocalPos: {x: -0.1683798, y: 0.6899413, z: -0.056911893}
     IsBroken: 0
   - NodeA: 6
     NodeB: 12
     JointStrength: 38
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.1683798, y: 0.6899413, z: -0.13680267}
+    JointLocalPos: {x: -0.1683798, y: 0.6899413, z: -0.13680367}
     IsBroken: 0
   - NodeA: 6
     NodeB: 13
     JointStrength: 38
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010244057, y: 0.6899413, z: -0.012226105}
+    JointLocalPos: {x: -0.010244058, y: 0.6899413, z: -0.012222548}
     IsBroken: 0
   - NodeA: 6
     NodeB: 14
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.0068161935, y: 0.6899413, z: -0.02640915}
+    JointLocalPos: {x: -0.0068161953, y: 0.6899413, z: -0.02640968}
     IsBroken: 0
   - NodeA: 6
     NodeB: 15
     JointStrength: 38
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010614768, y: 0.6899413, z: -0.13680267}
+    JointLocalPos: {x: -0.0106147695, y: 0.6899413, z: -0.13680367}
     IsBroken: 0
   - NodeA: 6
     NodeB: 16
     JointStrength: 38
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010614768, y: 0.6899413, z: -0.13680267}
+    JointLocalPos: {x: -0.0106147695, y: 0.6899413, z: -0.13680367}
     IsBroken: 0
   - NodeA: 6
     NodeB: 17
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0032639503, y: 0.6899413, z: -0.02640915}
+    JointLocalPos: {x: 0.0032639513, y: 0.6899413, z: -0.026409687}
     IsBroken: 0
   - NodeA: 6
     NodeB: 18
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.039999813, y: 0.6899413, z: -0.012966156}
+    JointLocalPos: {x: -0.039999817, y: 0.6899413, z: -0.012963631}
     IsBroken: 0
   - NodeA: 6
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.1683798, y: 0.6899413, z: -0.035079956}
+    JointLocalPos: {x: -0.1683798, y: 0.6899413, z: -0.03507983}
     IsBroken: 0
   - NodeA: 6
     NodeB: 20
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.09231727, y: 0.6899413, z: -0.13680267}
+    JointLocalPos: {x: -0.09231727, y: 0.6899413, z: -0.13680367}
     IsBroken: 0
   - NodeA: 6
     NodeB: 21
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.09231727, y: 0.6899413, z: -0.13680267}
+    JointLocalPos: {x: -0.09231727, y: 0.6899413, z: -0.13680367}
     IsBroken: 0
   - NodeA: 6
     NodeB: 22
     JointStrength: 37
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0027421415, y: 0.6899413, z: -0.13680267}
+    JointLocalPos: {x: 0.0027421387, y: 0.6899413, z: -0.13680367}
     IsBroken: 0
   - NodeA: 6
     NodeB: 23
     JointStrength: 38
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.1683798, y: 0.507349, z: -0.13680267}
+    JointLocalPos: {x: -0.1683798, y: 0.507349, z: -0.13680367}
     IsBroken: 0
   - NodeA: 7
     NodeB: 8
     JointStrength: 18
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.08305454, y: 0.7500485, z: 0.016342163}
+    JointLocalPos: {x: -0.08305454, y: 0.7500485, z: 0.016340377}
     IsBroken: 0
   - NodeA: 7
     NodeB: 9
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.040086284, y: 0.74965537, z: 0.035747528}
+    JointLocalPos: {x: -0.040086273, y: 0.74965537, z: 0.035746567}
     IsBroken: 0
   - NodeA: 7
     NodeB: 10
     JointStrength: 25
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.08305454, y: 0.74965525, z: 0.035747528}
+    JointLocalPos: {x: -0.08305454, y: 0.7496552, z: 0.035746567}
     IsBroken: 0
   - NodeA: 7
     NodeB: 11
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.08305454, y: 0.74965537, z: 0.024188995}
+    JointLocalPos: {x: -0.08305454, y: 0.74965537, z: 0.024189185}
     IsBroken: 0
   - NodeA: 7
     NodeB: 12
     JointStrength: 25
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.08305454, y: 0.7496555, z: 0.010353088}
+    JointLocalPos: {x: -0.08305454, y: 0.74965554, z: 0.010352651}
     IsBroken: 0
   - NodeA: 7
     NodeB: 13
     JointStrength: 25
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010244057, y: 0.74965537, z: 0.035747528}
+    JointLocalPos: {x: -0.010244059, y: 0.74965537, z: 0.035746567}
     IsBroken: 0
   - NodeA: 7
     NodeB: 14
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.0068161935, y: 0.74965537, z: 0.035747528}
+    JointLocalPos: {x: -0.0068161963, y: 0.74965537, z: 0.035746567}
     IsBroken: 0
   - NodeA: 7
     NodeB: 15
     JointStrength: 25
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010614768, y: 0.74965537, z: 0.010292053}
+    JointLocalPos: {x: -0.01061477, y: 0.74965537, z: 0.010290394}
     IsBroken: 0
   - NodeA: 7
     NodeB: 16
     JointStrength: 25
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010614768, y: 0.74965537, z: 0.010292053}
+    JointLocalPos: {x: -0.01061477, y: 0.74965537, z: 0.010290394}
     IsBroken: 0
   - NodeA: 7
     NodeB: 17
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.011395708, y: 0.7500485, z: 0.035747528}
+    JointLocalPos: {x: 0.011395711, y: 0.7500485, z: 0.035746567}
     IsBroken: 0
   - NodeA: 7
     NodeB: 18
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.039999813, y: 0.7500485, z: 0.035747528}
+    JointLocalPos: {x: -0.039999817, y: 0.7500485, z: 0.035746567}
     IsBroken: 0
   - NodeA: 7
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.08305454, y: 0.7500485, z: 0.035747528}
+    JointLocalPos: {x: -0.08305454, y: 0.7500485, z: 0.035746567}
     IsBroken: 0
   - NodeA: 7
     NodeB: 20
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.08305454, y: 0.7500485, z: 0.013866425}
+    JointLocalPos: {x: -0.08305454, y: 0.7500485, z: 0.013866002}
     IsBroken: 0
   - NodeA: 7
     NodeB: 21
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.08305454, y: 0.7500485, z: 0.013866425}
+    JointLocalPos: {x: -0.08305454, y: 0.7500485, z: 0.013866002}
     IsBroken: 0
   - NodeA: 7
     NodeB: 22
     JointStrength: 25
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01035209, y: 0.7500485, z: 0.012748718}
+    JointLocalPos: {x: 0.010352086, y: 0.7500485, z: 0.012747975}
     IsBroken: 0
   - NodeA: 7
     NodeB: 23
     JointStrength: 25
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.08305454, y: 0.507349, z: 0.035747528}
+    JointLocalPos: {x: -0.08305454, y: 0.507349, z: 0.035746567}
     IsBroken: 0
   - NodeA: 8
     NodeB: 9
     JointStrength: 18
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.040086284, y: 0.74965537, z: -0.0063705444}
+    JointLocalPos: {x: -0.040086273, y: 0.74965537, z: -0.0063715787}
     IsBroken: 0
   - NodeA: 8
     NodeB: 10
     JointStrength: 18
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.053869724, y: 0.74965525, z: -0.009880066}
+    JointLocalPos: {x: -0.05386972, y: 0.7496552, z: -0.00988101}
     IsBroken: 0
   - NodeA: 8
     NodeB: 11
     JointStrength: 18
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.053869724, y: 0.74965537, z: -0.05691147}
+    JointLocalPos: {x: -0.05386972, y: 0.74965537, z: -0.056911893}
     IsBroken: 0
   - NodeA: 8
     NodeB: 12
     JointStrength: 18
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.053869724, y: 0.7496555, z: -0.08300781}
+    JointLocalPos: {x: -0.05386972, y: 0.74965554, z: -0.08300866}
     IsBroken: 0
   - NodeA: 8
     NodeB: 13
     JointStrength: 18
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010244057, y: 0.74965537, z: -0.010543823}
+    JointLocalPos: {x: -0.010244059, y: 0.74965537, z: -0.010542115}
     IsBroken: 0
   - NodeA: 8
     NodeB: 14
     JointStrength: 18
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.0068161935, y: 0.74965537, z: -0.02640915}
+    JointLocalPos: {x: -0.0068161963, y: 0.74965537, z: -0.02640968}
     IsBroken: 0
   - NodeA: 8
     NodeB: 15
     JointStrength: 18
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010614768, y: 0.74965537, z: -0.08300781}
+    JointLocalPos: {x: -0.01061477, y: 0.74965537, z: -0.08300866}
     IsBroken: 0
   - NodeA: 8
     NodeB: 16
     JointStrength: 18
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010614768, y: 0.74965537, z: -0.08300781}
+    JointLocalPos: {x: -0.01061477, y: 0.74965537, z: -0.08300866}
     IsBroken: 0
   - NodeA: 8
     NodeB: 17
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.011395708, y: 0.7500485, z: -0.02640915}
+    JointLocalPos: {x: 0.011395711, y: 0.7500485, z: -0.026409687}
     IsBroken: 0
   - NodeA: 8
     NodeB: 18
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.039999813, y: 0.7500485, z: -0.012023926}
+    JointLocalPos: {x: -0.039999817, y: 0.7500485, z: -0.012024282}
     IsBroken: 0
   - NodeA: 8
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.053869724, y: 0.7500485, z: -0.035079956}
+    JointLocalPos: {x: -0.05386972, y: 0.7500485, z: -0.03507983}
     IsBroken: 0
   - NodeA: 8
     NodeB: 20
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.053869724, y: 0.7500485, z: -0.08300781}
+    JointLocalPos: {x: -0.05386972, y: 0.7500485, z: -0.08300866}
     IsBroken: 0
   - NodeA: 8
     NodeB: 21
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.053869724, y: 0.7500485, z: -0.08300781}
+    JointLocalPos: {x: -0.05386972, y: 0.7500485, z: -0.08300866}
     IsBroken: 0
   - NodeA: 8
     NodeB: 22
     JointStrength: 18
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01035209, y: 0.7500485, z: -0.08300781}
+    JointLocalPos: {x: 0.010352086, y: 0.7500485, z: -0.08300866}
     IsBroken: 0
   - NodeA: 8
     NodeB: 23
     JointStrength: 18
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.053869724, y: 0.507349, z: -0.08300781}
+    JointLocalPos: {x: -0.05386972, y: 0.507349, z: -0.08300866}
     IsBroken: 0
   - NodeA: 9
     NodeB: 10
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.00008787215, y: 0.6042099, z: 0.23392868}
+    JointLocalPos: {x: -0.00008787425, y: 0.6042099, z: 0.2339286}
     IsBroken: 0
   - NodeA: 9
     NodeB: 11
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.00008787215, y: 0.6042099, z: 0.024188995}
+    JointLocalPos: {x: -0.00008787425, y: 0.6042099, z: 0.024189185}
     IsBroken: 0
   - NodeA: 9
     NodeB: 12
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.00008787215, y: 0.6042099, z: 0.010353088}
+    JointLocalPos: {x: -0.00008787425, y: 0.6042099, z: 0.010352651}
     IsBroken: 0
   - NodeA: 9
     NodeB: 13
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.00008787215, y: 0.6042099, z: 0.23392868}
+    JointLocalPos: {x: -0.00008787425, y: 0.6042099, z: 0.2339286}
     IsBroken: 0
   - NodeA: 9
     NodeB: 14
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.00008787215, y: 0.6042099, z: 0.054317474}
+    JointLocalPos: {x: -0.00008787425, y: 0.6042099, z: 0.054315727}
     IsBroken: 0
   - NodeA: 9
     NodeB: 15
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.00008787215, y: 0.6042099, z: 0.010292053}
+    JointLocalPos: {x: -0.00008787425, y: 0.6042099, z: 0.010290394}
     IsBroken: 0
   - NodeA: 9
     NodeB: 16
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.00008787215, y: 0.6042099, z: 0.010292053}
+    JointLocalPos: {x: -0.00008787425, y: 0.6042099, z: 0.010290394}
     IsBroken: 0
   - NodeA: 9
     NodeB: 17
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.011395708, y: 0.6042099, z: 0.054317474}
+    JointLocalPos: {x: 0.011395711, y: 0.6042099, z: 0.054315727}
     IsBroken: 0
   - NodeA: 9
     NodeB: 18
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.00008787215, y: 0.6042099, z: 0.23392868}
+    JointLocalPos: {x: -0.00008787401, y: 0.6042099, z: 0.2339286}
     IsBroken: 0
   - NodeA: 9
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.00008787215, y: 0.6042099, z: 0.049568176}
+    JointLocalPos: {x: -0.00008787401, y: 0.6042099, z: 0.049568243}
     IsBroken: 0
   - NodeA: 9
     NodeB: 20
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.00008787215, y: 0.6042099, z: 0.013866425}
+    JointLocalPos: {x: -0.00008787401, y: 0.6042099, z: 0.013866002}
     IsBroken: 0
   - NodeA: 9
     NodeB: 21
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.00008787215, y: 0.6042099, z: 0.013866425}
+    JointLocalPos: {x: -0.00008787401, y: 0.6042099, z: 0.013866002}
     IsBroken: 0
   - NodeA: 9
     NodeB: 22
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01035209, y: 0.6042099, z: 0.012748718}
+    JointLocalPos: {x: 0.010352086, y: 0.6042099, z: 0.012747975}
     IsBroken: 0
   - NodeA: 9
     NodeB: 23
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.00008787215, y: 0.507349, z: 0.23392868}
+    JointLocalPos: {x: -0.00008787425, y: 0.507349, z: 0.2339286}
     IsBroken: 0
   - NodeA: 10
     NodeB: 11
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.12194261, y: 0.6042099, z: 0.024188995}
+    JointLocalPos: {x: -0.12194261, y: 0.60420984, z: 0.024189185}
     IsBroken: 0
   - NodeA: 10
     NodeB: 12
     JointStrength: 37
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.12194261, y: 0.6042099, z: 0.010353088}
+    JointLocalPos: {x: -0.12194261, y: 0.60420984, z: 0.010352651}
     IsBroken: 0
   - NodeA: 10
     NodeB: 13
     JointStrength: 37
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010244057, y: 0.6042099, z: 0.19522858}
+    JointLocalPos: {x: -0.010244058, y: 0.60420984, z: 0.19522668}
     IsBroken: 0
   - NodeA: 10
     NodeB: 14
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.0068161935, y: 0.6042099, z: 0.054317474}
+    JointLocalPos: {x: -0.006816196, y: 0.60420984, z: 0.054315727}
     IsBroken: 0
   - NodeA: 10
     NodeB: 15
     JointStrength: 37
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010614768, y: 0.6042099, z: 0.010292053}
+    JointLocalPos: {x: -0.0106147695, y: 0.60420984, z: 0.010290394}
     IsBroken: 0
   - NodeA: 10
     NodeB: 16
     JointStrength: 37
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010614768, y: 0.6042099, z: 0.010292053}
+    JointLocalPos: {x: -0.0106147695, y: 0.60420984, z: 0.010290394}
     IsBroken: 0
   - NodeA: 10
     NodeB: 17
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.010906756, y: 0.6042099, z: 0.054317474}
+    JointLocalPos: {x: 0.010906757, y: 0.60420984, z: 0.054315727}
     IsBroken: 0
   - NodeA: 10
     NodeB: 18
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.039999813, y: 0.6042099, z: 0.19522858}
+    JointLocalPos: {x: -0.039999817, y: 0.60420984, z: 0.19522668}
     IsBroken: 0
   - NodeA: 10
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.12194261, y: 0.6042099, z: 0.049568176}
+    JointLocalPos: {x: -0.12194261, y: 0.60420984, z: 0.049568243}
     IsBroken: 0
   - NodeA: 10
     NodeB: 20
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.09231727, y: 0.6042099, z: 0.013866425}
+    JointLocalPos: {x: -0.09231727, y: 0.60420984, z: 0.013866002}
     IsBroken: 0
   - NodeA: 10
     NodeB: 21
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.09231727, y: 0.6042099, z: 0.013866425}
+    JointLocalPos: {x: -0.09231727, y: 0.60420984, z: 0.013866002}
     IsBroken: 0
   - NodeA: 10
     NodeB: 22
     JointStrength: 37
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01035209, y: 0.6042099, z: 0.012748718}
+    JointLocalPos: {x: 0.010352086, y: 0.60420984, z: 0.012747975}
     IsBroken: 0
   - NodeA: 10
     NodeB: 23
     JointStrength: 37
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.12194261, y: 0.507349, z: 0.19522858}
+    JointLocalPos: {x: -0.12194261, y: 0.507349, z: 0.19522668}
     IsBroken: 0
   - NodeA: 11
     NodeB: 12
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.23349723, y: 0.6042099, z: -0.016361237}
+    JointLocalPos: {x: -0.23349723, y: 0.60420996, z: -0.016361352}
     IsBroken: 0
   - NodeA: 11
     NodeB: 13
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010244057, y: 0.6042099, z: -0.010543823}
+    JointLocalPos: {x: -0.010244058, y: 0.60420996, z: -0.010542115}
     IsBroken: 0
   - NodeA: 11
     NodeB: 14
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.0068161935, y: 0.6042099, z: -0.016361237}
+    JointLocalPos: {x: -0.006816196, y: 0.60420996, z: -0.016361352}
     IsBroken: 0
   - NodeA: 11
     NodeB: 15
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010614768, y: 0.6042099, z: -0.016361237}
+    JointLocalPos: {x: -0.0106147695, y: 0.60420996, z: -0.016361352}
     IsBroken: 0
   - NodeA: 11
     NodeB: 16
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010614768, y: 0.6042099, z: -0.016361237}
+    JointLocalPos: {x: -0.0106147695, y: 0.60420996, z: -0.016361352}
     IsBroken: 0
   - NodeA: 11
     NodeB: 17
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.009049892, y: 0.6042099, z: -0.016361237}
+    JointLocalPos: {x: 0.009049893, y: 0.60420996, z: -0.016361352}
     IsBroken: 0
   - NodeA: 11
     NodeB: 18
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.039999813, y: 0.6042099, z: -0.012023926}
+    JointLocalPos: {x: -0.039999817, y: 0.60420996, z: -0.012024282}
     IsBroken: 0
   - NodeA: 11
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.23214294, y: 0.6042099, z: -0.016361237}
+    JointLocalPos: {x: -0.23214294, y: 0.60420996, z: -0.016361352}
     IsBroken: 0
   - NodeA: 11
     NodeB: 20
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.09231727, y: 0.6042099, z: -0.016361237}
+    JointLocalPos: {x: -0.09231727, y: 0.60420996, z: -0.016361352}
     IsBroken: 0
   - NodeA: 11
     NodeB: 21
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.09231727, y: 0.6042099, z: -0.016361237}
+    JointLocalPos: {x: -0.09231727, y: 0.60420996, z: -0.016361352}
     IsBroken: 0
   - NodeA: 11
     NodeB: 22
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.008528084, y: 0.6042099, z: -0.016361237}
+    JointLocalPos: {x: 0.008528081, y: 0.60420996, z: -0.016361352}
     IsBroken: 0
   - NodeA: 11
     NodeB: 23
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.23349723, y: 0.507349, z: -0.016361237}
+    JointLocalPos: {x: -0.23349723, y: 0.507349, z: -0.016361352}
     IsBroken: 0
   - NodeA: 12
     NodeB: 13
     JointStrength: 39
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010244057, y: 0.60421, z: -0.010543823}
+    JointLocalPos: {x: -0.010244058, y: 0.60421, z: -0.010542115}
     IsBroken: 0
   - NodeA: 12
     NodeB: 14
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.0068161935, y: 0.60421, z: -0.02640915}
+    JointLocalPos: {x: -0.006816196, y: 0.60421, z: -0.02640968}
     IsBroken: 0
   - NodeA: 12
     NodeB: 15
     JointStrength: 40
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010614768, y: 0.60421, z: -0.17121506}
+    JointLocalPos: {x: -0.0106147695, y: 0.60421, z: -0.17121364}
     IsBroken: 0
   - NodeA: 12
     NodeB: 16
     JointStrength: 40
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.010614768, y: 0.60421, z: -0.17121506}
+    JointLocalPos: {x: -0.0106147695, y: 0.60421, z: -0.17121364}
     IsBroken: 0
   - NodeA: 12
     NodeB: 17
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01090689, y: 0.60421, z: -0.02640915}
+    JointLocalPos: {x: 0.010906891, y: 0.60421, z: -0.026409687}
     IsBroken: 0
   - NodeA: 12
     NodeB: 18
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.039999813, y: 0.60421, z: -0.012023926}
+    JointLocalPos: {x: -0.039999817, y: 0.60421, z: -0.012024282}
     IsBroken: 0
   - NodeA: 12
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.15329584, y: 0.60421, z: -0.035079956}
+    JointLocalPos: {x: -0.15329584, y: 0.60421, z: -0.03507983}
     IsBroken: 0
   - NodeA: 12
     NodeB: 20
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.09231727, y: 0.60421, z: -0.17121506}
+    JointLocalPos: {x: -0.09231727, y: 0.60421, z: -0.17121364}
     IsBroken: 0
   - NodeA: 12
     NodeB: 21
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.09231727, y: 0.60421, z: -0.17121506}
+    JointLocalPos: {x: -0.09231727, y: 0.60421, z: -0.17121364}
     IsBroken: 0
   - NodeA: 12
     NodeB: 22
     JointStrength: 37
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01035209, y: 0.60421, z: -0.17121506}
+    JointLocalPos: {x: 0.010352086, y: 0.60421, z: -0.17121364}
     IsBroken: 0
   - NodeA: 12
     NodeB: 23
     JointStrength: 41
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.15329584, y: 0.507349, z: -0.17121506}
+    JointLocalPos: {x: -0.15329584, y: 0.507349, z: -0.17121364}
     IsBroken: 0
   - NodeA: 13
     NodeB: 14
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18354468, y: 0.6042099, z: 0.054317474}
+    JointLocalPos: {x: 0.18354467, y: 0.6042099, z: 0.054315727}
     IsBroken: 0
   - NodeA: 13
     NodeB: 15
     JointStrength: 39
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18354468, y: 0.6042099, z: 0.010292053}
+    JointLocalPos: {x: 0.18354467, y: 0.6042099, z: 0.010290394}
     IsBroken: 0
   - NodeA: 13
     NodeB: 16
     JointStrength: 39
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18354468, y: 0.6042099, z: 0.010292053}
+    JointLocalPos: {x: 0.18354467, y: 0.6042099, z: 0.010290394}
     IsBroken: 0
   - NodeA: 13
     NodeB: 17
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18354468, y: 0.6042099, z: 0.054317474}
+    JointLocalPos: {x: 0.18354467, y: 0.6042099, z: 0.054315727}
     IsBroken: 0
   - NodeA: 13
     NodeB: 18
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.044225857, y: 0.6042099, z: 0.13829422}
+    JointLocalPos: {x: 0.044225853, y: 0.6042099, z: 0.13829611}
     IsBroken: 0
   - NodeA: 13
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.03528981, y: 0.6042099, z: 0.049568176}
+    JointLocalPos: {x: 0.035289813, y: 0.6042099, z: 0.049568243}
     IsBroken: 0
   - NodeA: 13
     NodeB: 20
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.037707582, y: 0.6042099, z: 0.013866425}
+    JointLocalPos: {x: 0.03770758, y: 0.6042099, z: 0.013866002}
     IsBroken: 0
   - NodeA: 13
     NodeB: 21
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.037707582, y: 0.6042099, z: 0.013866425}
+    JointLocalPos: {x: 0.03770758, y: 0.6042099, z: 0.013866002}
     IsBroken: 0
   - NodeA: 13
     NodeB: 22
     JointStrength: 37
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18354468, y: 0.6042099, z: 0.012748718}
+    JointLocalPos: {x: 0.18354467, y: 0.6042099, z: 0.012747975}
     IsBroken: 0
   - NodeA: 13
     NodeB: 23
     JointStrength: 39
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.18354468, y: 0.507349, z: 0.13829422}
+    JointLocalPos: {x: 0.18354467, y: 0.507349, z: 0.13829611}
     IsBroken: 0
   - NodeA: 14
     NodeB: 15
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.23344116, y: 0.6042099, z: 0.010292053}
+    JointLocalPos: {x: 0.23344117, y: 0.6042099, z: 0.010290394}
     IsBroken: 0
   - NodeA: 14
     NodeB: 16
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.23344116, y: 0.6042099, z: 0.010292053}
+    JointLocalPos: {x: 0.23344117, y: 0.6042099, z: 0.010290394}
     IsBroken: 0
   - NodeA: 14
     NodeB: 17
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.23344116, y: 0.6042099, z: 0.013954163}
+    JointLocalPos: {x: 0.23344117, y: 0.6042099, z: 0.0139530245}
     IsBroken: 0
   - NodeA: 14
     NodeB: 18
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.044225857, y: 0.6042099, z: 0.013954163}
+    JointLocalPos: {x: 0.044225853, y: 0.6042099, z: 0.0139530245}
     IsBroken: 0
   - NodeA: 14
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.03528981, y: 0.6042099, z: 0.013954163}
+    JointLocalPos: {x: 0.035289813, y: 0.6042099, z: 0.0139530245}
     IsBroken: 0
   - NodeA: 14
     NodeB: 20
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.037707582, y: 0.6042099, z: 0.013866425}
+    JointLocalPos: {x: 0.03770758, y: 0.6042099, z: 0.013866002}
     IsBroken: 0
   - NodeA: 14
     NodeB: 21
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.037707582, y: 0.6042099, z: 0.013866425}
+    JointLocalPos: {x: 0.03770758, y: 0.6042099, z: 0.013866002}
     IsBroken: 0
   - NodeA: 14
     NodeB: 22
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.23344116, y: 0.6042099, z: 0.012748718}
+    JointLocalPos: {x: 0.23344117, y: 0.6042099, z: 0.012747975}
     IsBroken: 0
   - NodeA: 14
     NodeB: 23
     JointStrength: 20
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.23344116, y: 0.507349, z: 0.013954163}
+    JointLocalPos: {x: 0.23344117, y: 0.507349, z: 0.0139530245}
     IsBroken: 0
   - NodeA: 15
     NodeB: 16
     JointStrength: 40
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.1479104, y: 0.6042099, z: -0.17578125}
+    JointLocalPos: {x: 0.14791039, y: 0.6042099, z: -0.17578043}
     IsBroken: 0
   - NodeA: 15
     NodeB: 17
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.1479104, y: 0.6042099, z: -0.02640915}
+    JointLocalPos: {x: 0.14791039, y: 0.6042099, z: -0.026409687}
     IsBroken: 0
   - NodeA: 15
     NodeB: 18
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.044225857, y: 0.6042099, z: -0.012023926}
+    JointLocalPos: {x: 0.044225853, y: 0.6042099, z: -0.012024282}
     IsBroken: 0
   - NodeA: 15
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.03528981, y: 0.6042099, z: -0.035079956}
+    JointLocalPos: {x: 0.035289813, y: 0.6042099, z: -0.03507983}
     IsBroken: 0
   - NodeA: 15
     NodeB: 20
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.037707582, y: 0.6042099, z: -0.17578125}
+    JointLocalPos: {x: 0.03770758, y: 0.6042099, z: -0.17578043}
     IsBroken: 0
   - NodeA: 15
     NodeB: 21
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.037707582, y: 0.6042099, z: -0.17578125}
+    JointLocalPos: {x: 0.03770758, y: 0.6042099, z: -0.17578043}
     IsBroken: 0
   - NodeA: 15
     NodeB: 22
     JointStrength: 37
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.1479104, y: 0.6042099, z: -0.17578125}
+    JointLocalPos: {x: 0.14791039, y: 0.6042099, z: -0.17578043}
     IsBroken: 0
   - NodeA: 15
     NodeB: 23
     JointStrength: 40
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.1479104, y: 0.507349, z: -0.17578125}
+    JointLocalPos: {x: 0.14791039, y: 0.507349, z: -0.17578043}
     IsBroken: 0
   - NodeA: 16
     NodeB: 17
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.1479104, y: 0.6042099, z: -0.02640915}
+    JointLocalPos: {x: 0.14791039, y: 0.6042099, z: -0.026409687}
     IsBroken: 0
   - NodeA: 16
     NodeB: 18
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.044225857, y: 0.6042099, z: -0.012023926}
+    JointLocalPos: {x: 0.044225853, y: 0.6042099, z: -0.012024282}
     IsBroken: 0
   - NodeA: 16
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.03528981, y: 0.6042099, z: -0.035079956}
+    JointLocalPos: {x: 0.035289813, y: 0.6042099, z: -0.03507983}
     IsBroken: 0
   - NodeA: 16
     NodeB: 20
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.037707582, y: 0.6042099, z: -0.17578125}
+    JointLocalPos: {x: 0.03770758, y: 0.6042099, z: -0.17578043}
     IsBroken: 0
   - NodeA: 16
     NodeB: 21
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.037707582, y: 0.6042099, z: -0.17578125}
+    JointLocalPos: {x: 0.03770758, y: 0.6042099, z: -0.17578043}
     IsBroken: 0
   - NodeA: 16
     NodeB: 22
     JointStrength: 37
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.1479104, y: 0.6042099, z: -0.17578125}
+    JointLocalPos: {x: 0.14791039, y: 0.6042099, z: -0.17578043}
     IsBroken: 0
   - NodeA: 16
     NodeB: 23
     JointStrength: 40
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.1479104, y: 0.507349, z: -0.17578125}
+    JointLocalPos: {x: 0.14791039, y: 0.507349, z: -0.17578043}
     IsBroken: 0
   - NodeA: 17
     NodeB: 18
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.044225857, y: 0.80208325, z: 0.013954163}
+    JointLocalPos: {x: 0.044225853, y: 0.80208325, z: 0.01395302}
     IsBroken: 0
   - NodeA: 17
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.03528981, y: 0.80208325, z: 0.013954163}
+    JointLocalPos: {x: 0.035289813, y: 0.80208325, z: 0.01395302}
     IsBroken: 0
   - NodeA: 17
     NodeB: 20
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.037707582, y: 0.80208325, z: 0.013866425}
+    JointLocalPos: {x: 0.03770758, y: 0.80208325, z: 0.013866002}
     IsBroken: 0
   - NodeA: 17
     NodeB: 21
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.037707582, y: 0.80208325, z: 0.013866425}
+    JointLocalPos: {x: 0.03770758, y: 0.80208325, z: 0.013866002}
     IsBroken: 0
   - NodeA: 17
     NodeB: 22
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.1449555, y: 0.80208325, z: 0.012748718}
+    JointLocalPos: {x: 0.14495549, y: 0.80208325, z: 0.012747975}
     IsBroken: 0
   - NodeA: 17
     NodeB: 23
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.1449555, y: 0.507349, z: 0.013954163}
+    JointLocalPos: {x: 0.14495549, y: 0.507349, z: 0.01395302}
     IsBroken: 0
   - NodeA: 18
     NodeB: 19
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0021130145, y: 0.80208325, z: 0.049568176}
+    JointLocalPos: {x: 0.0021130182, y: 0.80208325, z: 0.049568243}
     IsBroken: 0
   - NodeA: 18
     NodeB: 20
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0021130145, y: 0.80208325, z: 0.013866425}
+    JointLocalPos: {x: 0.0021130182, y: 0.80208325, z: 0.013866002}
     IsBroken: 0
   - NodeA: 18
     NodeB: 21
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0021130145, y: 0.80208325, z: 0.013866425}
+    JointLocalPos: {x: 0.0021130182, y: 0.80208325, z: 0.013866002}
     IsBroken: 0
   - NodeA: 18
     NodeB: 22
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01035209, y: 0.80208325, z: 0.012748718}
+    JointLocalPos: {x: 0.010352086, y: 0.80208325, z: 0.012747975}
     IsBroken: 0
   - NodeA: 18
     NodeB: 23
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.0021130145, y: 0.507349, z: 0.12093353}
+    JointLocalPos: {x: 0.0021130182, y: 0.507349, z: 0.120933175}
     IsBroken: 0
   - NodeA: 19
     NodeB: 20
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.09231727, y: 0.80208325, z: 0.00724411}
+    JointLocalPos: {x: -0.09231727, y: 0.80208325, z: 0.0072442065}
     IsBroken: 0
   - NodeA: 19
     NodeB: 21
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.09231727, y: 0.80208325, z: 0.00724411}
+    JointLocalPos: {x: -0.09231727, y: 0.80208325, z: 0.0072442065}
     IsBroken: 0
   - NodeA: 19
     NodeB: 22
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01035209, y: 0.80208325, z: 0.00724411}
+    JointLocalPos: {x: 0.010352086, y: 0.80208325, z: 0.0072442065}
     IsBroken: 0
   - NodeA: 19
     NodeB: 23
     JointStrength: 13
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.098426566, y: 0.507349, z: 0.00724411}
+    JointLocalPos: {x: -0.098426566, y: 0.507349, z: 0.0072442065}
     IsBroken: 0
   - NodeA: 20
     NodeB: 21
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.027304843, y: 0.80208325, z: -0.10756683}
+    JointLocalPos: {x: -0.027304847, y: 0.80208325, z: -0.10756586}
     IsBroken: 0
   - NodeA: 20
     NodeB: 22
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01035209, y: 0.80208325, z: -0.10756683}
+    JointLocalPos: {x: 0.010352086, y: 0.80208325, z: -0.10756586}
     IsBroken: 0
   - NodeA: 20
     NodeB: 23
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.027304843, y: 0.507349, z: -0.10756683}
+    JointLocalPos: {x: -0.027304847, y: 0.507349, z: -0.10756586}
     IsBroken: 0
   - NodeA: 21
     NodeB: 22
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.01035209, y: 0.80208325, z: -0.10756683}
+    JointLocalPos: {x: 0.010352086, y: 0.80208325, z: -0.10756586}
     IsBroken: 0
   - NodeA: 21
     NodeB: 23
     JointStrength: 15
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.027304843, y: 0.507349, z: -0.10756683}
+    JointLocalPos: {x: -0.027304847, y: 0.507349, z: -0.10756586}
     IsBroken: 0
   - NodeA: 22
     NodeB: 23
     JointStrength: 37
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.1563466, y: 0.507349, z: -0.12426758}
+    JointLocalPos: {x: 0.1563466, y: 0.507349, z: -0.12426798}
     IsBroken: 0
   _debugLogImpacts: 0
 --- !u!1 &1785822507734974601 stripped
@@ -2366,11 +2396,6 @@ MeshRenderer:
   m_CorrespondingSourceObject: {fileID: -9147466543987504872, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!23 &2016052405903301166 stripped
-MeshRenderer:
-  m_CorrespondingSourceObject: {fileID: -9138708274490125342, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
-  m_PrefabInstance: {fileID: 1933941743932656076}
-  m_PrefabAsset: {fileID: 0}
 --- !u!23 &2079614041260298125 stripped
 MeshRenderer:
   m_CorrespondingSourceObject: {fileID: 435433228033836609, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
@@ -2386,7 +2411,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 429340125561778761, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &1954623214104006127
+--- !u!65 &3148836407703095964
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2412,7 +2437,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 431033310057569065, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &4509540725566507836
+--- !u!65 &2128820988702965365
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2443,7 +2468,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: -4951415434784773869, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &1119911236283095476
+--- !u!65 &796575636388804404
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2474,7 +2499,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 4490680429319748464, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &7454460919444316246
+--- !u!65 &2292203142436600808
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2500,7 +2525,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 4450908951402061483, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &4161784375587661708
+--- !u!65 &383092217990173582
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2536,7 +2561,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3531504196433366752, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &7984715924270330040
+--- !u!65 &3369558103967076268
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2577,7 +2602,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: -6028312799891753758, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &567558753254564102
+--- !u!65 &4701174385292642806
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2598,17 +2623,12 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.38757744, y: 0.29089084, z: 0.29767644}
   m_Center: {x: 0.18363254, y: 0.14523722, z: 0.1382961}
---- !u!33 &4152140977209634681 stripped
-MeshFilter:
-  m_CorrespondingSourceObject: {fileID: 2542814141543589557, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
-  m_PrefabInstance: {fileID: 1933941743932656076}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &4199897516976294619 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2350796882207114007, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &7555205472220611235
+--- !u!65 &2528638683406419173
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2634,7 +2654,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: -6822582045128078898, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &1577278138764620460
+--- !u!65 &913854969683283250
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2655,17 +2675,12 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.48051473, y: 0.29089084, z: 0.08072541}
   m_Center: {x: 0.23352905, y: 0.14523722, z: 0.013953015}
---- !u!23 &4328571601521341483 stripped
-MeshRenderer:
-  m_CorrespondingSourceObject: {fileID: -6429854710842114585, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
-  m_PrefabInstance: {fileID: 1933941743932656076}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &4614575281135856511 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -2675984794524753229, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &1225573859932937756
+--- !u!65 &2541955347805767636
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2701,19 +2716,9 @@ MeshRenderer:
   m_CorrespondingSourceObject: {fileID: 6855074173062379325, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!23 &5043199554931644344 stripped
-MeshRenderer:
-  m_CorrespondingSourceObject: {fileID: -2365596503541801356, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
-  m_PrefabInstance: {fileID: 1933941743932656076}
-  m_PrefabAsset: {fileID: 0}
 --- !u!33 &5057816260112698409 stripped
 MeshFilter:
   m_CorrespondingSourceObject: {fileID: 6694113566281270757, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
-  m_PrefabInstance: {fileID: 1933941743932656076}
-  m_PrefabAsset: {fileID: 0}
---- !u!33 &5148145535119119238 stripped
-MeshFilter:
-  m_CorrespondingSourceObject: {fileID: -2474905207340918198, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &5185198689516391308 stripped
@@ -2721,7 +2726,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: -2512098774703816128, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &3997053069430470592
+--- !u!65 &5039584146136805411
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2747,7 +2752,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: -3310580972251299165, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &2632236456232069649
+--- !u!65 &3181374287953846697
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2773,7 +2778,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: -3240943859759636219, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &2730965829526830727
+--- !u!65 &6391213047379443890
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2799,24 +2804,9 @@ MeshRenderer:
   m_CorrespondingSourceObject: {fileID: -3023824720819246359, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!33 &5635996861066387471 stripped
-MeshFilter:
-  m_CorrespondingSourceObject: {fileID: -3107016940934927933, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
-  m_PrefabInstance: {fileID: 1933941743932656076}
-  m_PrefabAsset: {fileID: 0}
---- !u!33 &5693462690009286418 stripped
-MeshFilter:
-  m_CorrespondingSourceObject: {fileID: 6184994677408026334, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
-  m_PrefabInstance: {fileID: 1933941743932656076}
-  m_PrefabAsset: {fileID: 0}
 --- !u!33 &5911500605231169989 stripped
 MeshFilter:
   m_CorrespondingSourceObject: {fileID: -3972346670449407991, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
-  m_PrefabInstance: {fileID: 1933941743932656076}
-  m_PrefabAsset: {fileID: 0}
---- !u!33 &5948909362095510490 stripped
-MeshFilter:
-  m_CorrespondingSourceObject: {fileID: 5213048848705198614, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
 --- !u!33 &5995951300715842213 stripped
@@ -2829,7 +2819,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: -4342792540296878986, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &3027155912305443133
+--- !u!65 &5890739713270304920
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2855,7 +2845,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 8686959662456251666, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &3246419301623148764
+--- !u!65 &4203844589176001181
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2901,7 +2891,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 8425334999742199422, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &3205709515277154984
+--- !u!65 &3135746496095081069
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2952,7 +2942,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: -1374370513243848400, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &4609945062965849680
+--- !u!65 &6663316145660328244
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2988,7 +2978,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: -2273902915279794873, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &1931014564978923905
+--- !u!65 &5582739797798692457
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -3017,10 +3007,5 @@ MeshRenderer:
 --- !u!23 &8901642594129814979 stripped
 MeshRenderer:
   m_CorrespondingSourceObject: {fileID: -2207255282935927793, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
-  m_PrefabInstance: {fileID: 1933941743932656076}
-  m_PrefabAsset: {fileID: 0}
---- !u!23 &9007883736502738558 stripped
-MeshRenderer:
-  m_CorrespondingSourceObject: {fileID: 7481837210030069682, guid: 2f070b6f1b2bb4445b7bae055193b6ee, type: 3}
   m_PrefabInstance: {fileID: 1933941743932656076}
   m_PrefabAsset: {fileID: 0}

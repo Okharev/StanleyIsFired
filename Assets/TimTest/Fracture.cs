@@ -7,12 +7,20 @@ using UnityEngine;
 /// impact-propagating 3D Voronoi fracturing (higher shard frequency toward the impact point,
 /// impulse threshold, momentum-conserving shard physics, and progressive shockwave detachment).
 /// Supports real physics collisions (hammers, thrown objects, falls), simulated physical impacts,
-/// and Editor preview / prefab baking.
+/// per-submesh FBX fracture filtering, and Editor preview / prefab baking.
 /// </summary>
 [RequireComponent(typeof(MeshFilter), typeof(MeshRenderer))]
 [DisallowMultipleComponent]
 public class Fracture : MonoBehaviour
 {
+    [Header("Submesh Filtering")]
+    [SubmeshMask]
+    [Tooltip("Select which submeshes of this FBX mesh are fracturable. Unselected submeshes stay intact.")]
+    public int fracturableSubmeshMask = -1;
+
+    [Tooltip("On partial submesh fracture, swap any MeshCollider on this object to the intact remainder mesh instead of disabling all colliders.")]
+    public bool keepIntactMeshCollider = true;
+
     [Header("Physical Impact Thresholds")]
     [Tooltip("Automatically fracture when struck in OnCollisionEnter with enough physical impulse.")]
     public bool enablePhysicsFracture = true;
@@ -141,8 +149,16 @@ public class Fracture : MonoBehaviour
     private bool _isFractured;
     private bool _cachedRbHadKinematic;
     private bool _cachedRbHadGravity;
+    private float _cachedRbOriginalMass;
     private Collider[] _cachedColliders;
     private bool[] _cachedColliderStates;
+
+    // Partial submesh restore state
+    private bool _swappedToIntactMesh;
+    private Mesh _cachedOriginalMesh;
+    private Material[] _cachedOriginalMaterials;
+    private MeshCollider _cachedSwappedMeshCollider;
+    private Mesh _cachedSwappedColliderMesh;
 
     public bool IsFractured => _isFractured;
     public float LastImpactImpulse { get; private set; }
@@ -196,7 +212,6 @@ public class Fracture : MonoBehaviour
         if (!enablePhysicsFracture || _isFractured || collision == null || collision.contactCount == 0)
             return;
 
-        // Average contact point & inward normal (Unity ContactPoint.normal points from otherCollider into thisCollider).
         Vector3 avgPoint = Vector3.zero;
         Vector3 avgNormal = Vector3.zero;
         int count = collision.contactCount;
@@ -242,7 +257,6 @@ public class Fracture : MonoBehaviour
         {
             impactImpulse = collision.impulse.magnitude;
 
-            // Fallback if PhysX reported zero impulse (e.g., kinematic striker without FractureImpactor).
             if (impactImpulse < 1e-4f && collision.rigidbody != null)
             {
                 float strikerMass = Mathf.Max(0.05f, collision.rigidbody.mass);
@@ -267,15 +281,9 @@ public class Fracture : MonoBehaviour
             }
         }
 
-        // Note: PhysX already applied collision impulse if sub-threshold, so applySubThresholdKnock is false here.
         ApplyPhysicalImpact(avgPoint, impactDir, impactImpulse, impactor, applySubThresholdKnock: false);
     }
 
-    /// <summary>
-    /// Evaluates a physical impact (impulse in N*s = mass * speed) at <paramref name="worldImpactPoint"/>.
-    /// Fractures the asset if <paramref name="impactImpulse"/> meets or exceeds <see cref="breakImpulseThreshold"/>;
-    /// otherwise optionally applies a real physical knock if this asset has a dynamic Rigidbody.
-    /// </summary>
     public FractureWaveController ApplyPhysicalImpact(
         Vector3 worldImpactPoint,
         Vector3 worldImpactDirection,
@@ -294,9 +302,8 @@ public class Fracture : MonoBehaviour
         if (dir.sqrMagnitude < 1e-6f)
             dir = transform.TransformDirection(previewImpactLocalDirection).normalized;
 
-        if (LastImpactImpulse < breakImpulseThreshold)
+        if (LastImpactImpulse < breakImpulseThreshold || fracturableSubmeshMask == 0)
         {
-            // Sub-threshold hit: do not shatter, but apply real physical force if simulated / trigger-based.
             if (applySubThresholdKnock && _attachedRb != null && !_attachedRb.isKinematic && LastImpactImpulse > 1e-4f)
                 _attachedRb.AddForceAtPosition(dir * LastImpactImpulse, worldImpactPoint, ForceMode.Impulse);
 
@@ -306,10 +313,6 @@ public class Fracture : MonoBehaviour
         return ExecutePhysicalFracture(worldImpactPoint, dir, LastImpactImpulse, impactor);
     }
 
-    /// <summary>
-    /// Forces a fracture at <paramref name="worldImpactPoint"/> using <paramref name="impactImpulse"/>
-    /// (defaults to <see cref="maxImpactImpulse"/> if negative).
-    /// </summary>
     public FractureWaveController FractureAt(Vector3 worldImpactPoint, float impactImpulse = -1f)
     {
         Vector3 dir = transform.position - worldImpactPoint;
@@ -318,16 +321,12 @@ public class Fracture : MonoBehaviour
         return FractureAt(worldImpactPoint, dir.normalized, impactImpulse);
     }
 
-    /// <summary>
-    /// Forces a fracture at <paramref name="worldImpactPoint"/> along <paramref name="worldImpactDirection"/>
-    /// driven by <paramref name="impactImpulse"/> (defaults to <see cref="maxImpactImpulse"/> if negative).
-    /// </summary>
     public FractureWaveController FractureAt(
         Vector3 worldImpactPoint,
         Vector3 worldImpactDirection,
         float impactImpulse = -1f)
     {
-        if (_isFractured)
+        if (_isFractured || fracturableSubmeshMask == 0)
             return _runtimeContainer;
 
         float effectiveImpulse = impactImpulse >= 0f ? impactImpulse : maxImpactImpulse;
@@ -340,9 +339,6 @@ public class Fracture : MonoBehaviour
         return ExecutePhysicalFracture(worldImpactPoint, dir, effectiveImpulse, impactor: null);
     }
 
-    /// <summary>
-    /// Restores the original intact mesh, colliders, and Rigidbody and destroys the runtime fractured shards.
-    /// </summary>
     public void ResetFracture()
     {
         if (!_isFractured)
@@ -358,9 +354,16 @@ public class Fracture : MonoBehaviour
         _isFractured = false;
     }
 
-    /// <summary>
-    /// Builds a complete fractured shard hierarchy (used by Runtime, Editor Preview, and Editor Bake).
-    /// </summary>
+    public PartitionedMeshResult GetPartitionedSourceMesh()
+    {
+        MeshFilter mf = GetComponent<MeshFilter>();
+        MeshRenderer mr = GetComponent<MeshRenderer>();
+        if (mf == null || mr == null || mf.sharedMesh == null)
+            return default;
+
+        return SubmeshFracturePartitioner.GetOrBuild(mf.sharedMesh, mr.sharedMaterials, fracturableSubmeshMask);
+    }
+
     public FractureWaveController BuildFracturedContainer(
         Vector3 impactPointMetric,
         Vector3 impactDirectionMetric,
@@ -378,7 +381,41 @@ public class Fracture : MonoBehaviour
             return null;
         }
 
-        Mesh sourceMesh = mf.sharedMesh;
+        PartitionedMeshResult partition = SubmeshFracturePartitioner.GetOrBuild(
+            mf.sharedMesh,
+            mr.sharedMaterials,
+            fracturableSubmeshMask);
+
+        if (!partition.HasFracturable)
+        {
+            Debug.LogWarning($"[Fracture] '{name}' has no fracturable submeshes selected.", this);
+            return null;
+        }
+
+        return BuildFracturedContainerFromPartition(
+            mr,
+            in partition,
+            impactPointMetric,
+            impactDirectionMetric,
+            seedOverride,
+            parent,
+            markRuntimeMeshesForCleanup,
+            shardCountOverride,
+            concentrationOverride);
+    }
+
+    private FractureWaveController BuildFracturedContainerFromPartition(
+        MeshRenderer mr,
+        in PartitionedMeshResult partition,
+        Vector3 impactPointMetric,
+        Vector3 impactDirectionMetric,
+        int seedOverride,
+        Transform parent,
+        bool markRuntimeMeshesForCleanup,
+        int shardCountOverride,
+        float concentrationOverride)
+    {
+        Mesh sourceMesh = partition.FracturableMesh;
         if (!sourceMesh.isReadable)
         {
             Debug.LogError(
@@ -420,22 +457,22 @@ public class Fracture : MonoBehaviour
             return null;
         }
 
-        // Prepare shard material array.
-        Material[] origMats = mr.sharedMaterials;
+        Material[] origMats = partition.FracturableMaterials;
         Material[] shardMats = new Material[totalSubmeshes];
         for (int i = 0; i < origSubmeshCount; i++)
             shardMats[i] = (origMats != null && i < origMats.Length) ? origMats[i] : null;
         if (useSeparateInsideMat)
             shardMats[capSubmeshIndex] = insideMaterial;
 
-        // Compute total volume for physically accurate mass distribution.
         float totalVolume = 0f;
         for (int i = 0; i < shardDataList.Count; i++)
             totalVolume += shardDataList[i].Volume;
         totalVolume = Mathf.Max(1e-6f, totalVolume);
 
         Rigidbody rb = _attachedRb != null ? _attachedRb : GetComponent<Rigidbody>();
-        float effectiveTotalMass = rb != null ? rb.mass : Mathf.Max(0.05f, totalMass);
+        float baseMass = rb != null ? rb.mass : Mathf.Max(0.05f, totalMass);
+        float massRatio = partition.HasIntact ? Mathf.Clamp(partition.FracturableAreaRatio, 0.05f, 0.95f) : 1f;
+        float effectiveTotalMass = Mathf.Max(0.05f, baseMass * massRatio);
 
         GameObject rootObj = new GameObject($"{name}_Fractured");
         rootObj.transform.SetParent(parent, false);
@@ -510,11 +547,11 @@ public class Fracture : MonoBehaviour
 
     public List<Vector3> GetPreviewSeedsMetric()
     {
-        MeshFilter mf = GetComponent<MeshFilter>();
-        if (mf == null || mf.sharedMesh == null)
+        PartitionedMeshResult partition = GetPartitionedSourceMesh();
+        if (!partition.HasFracturable)
             return new List<Vector3>();
 
-        Bounds localBounds = mf.sharedMesh.bounds;
+        Bounds localBounds = partition.FracturableMesh.bounds;
         Vector3 scale = transform.lossyScale;
         Vector3 absScale = new Vector3(Mathf.Abs(scale.x), Mathf.Abs(scale.y), Mathf.Abs(scale.z));
         Bounds metricBounds = new Bounds(
@@ -542,6 +579,19 @@ public class Fracture : MonoBehaviour
             editorPreviewContainer = null;
         }
 
+        MeshFilter mf = GetComponent<MeshFilter>();
+        MeshRenderer mr = GetComponent<MeshRenderer>();
+        if (mf == null || mr == null || mf.sharedMesh == null)
+            return null;
+
+        PartitionedMeshResult partition = SubmeshFracturePartitioner.GetOrBuild(
+            mf.sharedMesh,
+            mr.sharedMaterials,
+            fracturableSubmeshMask);
+
+        if (!partition.HasFracturable)
+            return null;
+
         float intensity = Mathf.InverseLerp(
             breakImpulseThreshold,
             Mathf.Max(breakImpulseThreshold + 0.01f, maxImpactImpulse),
@@ -559,7 +609,6 @@ public class Fracture : MonoBehaviour
             ? propagationDuration * Mathf.Lerp(1.15f, 0.4f, intensity)
             : propagationDuration;
 
-        // Use cached pre-collision velocity for dynamic targets to avoid double-counting PhysX collision impulse.
         Vector3 inheritedVel = (_attachedRb != null && !_attachedRb.isKinematic) ? _preCollisionVelocity : Vector3.zero;
         Vector3 inheritedAngVel = (_attachedRb != null && !_attachedRb.isKinematic) ? _preCollisionAngularVelocity : Vector3.zero;
 
@@ -577,7 +626,9 @@ public class Fracture : MonoBehaviour
             Vector3 impactMetric = WorldToMetricPoint(worldImpactPoint);
             Vector3 dirMetric = Quaternion.Inverse(transform.rotation) * worldImpactDirection;
 
-            waveController = BuildFracturedContainer(
+            waveController = BuildFracturedContainerFromPartition(
+                mr,
+                in partition,
                 impactMetric,
                 dirMetric,
                 randomSeed,
@@ -590,7 +641,7 @@ public class Fracture : MonoBehaviour
                 return null;
         }
 
-        HideOriginalObject(_attachedRb);
+        ApplyPostFractureState(_attachedRb, mf, mr, in partition);
         _runtimeContainer = waveController;
         _isFractured = true;
 
@@ -604,7 +655,6 @@ public class Fracture : MonoBehaviour
             inheritedAngVel,
             recalculateDistances: preBakedPrefab != null);
 
-        // Allow a dynamic hammer to follow through cleanly after subtracting absorbed fracture momentum.
         if (impactor != null)
         {
             float absorbedImpulse = Mathf.Min(impactImpulse, breakImpulseThreshold * Mathf.Lerp(0.45f, 0.9f, fractureEnergyLoss));
@@ -630,11 +680,43 @@ public class Fracture : MonoBehaviour
         controller.shardLifetime = shardLifetime;
     }
 
-    private void HideOriginalObject(Rigidbody attachedRb)
+    private void ApplyPostFractureState(
+        Rigidbody attachedRb,
+        MeshFilter mf,
+        MeshRenderer mr,
+        in PartitionedMeshResult partition)
     {
-        MeshRenderer mr = GetComponent<MeshRenderer>();
-        if (mr != null)
-            mr.enabled = false;
+        if (partition.HasIntact)
+        {
+            _swappedToIntactMesh = true;
+            _cachedOriginalMesh = mf.sharedMesh;
+            _cachedOriginalMaterials = mr.sharedMaterials;
+
+            mf.sharedMesh = partition.IntactMesh;
+            mr.sharedMaterials = partition.IntactMaterials;
+
+            _cachedSwappedMeshCollider = null;
+            _cachedSwappedColliderMesh = null;
+            if (keepIntactMeshCollider && TryGetComponent(out MeshCollider mc))
+            {
+                _cachedSwappedMeshCollider = mc;
+                _cachedSwappedColliderMesh = mc.sharedMesh;
+                mc.sharedMesh = partition.IntactMesh;
+            }
+
+            if (attachedRb != null)
+            {
+                _cachedRbOriginalMass = attachedRb.mass;
+                float remainingRatio = Mathf.Clamp(1f - partition.FracturableAreaRatio, 0.05f, 0.95f);
+                attachedRb.mass = Mathf.Max(0.05f, _cachedRbOriginalMass * remainingRatio);
+                attachedRb.ResetCenterOfMass();
+                attachedRb.ResetInertiaTensor();
+            }
+            return;
+        }
+
+        _swappedToIntactMesh = false;
+        mr.enabled = false;
 
         _cachedColliders = GetComponents<Collider>();
         _cachedColliderStates = new bool[_cachedColliders.Length];
@@ -655,7 +737,33 @@ public class Fracture : MonoBehaviour
 
     private void RestoreOriginalObject()
     {
+        MeshFilter mf = GetComponent<MeshFilter>();
         MeshRenderer mr = GetComponent<MeshRenderer>();
+
+        if (_swappedToIntactMesh)
+        {
+            if (mf != null && _cachedOriginalMesh != null)
+                mf.sharedMesh = _cachedOriginalMesh;
+            if (mr != null && _cachedOriginalMaterials != null)
+                mr.sharedMaterials = _cachedOriginalMaterials;
+            if (_cachedSwappedMeshCollider != null)
+                _cachedSwappedMeshCollider.sharedMesh = _cachedSwappedColliderMesh;
+
+            if (_attachedRb != null && _cachedRbOriginalMass > 0f)
+            {
+                _attachedRb.mass = _cachedRbOriginalMass;
+                _attachedRb.ResetCenterOfMass();
+                _attachedRb.ResetInertiaTensor();
+            }
+
+            _swappedToIntactMesh = false;
+            _cachedOriginalMesh = null;
+            _cachedOriginalMaterials = null;
+            _cachedSwappedMeshCollider = null;
+            _cachedSwappedColliderMesh = null;
+            return;
+        }
+
         if (mr != null)
             mr.enabled = true;
 

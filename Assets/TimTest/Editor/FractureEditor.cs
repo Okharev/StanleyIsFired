@@ -9,6 +9,7 @@ public class FractureEditor : Editor
 {
     private List<Vector3> _cachedSeeds;
     private int _cachedSeedHash;
+    private float _testImpactImpulse = -1f;
 
     public override void OnInspectorGUI()
     {
@@ -38,8 +39,6 @@ public class FractureEditor : Editor
             DrawEditModeControls(fracture);
         }
     }
-
-    private float _testImpactImpulse = -1f;
 
     private void DrawPlayModeControls(Fracture fracture)
     {
@@ -122,7 +121,6 @@ public class FractureEditor : Editor
         Transform t = fracture.transform;
         Vector3 worldImpact = t.TransformPoint(fracture.previewImpactLocalPoint);
 
-        // Draggable impact point handle in the Scene View.
         EditorGUI.BeginChangeCheck();
         Vector3 newWorldImpact = Handles.PositionHandle(worldImpact, t.rotation);
         if (EditorGUI.EndChangeCheck())
@@ -133,7 +131,6 @@ public class FractureEditor : Editor
             EditorUtility.SetDirty(fracture);
         }
 
-        // Draw impact marker & impact direction arrow.
         float handleSize = HandleUtility.GetHandleSize(worldImpact);
         Handles.color = new Color(1f, 0.25f, 0.1f, 0.95f);
         Handles.SphereHandleCap(0, worldImpact, Quaternion.identity, handleSize * 0.14f, EventType.Repaint);
@@ -151,14 +148,13 @@ public class FractureEditor : Editor
                 EventType.Repaint);
         }
 
-        // Draw live Voronoi seed density heatmap (hot near impact -> cool far away).
         if (fracture.showSeedPreview && !Application.isPlaying)
         {
-            DrawSeedHeatmap(fracture, worldImpact, handleSize);
+            DrawSeedHeatmap(fracture, handleSize);
         }
     }
 
-    private void DrawSeedHeatmap(Fracture fracture, Vector3 worldImpact, float handleSize)
+    private void DrawSeedHeatmap(Fracture fracture, float handleSize)
     {
         int hash = ComputeSeedCacheHash(fracture);
         if (_cachedSeeds == null || _cachedSeedHash != hash)
@@ -205,6 +201,7 @@ public class FractureEditor : Editor
         unchecked
         {
             int h = 17;
+            h = h * 31 + f.fracturableSubmeshMask;
             h = h * 31 + f.shardCount;
             h = h * 31 + f.impactConcentration.GetHashCode();
             h = h * 31 + f.randomSeed;
@@ -236,6 +233,25 @@ public class FractureEditor : Editor
 
         preview.name = $"{fracture.name}_FracturePreview";
         preview.SetPreviewExplode(fracture.previewExplodeAmount);
+
+        // If only a subset of submeshes fractured, display the intact remainder inside the preview container
+        // without mutating the source object's serialized MeshFilter.
+        PartitionedMeshResult partition = fracture.GetPartitionedSourceMesh();
+        if (partition.HasIntact)
+        {
+            GameObject intactVis = new GameObject("IntactRemainder_Preview");
+            intactVis.layer = fracture.gameObject.layer;
+            intactVis.transform.SetParent(preview.transform, false);
+            intactVis.transform.localPosition = Vector3.zero;
+            intactVis.transform.localRotation = Quaternion.identity;
+            intactVis.transform.localScale = fracture.transform.lossyScale;
+
+            MeshFilter imf = intactVis.AddComponent<MeshFilter>();
+            imf.sharedMesh = partition.IntactMesh;
+
+            MeshRenderer imr = intactVis.AddComponent<MeshRenderer>();
+            imr.sharedMaterials = partition.IntactMaterials;
+        }
 
         Undo.RegisterCreatedObjectUndo(preview.gameObject, "Preview Fracture");
         Undo.RecordObject(fracture, "Assign Fracture Preview");
@@ -303,7 +319,6 @@ public class FractureEditor : Editor
 
         try
         {
-            // Pack all generated shard meshes cleanly into a single companion .asset file next to the prefab.
             string dir = Path.GetDirectoryName(prefabPath)?.Replace("\\", "/") ?? "Assets";
             string baseName = Path.GetFileNameWithoutExtension(prefabPath);
             string meshAssetPath = $"{dir}/{baseName}_Meshes.asset";
@@ -335,7 +350,6 @@ public class FractureEditor : Editor
 
             AssetDatabase.SaveAssets();
 
-            // Place the baked prefab at origin with identity rotation so instantiating matches target transform cleanly.
             tempRoot.transform.SetPositionAndRotation(Vector3.zero, Quaternion.identity);
             tempRoot.transform.localScale = Vector3.one;
             tempRoot.destroyMeshesOnDestroy = false;
@@ -348,8 +362,7 @@ public class FractureEditor : Editor
             {
                 EditorGUIUtility.PingObject(savedPrefab);
                 Debug.Log(
-                    $"[Fracture] Baked {tempRoot.shards.Count} shards to '{prefabPath}' (meshes saved in '{meshAssetPath}'). " +
-                    "Assign this prefab to 'Pre Baked Prefab' for instant zero-slicing runtime fracturing, or drop it directly in a scene.",
+                    $"[Fracture] Baked {tempRoot.shards.Count} shards to '{prefabPath}' (meshes saved in '{meshAssetPath}').",
                     savedPrefab);
             }
         }

@@ -39524,6 +39524,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 1407787299}
     Renderer: {fileID: 1407787298}
     Profile: {fileID: 11400000, guid: 7caf3c4485bf51c4094263b55cbcfe19, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 1, y: 0, z: 0}
     AxialStrengthMult: 3.2
     Durability: 48
@@ -39535,6 +39541,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 646220414}
     Renderer: {fileID: 646220413}
     Profile: {fileID: 11400000, guid: 7caf3c4485bf51c4094263b55cbcfe19, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 3.2
     Durability: 40
@@ -39546,6 +39558,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 2023089266}
     Renderer: {fileID: 2023089265}
     Profile: {fileID: 11400000, guid: 7caf3c4485bf51c4094263b55cbcfe19, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 3.2
     Durability: 40
@@ -39557,6 +39575,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 1906363936}
     Renderer: {fileID: 1906363935}
     Profile: {fileID: 11400000, guid: 7caf3c4485bf51c4094263b55cbcfe19, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 3.2
     Durability: 40
@@ -39568,6 +39592,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 1420044166}
     Renderer: {fileID: 1420044165}
     Profile: {fileID: 11400000, guid: 7caf3c4485bf51c4094263b55cbcfe19, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 3.2
     Durability: 40
@@ -43548,6 +43578,63 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1001 &1160609219
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4979168207145316637, guid: b788554c50f200042a96193617a38380, type: 3}
+      propertyPath: m_Name
+      value: Chaise
+      objectReference: {fileID: 0}
+    - target: {fileID: 8813682733503330793, guid: b788554c50f200042a96193617a38380, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.48976347
+      objectReference: {fileID: 0}
+    - target: {fileID: 8813682733503330793, guid: b788554c50f200042a96193617a38380, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.50542676
+      objectReference: {fileID: 0}
+    - target: {fileID: 8813682733503330793, guid: b788554c50f200042a96193617a38380, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 45.743973
+      objectReference: {fileID: 0}
+    - target: {fileID: 8813682733503330793, guid: b788554c50f200042a96193617a38380, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8813682733503330793, guid: b788554c50f200042a96193617a38380, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8813682733503330793, guid: b788554c50f200042a96193617a38380, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8813682733503330793, guid: b788554c50f200042a96193617a38380, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8813682733503330793, guid: b788554c50f200042a96193617a38380, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8813682733503330793, guid: b788554c50f200042a96193617a38380, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8813682733503330793, guid: b788554c50f200042a96193617a38380, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b788554c50f200042a96193617a38380, type: 3}
 --- !u!1001 &1161140623
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -70039,6 +70126,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fcf2cc383fbcab64b93c142f5a8bc352, type: 3}
+--- !u!1001 &1681400299
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1250732930080304034, guid: 2d899da0ae9256343a8e334cce7b974d, type: 3}
+      propertyPath: m_Name
+      value: Plant
+      objectReference: {fileID: 0}
+    - target: {fileID: 4680707102080874219, guid: 2d899da0ae9256343a8e334cce7b974d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.504635
+      objectReference: {fileID: 0}
+    - target: {fileID: 4680707102080874219, guid: 2d899da0ae9256343a8e334cce7b974d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.49
+      objectReference: {fileID: 0}
+    - target: {fileID: 4680707102080874219, guid: 2d899da0ae9256343a8e334cce7b974d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 44.112
+      objectReference: {fileID: 0}
+    - target: {fileID: 4680707102080874219, guid: 2d899da0ae9256343a8e334cce7b974d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9999924
+      objectReference: {fileID: 0}
+    - target: {fileID: 4680707102080874219, guid: 2d899da0ae9256343a8e334cce7b974d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4680707102080874219, guid: 2d899da0ae9256343a8e334cce7b974d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.0039060982
+      objectReference: {fileID: 0}
+    - target: {fileID: 4680707102080874219, guid: 2d899da0ae9256343a8e334cce7b974d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4680707102080874219, guid: 2d899da0ae9256343a8e334cce7b974d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4680707102080874219, guid: 2d899da0ae9256343a8e334cce7b974d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -0.448
+      objectReference: {fileID: 0}
+    - target: {fileID: 4680707102080874219, guid: 2d899da0ae9256343a8e334cce7b974d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d899da0ae9256343a8e334cce7b974d, type: 3}
 --- !u!4 &1691035905 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8121794167304887260, guid: fcf2cc383fbcab64b93c142f5a8bc352, type: 3}
@@ -83717,3 +83861,5 @@ SceneRoots:
   - {fileID: 1054902974}
   - {fileID: 1613194787}
   - {fileID: 1902862763}
+  - {fileID: 1160609219}
+  - {fileID: 1681400299}

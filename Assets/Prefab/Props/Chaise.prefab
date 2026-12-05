@@ -116,6 +116,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 4c338c7d6b76f904eb391fc7c95986ff, type: 3}
       insertIndex: -1
       addedObject: {fileID: 794970811354107977}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 4c338c7d6b76f904eb391fc7c95986ff, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 372489082581735876}
     - targetCorrespondingSourceObject: {fileID: -7609145667655734672, guid: 4c338c7d6b76f904eb391fc7c95986ff, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2012809234904680513}
@@ -359,22 +362,36 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7bb7ec15130c42319cb160cc4d1b9135, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.CompoundPropAssembly
+  _surface: 1
+  _scoreBreakThreshold: 0
   _nodes:
   - Collider: {fileID: 2012809234904680513}
     MeshFilter: {fileID: 3861362826672931731}
     Renderer: {fileID: 212649006233260307}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 1
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 1, y: 0, z: 0}
     AxialStrengthMult: 2
     Durability: 78
     BreakImpulseThreshold: 55
     ShatterImpulseThreshold: 51
-    Mass: 4.450705
+    Mass: 3.4181414
     MaxShardOverride: 14
   - Collider: {fileID: 5171517810789361932}
     MeshFilter: {fileID: 1768705212063594589}
     Renderer: {fileID: 4187019966029101833}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 1
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 2
     Durability: 28
@@ -386,28 +403,46 @@ MonoBehaviour:
     MeshFilter: {fileID: 1205996392422849857}
     Renderer: {fileID: 4848425462696260084}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 1
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 0, z: 1}
     AxialStrengthMult: 2
     Durability: 69
     BreakImpulseThreshold: 49
     ShatterImpulseThreshold: 45
-    Mass: 2.2817059
+    Mass: 1.7523501
     MaxShardOverride: 14
   - Collider: {fileID: 4798470550878140957}
     MeshFilter: {fileID: 8990242231473360837}
     Renderer: {fileID: 5146556889238897713}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 1
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 1, y: 0, z: 0}
     AxialStrengthMult: 2
     Durability: 59
     BreakImpulseThreshold: 42
     ShatterImpulseThreshold: 39
-    Mass: 2.2977235
+    Mass: 1.7646517
     MaxShardOverride: 14
   - Collider: {fileID: 7552710119023587879}
     MeshFilter: {fileID: 611202178940314043}
     Renderer: {fileID: 2579780698651234951}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 1
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 0, z: 1}
     AxialStrengthMult: 2
     Durability: 38
@@ -419,6 +454,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 4907562011616568189}
     Renderer: {fileID: 7542247784673874046}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 1
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 0, z: 1}
     AxialStrengthMult: 2
     Durability: 38
@@ -430,6 +471,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 1322744657788511499}
     Renderer: {fileID: 3555061470932496223}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 1
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 3.2
     Durability: 19
@@ -441,6 +488,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 5185697833399486174}
     Renderer: {fileID: 6232169545331582329}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 1
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 1, y: 0, z: 0}
     AxialStrengthMult: 2
     Durability: 33
@@ -452,6 +505,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 7452525858002049780}
     Renderer: {fileID: 8544967013566436400}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 1
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 1, y: 0, z: 0}
     AxialStrengthMult: 2
     Durability: 28
@@ -463,6 +522,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 745954358179118598}
     Renderer: {fileID: 8461498892019405417}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 1
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 1, y: 0, z: 0}
     AxialStrengthMult: 2
     Durability: 29
@@ -474,6 +539,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 4782371954011574114}
     Renderer: {fileID: 5220906744245383495}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 1
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 1, y: 0, z: 0}
     AxialStrengthMult: 2
     Durability: 28
@@ -486,61 +557,61 @@ MonoBehaviour:
     NodeB: 1
     JointStrength: 21
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.16785997, y: 0.615122, z: 0.0043566898}
+    JointLocalPos: {x: 0.16785996, y: 0.61512184, z: 0.004356688}
     IsBroken: 0
   - NodeA: 0
     NodeB: 4
     JointStrength: 28
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.00722138, y: 0.5658191, z: 0.0043566893}
+    JointLocalPos: {x: -0.0072213793, y: 0.56581897, z: 0.0043566884}
     IsBroken: 0
   - NodeA: 1
     NodeB: 2
     JointStrength: 21
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.28283492, y: 0.7538433, z: 0.012765426}
+    JointLocalPos: {x: 0.2828349, y: 0.7538432, z: 0.012765424}
     IsBroken: 0
   - NodeA: 3
     NodeB: 5
     JointStrength: 28
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.00703841, y: 0.1556012, z: 0}
+    JointLocalPos: {x: -0.0070384094, y: 0.15560119, z: 0}
     IsBroken: 0
   - NodeA: 3
     NodeB: 7
     JointStrength: 25
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.26255798, y: 0.10706127, z: 0}
+    JointLocalPos: {x: -0.26255792, y: 0.10706126, z: 0}
     IsBroken: 0
   - NodeA: 3
     NodeB: 8
     JointStrength: 21
     StressTransfer: 0.55
-    JointLocalPos: {x: 0.2517409, y: 0.107026145, z: 0}
+    JointLocalPos: {x: 0.2517409, y: 0.10702614, z: 0}
     IsBroken: 0
   - NodeA: 3
     NodeB: 9
     JointStrength: 22
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.00703841, y: 0.107026145, z: -0.2702424}
+    JointLocalPos: {x: -0.0070384094, y: 0.10702614, z: -0.27024236}
     IsBroken: 0
   - NodeA: 3
     NodeB: 10
     JointStrength: 21
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.00703841, y: 0.107026145, z: 0.2781202}
+    JointLocalPos: {x: -0.0070384094, y: 0.10702614, z: 0.27812016}
     IsBroken: 0
   - NodeA: 4
     NodeB: 6
     JointStrength: 8
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.007221372, y: 0.45922935, z: -0.0004261017}
+    JointLocalPos: {x: -0.0072213714, y: 0.45922932, z: -0.00042610167}
     IsBroken: 0
   - NodeA: 5
     NodeB: 6
     JointStrength: 8
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.007221372, y: 0.27172643, z: -0.0004261017}
+    JointLocalPos: {x: -0.0072213714, y: 0.27172643, z: -0.00042610167}
     IsBroken: 0
   _debugLogImpacts: 0
 --- !u!114 &4214494465579285252
@@ -576,6 +647,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.PhysicsGrabbable
   _profile: {fileID: 11400000, guid: 38cd96c65b383d14da0e27199cb77f32, type: 2}
   _canBeGrabbed: 1
+--- !u!114 &372489082581735876
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2193831257753436371}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb15a05093a743e5b63948030f623fd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.DestructibleValue
+  _monetaryValue: 35
+  _onPropBrokenChannel: {fileID: 11400000, guid: 37b8722bda8598a408eba8a0c4bf61f5, type: 2}
 --- !u!1 &2505674041342362848 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -5731229141766309534, guid: 4c338c7d6b76f904eb391fc7c95986ff, type: 3}
