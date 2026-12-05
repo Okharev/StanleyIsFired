@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f265e14785264c99a0f23dd38a1603d3, type: 3}
+  m_Name: SO_SledgeHammer
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.MeleeWeaponProfile
+  QuickHorizontalImpulse: 26
+  ChargedHorizontalImpulse: 58
+  QuickOverheadImpulse: 34
+  ChargedOverheadImpulse: 72
+  MaxChargeTime: 0.65
+  CleaveImpulseRetention: 0.72
+  WindupDuration: 0.14
+  ActiveSwingDuration: 0.11
+  FollowThroughDuration: 0.1
+  RecoilDuration: 0.14
+  RecoveryDuration: 0.22
+  ComboResetWindow: 0.65
+  WeaponHitstopDuration: 0.036
+  HeadSweepRadius: 0.18
+  MaxCrosshairReach: 2.05
+  HitMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  SwayAmount: 0.014
+  SwaySmooth: 12
+  RestPose:
+    Position: {x: 0.32, y: -0.32, z: 0.5}
+    EulerAngles: {x: 10, y: -16, z: 6}
+  RightToLeftWindup:
+    Position: {x: 0.64, y: -0.2, z: 0.3}
+    EulerAngles: {x: -8, y: 48, z: -68}
+  RightToLeftApex:
+    Position: {x: 0.02, y: -0.14, z: 0.96}
+    EulerAngles: {x: 14, y: -12, z: 78}
+  RightToLeftEnd:
+    Position: {x: -0.56, y: -0.36, z: 0.48}
+    EulerAngles: {x: 22, y: -72, z: 96}
+  LeftToRightWindup:
+    Position: {x: -0.54, y: -0.22, z: 0.3}
+    EulerAngles: {x: -10, y: -52, z: 72}
+  LeftToRightApex:
+    Position: {x: -0.02, y: -0.14, z: 0.96}
+    EulerAngles: {x: 14, y: 12, z: -78}
+  LeftToRightEnd:
+    Position: {x: 0.62, y: -0.34, z: 0.48}
+    EulerAngles: {x: 20, y: 64, z: -92}
+  OverheadWindup:
+    Position: {x: 0.24, y: 0.34, z: 0.22}
+    EulerAngles: {x: -74, y: -8, z: 6}
+  OverheadApex:
+    Position: {x: 0.02, y: -0.06, z: 0.98}
+    EulerAngles: {x: 52, y: -4, z: 2}
+  OverheadEnd:
+    Position: {x: 0.02, y: -0.48, z: 0.62}
+    EulerAngles: {x: 84, y: -4, z: 2}

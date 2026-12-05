@@ -36,7 +36,8 @@ namespace OfficeDestruction
         public bool IsBroken;
     }
 
-    public sealed class BreakablePartProxy : MonoBehaviour
+// In CompoundPropAssembly.cs
+    public sealed class BreakablePartProxy : MonoBehaviour, IImpactReceiver
     {
         public CompoundPropAssembly Assembly { get; private set; }
         public int PartIndex { get; private set; }
@@ -45,6 +46,16 @@ namespace OfficeDestruction
         {
             Assembly = assembly;
             PartIndex = partIndex;
+        }
+
+        public ImpactResult ReceiveImpact(in ImpactPayload payload)
+        {
+            if (Assembly == null)
+                return new ImpactResult(false, false, ImpactSurfaceType.GenericSolid);
+
+            Assembly.ApplyDirectHit(PartIndex, payload.Point, payload.Impulse);
+            bool broken = !gameObject.activeInHierarchy;
+            return new ImpactResult(cleavedThrough: broken, shattered: broken, ImpactSurfaceType.Wood);
         }
     }
 
