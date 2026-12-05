@@ -47,6 +47,9 @@ namespace TimTest.FractureSystem
 
         public float EffectiveMass
         {
+            
+            
+            
             get
             {
                 if (useRigidbodyMass && _rb != null && !_rb.isKinematic)
@@ -64,6 +67,9 @@ namespace TimTest.FractureSystem
         private void Awake()
         {
             _rb = GetComponent<Rigidbody>();
+            
+
+            
             _prevPosition = transform.position;
             _prevRotation = transform.rotation;
             _hasPrevTransform = true;
