@@ -42,11 +42,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 1b51de367400dd543aff9cbb0618400a, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.0129
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 1b51de367400dd543aff9cbb0618400a, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.9615308
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 1b51de367400dd543aff9cbb0618400a, type: 3}
       propertyPath: m_LocalPosition.x
@@ -369,15 +369,15 @@ MonoBehaviour:
     BlockStressTransmission: 0
     IsAssemblyAnchor: 1
     UseSubmeshFilter: 0
-    FracturableSubmeshMask: -1
+    FracturableSubmeshMask: 0
     PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 2
     Durability: 76
-    BreakImpulseThreshold: 54
-    ShatterImpulseThreshold: 50
+    BreakImpulseThreshold: 20
+    ShatterImpulseThreshold: 30
     Mass: 36.414207
-    MaxShardOverride: 14
+    MaxShardOverride: 5
   - Collider: {fileID: 1164399121107179082}
     MeshFilter: {fileID: 5114101297142660799}
     Renderer: {fileID: 4076556580729175574}
@@ -390,7 +390,7 @@ MonoBehaviour:
     PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 3.2
-    Durability: 35
+    Durability: 36
     BreakImpulseThreshold: 16
     ShatterImpulseThreshold: 32
     Mass: 7.9386277
@@ -407,9 +407,9 @@ MonoBehaviour:
     PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 0, z: 1}
     AxialStrengthMult: 2
-    Durability: 29
+    Durability: 28
     BreakImpulseThreshold: 20
-    ShatterImpulseThreshold: 19
+    ShatterImpulseThreshold: 18
     Mass: 0.3235835
     MaxShardOverride: 14
   - Collider: {fileID: 3733768048878644980}
@@ -424,28 +424,28 @@ MonoBehaviour:
     PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 0, z: 1}
     AxialStrengthMult: 2
-    Durability: 29
+    Durability: 28
     BreakImpulseThreshold: 20
-    ShatterImpulseThreshold: 19
-    Mass: 0.32358354
+    ShatterImpulseThreshold: 18
+    Mass: 0.32358357
     MaxShardOverride: 14
   _edges:
   - NodeA: 0
     NodeB: 1
     JointStrength: 17
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.0872238, y: 1.7499999, z: 0.2631819}
+    JointLocalPos: {x: -0.08722383, y: 1.75, z: 0.26318133}
     IsBroken: 0
   - NodeA: 0
     NodeB: 2
     JointStrength: 21
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.1698134, y: 1.574401, z: 2.154393}
+    JointLocalPos: {x: -0.16980982, y: 1.5744009, z: 2.1543927}
     IsBroken: 0
   - NodeA: 0
     NodeB: 3
     JointStrength: 21
     StressTransfer: 0.55
-    JointLocalPos: {x: -0.013986826, y: 1.574401, z: 2.154393}
+    JointLocalPos: {x: -0.013987064, y: 1.5744011, z: 2.1543927}
     IsBroken: 0
   _debugLogImpacts: 0
