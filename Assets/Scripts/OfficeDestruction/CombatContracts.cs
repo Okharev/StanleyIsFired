@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using System;
+using UnityEngine;
 
 namespace OfficeDestruction
 {
@@ -38,6 +39,21 @@ namespace OfficeDestruction
             CleavedThrough = cleavedThrough;
             Shattered = shattered;
             Surface = surface;
+        }
+    }
+    
+    /// <summary>
+    /// Draws a TypeCache-backed concrete type picker dropdown for any [SerializeReference]
+    /// field, array, or List&lt;T&gt;.
+    /// </summary>
+    [AttributeUsage(AttributeTargets.Field)]
+    public sealed class SubclassSelectorAttribute : PropertyAttribute
+    {
+        public readonly bool StripCommonSuffix;
+
+        public SubclassSelectorAttribute(bool stripCommonSuffix = true)
+        {
+            StripCommonSuffix = stripCommonSuffix;
         }
     }
 

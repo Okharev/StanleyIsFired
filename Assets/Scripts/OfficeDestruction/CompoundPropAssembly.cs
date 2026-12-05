@@ -90,6 +90,24 @@ namespace OfficeDestruction
                 Assembly.Surface);
         }
     }
+    
+    public readonly struct PartBrokenContext
+    {
+        public readonly int PartIndex;
+        public readonly BoxCollider Collider;
+        public readonly Vector3 WorldPosition;
+        public readonly bool Shattered;
+        public readonly BreakCause Cause;
+
+        public PartBrokenContext(int partIndex, BoxCollider collider, Vector3 worldPosition, bool shattered, BreakCause cause)
+        {
+            PartIndex = partIndex;
+            Collider = collider;
+            WorldPosition = worldPosition;
+            Shattered = shattered;
+            Cause = cause;
+        }
+    }
 
     [RequireComponent(typeof(Rigidbody))]
     public sealed class CompoundPropAssembly : MonoBehaviour, IBreakable
@@ -125,6 +143,7 @@ namespace OfficeDestruction
         public ImpactSurfaceType Surface => _surface;
         public bool IsBroken => _isBroken;
         public event Action<BreakContext> OnBroken;
+        public event Action<PartBrokenContext> OnPartBroken;
 
         private void Awake()
         {
@@ -435,10 +454,18 @@ namespace OfficeDestruction
             {
                 TryReportAssemblyBroken(hitPoint, instigator);
 
-                if (_activeMask != 0UL)
+                if (_activeMask == 0UL)
+                {
+                    _rb.isKinematic = true;
+                    _rb.detectCollisions = false;
+                    enabled = false;
+                }
+                else
+                {
                     RecalculateMassAndInertia();
+                }
             }
-
+            
             return anyStructuralChange;
         }
 
@@ -642,6 +669,7 @@ namespace OfficeDestruction
             }
 
             DestructionEvents.RaisePartBroken(new PartBrokenSignal(center, partImpulse, queued, cause));
+            OnPartBroken?.Invoke(new PartBrokenContext(partIndex, node.Collider, hitPoint, queued, cause));
             return true;
         }
 
@@ -737,6 +765,7 @@ namespace OfficeDestruction
                     node.Profile);
             }
 
+            OnPartBroken?.Invoke(new PartBrokenContext(partIndex, node.Collider, hitPoint, didShatter, cause));
             DestructionEvents.RaisePartBroken(new PartBrokenSignal(center, partImpulse, didShatter, cause));
         }
 
@@ -769,12 +798,8 @@ namespace OfficeDestruction
 
         private void ResolveConnectedIslands(Vector3 origin, Vector3 residualImpulse, bool fromPhysXCollision)
         {
-            if (_activeMask == 0UL)
-            {
-                gameObject.SetActive(false);
-                return;
-            }
-
+            if (_activeMask == 0UL) return;
+            
             int count = _nodes.Length;
             for (int i = 0; i < count; i++) _adjBuffer[i] = 0UL;
 
