@@ -285,7 +285,7 @@ MonoBehaviour:
       type: {class: PressurizedJetReaction, ns: OfficeDestruction, asm: Assembly-CSharp}
       data:
         _nozzleSocket: {fileID: 6210907151874678610}
-        _jetVfxPrefab: {fileID: 0}
+        _jetVfxPrefab: {fileID: 1575454346332403507, guid: e3f44cf4f5df2c245b4136c87aeb5cce, type: 3}
         _hissLoopClip: {fileID: 0}
         _mixerGroup: {fileID: 0}
         _duration: 4.5
@@ -304,8 +304,8 @@ MonoBehaviour:
             inWeight: 0
             outWeight: 0
           - serializedVersion: 3
-            time: 1
-            value: 0
+            time: 1.0066528
+            value: 0.32348633
             inSlope: 0
             outSlope: 0
             tangentMode: 0
