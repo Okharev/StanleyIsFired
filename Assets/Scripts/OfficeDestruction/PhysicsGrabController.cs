@@ -1,7 +1,9 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
+using NPC;
 using OfficeDestruction;
 using UnityEngine;
+using UnityEngine.AI;
 
 namespace Player
 {
@@ -52,6 +54,37 @@ namespace Player
 
         private readonly List<Collider> _ignoredColliders = new List<Collider>(16);
 
+        private void HandleNpcGrabbed(IGrabbable grabbed)
+        {
+            if (grabbed == null || grabbed.Body == null)
+                return;
+
+            GameObject go = grabbed.Body.gameObject;
+
+            if (go.TryGetComponent(out NPCRagdoll ragdoll))
+            {
+                ragdoll.OnGrabbedByPlayer(_playerCollider, transform.root);
+                return;
+            }
+
+            if (go.TryGetComponent(out NavMeshWanderNPC npc))
+            {
+                ragdoll = go.AddComponent<NPCRagdoll>();
+                ragdoll.OnGrabbedByPlayer(_playerCollider, transform.root);
+            }
+        }
+
+        private void HandleNpcReleased(IGrabbable released, bool wasThrown)
+        {
+            if (released == null || released.Body == null)
+                return;
+
+            if (released.Body.TryGetComponent(out NPCRagdoll ragdoll))
+            {
+                ragdoll.OnReleasedByPlayer(wasThrown, _playerCollider, transform.root);
+            }
+        }
+
         private void Awake()
         {
             if (_input == null) _input = GetComponentInParent<PlayerInputSource>();
@@ -60,6 +93,15 @@ namespace Player
             if (_cameraRig == null) _cameraRig = GetComponentInChildren<FirstPersonCameraRig>();
             if (_cameraTransform == null && _cameraRig != null && _cameraRig.Cam != null)
                 _cameraTransform = _cameraRig.Cam.transform;
+
+            OnObjectGrabbed += HandleNpcGrabbed;
+            OnObjectReleased += HandleNpcReleased;
+        }
+
+        private void OnDestroy()
+        {
+            OnObjectGrabbed -= HandleNpcGrabbed;
+            OnObjectReleased -= HandleNpcReleased;
         }
 
         private void OnDisable()
@@ -249,14 +291,19 @@ namespace Player
                 _ignoredColliders.Clear();
                 targetRb.GetComponentsInChildren(includeInactive: false, _ignoredColliders);
                 for (int i = 0; i < _ignoredColliders.Count; i++)
-                    Physics.IgnoreCollision(_playerCollider, _ignoredColliders[i], true);
+                {
+                    Collider col = _ignoredColliders[i];
+                    if (col != null && col.enabled && col.gameObject.activeInHierarchy)
+                        Physics.IgnoreCollision(_playerCollider, col, true);
+                }
             }
             else
             {
                 for (int i = 0; i < _ignoredColliders.Count; i++)
                 {
-                    if (_ignoredColliders[i] != null)
-                        Physics.IgnoreCollision(_playerCollider, _ignoredColliders[i], false);
+                    Collider col = _ignoredColliders[i];
+                    if (col != null && col.enabled && col.gameObject.activeInHierarchy)
+                        Physics.IgnoreCollision(_playerCollider, col, false);
                 }
                 _ignoredColliders.Clear();
             }
