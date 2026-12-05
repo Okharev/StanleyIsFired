@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4680707102080874219}
   m_Layer: 0
-  m_Name: Plant
+  m_Name: Plant Petite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -42,7 +42,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: ab73bb027f156684da81609cbaefb4c1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.11588
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ab73bb027f156684da81609cbaefb4c1, type: 3}
       propertyPath: m_LocalPosition.y
@@ -50,7 +50,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ab73bb027f156684da81609cbaefb4c1, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 43.54916
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ab73bb027f156684da81609cbaefb4c1, type: 3}
       propertyPath: m_LocalRotation.w
