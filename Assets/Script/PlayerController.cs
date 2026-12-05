@@ -1,16 +1,34 @@
+using OfficeDestruction;
+using Unity.Mathematics;
+using UnityEditor.UI;
 using UnityEngine;
 using UnityEngine.InputSystem;
-public class PlayerMove : MonoBehaviour
+public class PlayerController : MonoBehaviour
 {
     private Vector2 _inputMove;
     public float _speedMoveFactor;
     public Transform _cameraTransform;
+    public Transform _grabbedOffset;
     public LayerMask _InteractMask;
+    public float _interactRange = 300f;
+    public float _minThrowForce = 500;
+    public float _maxThrowForce = 2000;
+    public float _chargingSpeed;
+    private bool _isCharging;
+    private float _chargeRatio;
+
+    private bool _canGrab = true;
+    private GameObject _grabbedObject;
 
     // Update is called once per frame
     void Update()
     {
         Movement();
+        if (_isCharging)
+        {
+            _chargeRatio += Time.unscaledDeltaTime * _chargingSpeed;
+            _chargeRatio = Mathf.Clamp(_chargeRatio, 0f, 1f);
+        }
     }
 
     public void OnPlayerMove(InputAction.CallbackContext context)
@@ -19,15 +37,30 @@ public class PlayerMove : MonoBehaviour
     }
 
     public void OnPlayerInteract(InputAction.CallbackContext context)
-    {
-        //Debug.DrawRay(_cameraTransform.position, _cameraTransform.forward * 100f, Color.red);
-        if (Physics.Raycast(_cameraTransform.position, _cameraTransform.forward, out RaycastHit hit, 100f, _InteractMask))
+    {    
+        if (context.started && _grabbedObject)
         {
-            print("hit.collider.gameObject.layer");
+            _isCharging = true;
+            _chargeRatio = 0;
+        }
+
+        else if (Physics.Raycast(_cameraTransform.position, _cameraTransform.forward, out RaycastHit hit, _interactRange, _InteractMask))
+        {
             if(hit.collider.gameObject.layer == LayerMask.NameToLayer("Grabbable"))
             {
-                Grab();
+                if (_canGrab)
+                {
+                    Grab(hit.collider.gameObject);
+                }
             }
+        }
+
+        if (context.canceled && _isCharging)
+        {
+            float _throwForce = math.lerp(_minThrowForce, _maxThrowForce, _chargeRatio);
+            Throw(_grabbedObject, _throwForce);
+            _isCharging = false;
+            _chargeRatio = 0f;
         }
     }
 
@@ -35,14 +68,27 @@ public class PlayerMove : MonoBehaviour
     {
         Vector3 _movement = new Vector3(_inputMove.x, 0.0f, _inputMove.y);
         float _speed = _speedMoveFactor * Time.unscaledDeltaTime; // Use of unscaled delta time to not be affected by slow motion
-        transform.Translate(_movement * _speed, Space.World);
+        transform.Translate(_movement * _speed, Space.Self);
     }
 
-    public void Grab()
+    public void Grab(GameObject _objectToGrab)
     {
-        print("feur");
+        _objectToGrab.GetComponent<Rigidbody>().isKinematic = true;
+        _objectToGrab.transform.position = _grabbedOffset.position;
+        _objectToGrab.transform.parent = transform;
+        _grabbedObject = _objectToGrab;
+        _canGrab = false;
     }
     
-
+    public void Throw(GameObject _objectToThrow, float _throwForce)
+    {
+        _objectToThrow.transform.parent = null;
+        Rigidbody rb =_objectToThrow.GetComponent<Rigidbody>();
+        rb.isKinematic = false;
+        rb.AddForce(_cameraTransform.forward*_throwForce);
+        Debug.Log(transform.forward*_throwForce);
+        _canGrab = true;
+        _grabbedObject = null;
+    }
 
 }
