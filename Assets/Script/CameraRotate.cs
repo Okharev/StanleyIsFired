@@ -3,9 +3,18 @@ using UnityEngine.InputSystem;
 
 public class CameraRotate : MonoBehaviour
 {
-    public Vector2 _inputMouse;
-    public float _speedFactor;
+    public Transform _player;
+    private Vector2 _inputMouse;
+    private float _inputX;
+    private float _inputY;
+    public float _sensibiltyX;
+    public float _sensibiltyY;    
+    private float _cameraVerticalRotation;
 
+    private void Start()
+    {
+        Cursor.lockState = CursorLockMode.Locked;
+    }
     // Update is called once per frame
     void Update()
     {
@@ -15,16 +24,14 @@ public class CameraRotate : MonoBehaviour
     public void OnMouseLook(InputAction.CallbackContext context)
     {
         _inputMouse = context.ReadValue<Vector2>();
+        _inputX = _inputMouse.x;
+        _inputY = _inputMouse.y;
     }
 
     private void MouseLook()
     {
-        Vector3 _looking = new Vector3(_inputMouse.x, 0.0f, _inputMouse.y);
-
-        float _speed = _speedFactor * Time.unscaledDeltaTime; // Use of unscaled delta time to not be affected by slow motion
-
-        transform.Rotate(_looking * _speed, Space.World);
+        _cameraVerticalRotation = Mathf.Clamp(_cameraVerticalRotation - _inputY * Time.unscaledDeltaTime * _sensibiltyY, -90f, 90f);
+        transform.localRotation = Quaternion.Euler(_cameraVerticalRotation, 0f, 0f);
+        _player.Rotate(0.0f,_inputX*_sensibiltyX*Time.unscaledDeltaTime, 0.0f);
     }
-
-
 }
