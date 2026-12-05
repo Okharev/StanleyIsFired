@@ -80,10 +80,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -1468662180276524799, guid: ab73bb027f156684da81609cbaefb4c1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: cca07f07af2ae274fac48d08b93fe30a, type: 2}
     - target: {fileID: 919132149155446097, guid: ab73bb027f156684da81609cbaefb4c1, type: 3}
       propertyPath: m_Name
       value: SM_Plant(1)
       objectReference: {fileID: 0}
+    - target: {fileID: 2216058597461641885, guid: ab73bb027f156684da81609cbaefb4c1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 6aa03eec57779724785f74099a7b21f0, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
