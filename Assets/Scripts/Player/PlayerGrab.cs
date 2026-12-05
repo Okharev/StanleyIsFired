@@ -30,7 +30,7 @@ public class PlayerGrab : MonoBehaviour
             return;
         }
 
-        if(_input.Current.ThrowHeld) {ChargeThrow(); Debug.Log("feur");}
+        if(_input.Current.ThrowHeld) ChargeThrow();
 
         else if (!_input.Current.ThrowHeld && _isCharging)
         {

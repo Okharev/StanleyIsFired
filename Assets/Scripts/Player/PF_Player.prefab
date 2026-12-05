@@ -1,5 +1,36 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1409567983440128150
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 139486317849723028}
+  m_Layer: 0
+  m_Name: GrabOffset
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &139486317849723028
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1409567983440128150}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1, z: 0.5}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4863165201182992106}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1848680838732455665
 GameObject:
   m_ObjectHideFlags: 0
@@ -165,9 +196,11 @@ GameObject:
   m_Component:
   - component: {fileID: 4863165201182992106}
   - component: {fileID: 822731322877989200}
+  - component: {fileID: 1382246145136005562}
   - component: {fileID: 5220299257829847318}
   - component: {fileID: 5423757014695658301}
   - component: {fileID: 1409150873194295722}
+  - component: {fileID: 7113161349677172551}
   m_Layer: 0
   m_Name: PF_Player
   m_TagString: Untagged
@@ -190,6 +223,7 @@ Transform:
   m_Children:
   - {fileID: 1534320570097934524}
   - {fileID: 897715557926114605}
+  - {fileID: 139486317849723028}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!143 &822731322877989200
@@ -217,6 +251,20 @@ CharacterController:
   m_SkinWidth: 0.08
   m_MinMoveDistance: 0.001
   m_Center: {x: 0, y: 0.9, z: 0}
+--- !u!114 &1382246145136005562
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4348919551731354595}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fffbb5adde645869052a91e0a297b69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player.FirstPersonPlayerBuilder
+  _buildOnStart: 1
+  _showCrosshair: 1
 --- !u!114 &5220299257829847318
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -272,6 +320,28 @@ MonoBehaviour:
   _activeWeapon: {fileID: 0}
   _minChargeSpeedMult: 0.72
   _referenceHeavyImpulse: 55
+--- !u!114 &7113161349677172551
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4348919551731354595}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f08d73f0c88fe4d44a113eb5d07bf41f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerGrab
+  _input: {fileID: 0}
+  _cameraTransform: {fileID: 1534320570097934524}
+  _grabbedOffset: {fileID: 0}
+  _InteractMask:
+    serializedVersion: 2
+    m_Bits: 64
+  _interactRange: 5
+  _minThrowForce: 500
+  _maxThrowForce: 2000
+  _chargingSpeed: 1
 --- !u!1 &5726457182007519564
 GameObject:
   m_ObjectHideFlags: 0
