@@ -377,7 +377,7 @@ MonoBehaviour:
     BreakImpulseThreshold: 20
     ShatterImpulseThreshold: 30
     Mass: 36.414207
-    MaxShardOverride: 14
+    MaxShardOverride: 5
   - Collider: {fileID: 1164399121107179082}
     MeshFilter: {fileID: 5114101297142660799}
     Renderer: {fileID: 4076556580729175574}
