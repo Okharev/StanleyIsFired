@@ -969,6 +969,150 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[0].Durability
+      value: 78
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[1].Durability
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[2].Durability
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[3].Durability
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[4].Durability
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[5].Durability
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _edges.Array.data[0].JointStrength
+      value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _edges.Array.data[1].JointStrength
+      value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _edges.Array.data[2].JointStrength
+      value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _edges.Array.data[3].JointStrength
+      value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _edges.Array.data[4].JointStrength
+      value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _edges.Array.data[0].StressTransfer
+      value: 0.55
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[0].MaxShardOverride
+      value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[1].MaxShardOverride
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[2].MaxShardOverride
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[3].MaxShardOverride
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[4].MaxShardOverride
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[5].MaxShardOverride
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[0].AxialStrengthMult
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[1].AxialStrengthMult
+      value: 3.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[2].AxialStrengthMult
+      value: 3.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[3].AxialStrengthMult
+      value: 3.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[4].AxialStrengthMult
+      value: 3.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[5].AxialStrengthMult
+      value: 3.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[0].BreakImpulseThreshold
+      value: 55
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[1].BreakImpulseThreshold
+      value: 13
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[2].BreakImpulseThreshold
+      value: 13
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[3].BreakImpulseThreshold
+      value: 13
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[4].BreakImpulseThreshold
+      value: 13
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[5].BreakImpulseThreshold
+      value: 13
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[0].ShatterImpulseThreshold
+      value: 51
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[1].ShatterImpulseThreshold
+      value: 27
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[2].ShatterImpulseThreshold
+      value: 27
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[3].ShatterImpulseThreshold
+      value: 27
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[4].ShatterImpulseThreshold
+      value: 27
+      objectReference: {fileID: 0}
+    - target: {fileID: 3615816486591730307, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
+      propertyPath: _nodes.Array.data[5].ShatterImpulseThreshold
+      value: 27
+      objectReference: {fileID: 0}
     - target: {fileID: 5177010757877186417, guid: da9fa006eef0fc14086d57cf717ff4a2, type: 3}
       propertyPath: m_Name
       value: Zut2 (1)
