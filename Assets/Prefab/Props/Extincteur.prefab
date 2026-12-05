@@ -116,6 +116,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6a75e55549465f341ac08e21a5bd8eca, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6921538344772994454}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6a75e55549465f341ac08e21a5bd8eca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7638320341827229053}
   m_SourcePrefab: {fileID: 100100000, guid: 6a75e55549465f341ac08e21a5bd8eca, type: 3}
 --- !u!4 &7169546037381530399 stripped
 Transform:
@@ -208,3 +211,17 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.021578444, y: 0.066440225, z: 0.040955517}
   m_Center: {x: 0, y: 0.032689705, z: 0}
+--- !u!114 &7638320341827229053
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7508776622407801253}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb15a05093a743e5b63948030f623fd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.DestructibleValue
+  _monetaryValue: 100
+  _onPropBrokenChannel: {fileID: 11400000, guid: 37b8722bda8598a408eba8a0c4bf61f5, type: 2}

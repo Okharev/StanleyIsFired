@@ -153,6 +153,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7bb7ec15130c42319cb160cc4d1b9135, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.CompoundPropAssembly
+  _surface: 1
+  _scoreBreakThreshold: 0
   _nodes: []
   _edges: []
   _debugLogImpacts: 0

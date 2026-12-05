@@ -143,6 +143,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 644c8caa8ee3e5a47a512032a4cc9230, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3428448364129783632}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 644c8caa8ee3e5a47a512032a4cc9230, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7927429312047711853}
     - targetCorrespondingSourceObject: {fileID: -2326486932628143273, guid: 644c8caa8ee3e5a47a512032a4cc9230, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7243778643595306527}
@@ -381,11 +384,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7bb7ec15130c42319cb160cc4d1b9135, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.CompoundPropAssembly
+  _surface: 1
+  _scoreBreakThreshold: 0
   _nodes:
   - Collider: {fileID: 7243778643595306527}
     MeshFilter: {fileID: 7342501321156592545}
     Renderer: {fileID: 6976219450813754782}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 0, z: 1}
     AxialStrengthMult: 3.2
     Durability: 58
@@ -397,6 +408,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 2808952135997954741}
     Renderer: {fileID: 4520618738283671637}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 0, z: 1}
     AxialStrengthMult: 3.2
     Durability: 34
@@ -408,6 +425,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 3696863460001515138}
     Renderer: {fileID: 2555407272951767094}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 0, z: 1}
     AxialStrengthMult: 2
     Durability: 38
@@ -419,6 +442,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 4886725346989238944}
     Renderer: {fileID: 5296856980672768510}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 0, z: 1}
     AxialStrengthMult: 2
     Durability: 41
@@ -430,6 +459,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 3052590552271400385}
     Renderer: {fileID: 824527509961111949}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 2
     Durability: 42
@@ -441,6 +476,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 8361607756673507241}
     Renderer: {fileID: 8003119303608538336}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 1, y: 0, z: 0}
     AxialStrengthMult: 2
     Durability: 39
@@ -570,6 +611,20 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.91389036, y: 1.1414893, z: 2.6897569}
   m_Center: {x: -0.0029689074, y: 0.5309904, z: 0.014720012}
+--- !u!114 &7927429312047711853
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5330387302606198165}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb15a05093a743e5b63948030f623fd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.DestructibleValue
+  _monetaryValue: 200
+  _onPropBrokenChannel: {fileID: 11400000, guid: 37b8722bda8598a408eba8a0c4bf61f5, type: 2}
 --- !u!23 &6976219450813754782 stripped
 MeshRenderer:
   m_CorrespondingSourceObject: {fileID: 2731640373758248282, guid: 644c8caa8ee3e5a47a512032a4cc9230, type: 3}
