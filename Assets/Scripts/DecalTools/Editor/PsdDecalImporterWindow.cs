@@ -232,6 +232,25 @@ namespace DecalTools.Editor
 
         private void DrawExportOptions()
         {
+            using (new EditorGUILayout.HorizontalScope())
+            {
+                string currentPack = DecalAutomationSettings.PackName;
+                string nextPack = EditorGUILayout.TextField(
+                    new GUIContent("Pack Subfolder (optional)", "e.g. Poster, PostIt. Exports into Assets/Materials/Decal/<Pack>/ and Assets/Prefab/Decals/<Pack>/."),
+                    currentPack);
+                if (nextPack != currentPack)
+                    DecalAutomationSettings.PackName = nextPack;
+
+                if (GUILayout.Button("Clear", EditorStyles.miniButton, GUILayout.Width(46f)))
+                    DecalAutomationSettings.PackName = string.Empty;
+            }
+
+            string resolvedPack = DecalAssetBuilder.SanitizePackSegment(DecalAutomationSettings.PackName);
+            string resolvedTex = DecalAssetBuilder.GetTextureFolderForPack(resolvedPack);
+            string resolvedPf = DecalAssetBuilder.GetPrefabFolderForPack(resolvedPack);
+            EditorGUILayout.LabelField($"→ {resolvedTex}  |  {resolvedPf}", EditorStyles.miniLabel);
+            EditorGUILayout.Space(2f);
+
             _includeBaseOnly = EditorGUILayout.ToggleLeft("Also export base layer alone (no overlay)", _includeBaseOnly);
 
             using (new EditorGUILayout.HorizontalScope())
@@ -375,7 +394,10 @@ namespace DecalTools.Editor
                 return;
             }
 
-            string texFolder = DecalAutomationSettings.TextureFolder;
+            string packName = DecalAssetBuilder.SanitizePackSegment(DecalAutomationSettings.PackName);
+            string texFolder = string.IsNullOrEmpty(packName)
+                ? DecalAutomationSettings.TextureFolder
+                : DecalAssetBuilder.GetTextureFolderForPack(packName);
             string texPrefix = DecalAutomationSettings.TexturePrefix;
             DecalAssetBuilder.EnsureAssetFolderExists(texFolder);
             string texAbsFolder = DecalAssetBuilder.ToAbsolutePath(texFolder);
