@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 6629507089265596779}
   - component: {fileID: 2996413389687991726}
   - component: {fileID: 8477579362728829213}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Clavier
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -124,7 +124,7 @@ GameObject:
   - component: {fileID: 7584068168474275598}
   - component: {fileID: 5441661902836832823}
   - component: {fileID: 854123862470722186}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -236,7 +236,7 @@ GameObject:
   - component: {fileID: 5459563092998745078}
   - component: {fileID: 2598690506804997557}
   - component: {fileID: 3637382937773376352}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: tronc
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -345,7 +345,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7840612463060136641}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ordi
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -384,7 +384,7 @@ GameObject:
   - component: {fileID: 244400423551427589}
   - component: {fileID: 2855244984271073334}
   - component: {fileID: 6607639113432844156}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Pied
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -496,7 +496,7 @@ GameObject:
   - component: {fileID: 6745711980384674946}
   - component: {fileID: 6061463039841086509}
   - component: {fileID: 4424222698536817856}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ecran
   m_TagString: Untagged
   m_Icon: {fileID: 0}
