@@ -1,5 +1,36 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1501048690033909958
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 869925372771257889}
+  m_Layer: 0
+  m_Name: SparksAnchor
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &869925372771257889
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1501048690033909958}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4476190273227933576}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &4243843600977930358
 GameObject:
   m_ObjectHideFlags: 0
@@ -126,7 +157,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -2036410469228376182, guid: 51e947b46b98f054194fe80d35c2ee6b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 869925372771257889}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 51e947b46b98f054194fe80d35c2ee6b, type: 3}
       insertIndex: -1
@@ -143,6 +177,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 51e947b46b98f054194fe80d35c2ee6b, type: 3}
       insertIndex: -1
       addedObject: {fileID: 9008476206386275419}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 51e947b46b98f054194fe80d35c2ee6b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6924593365079071121}
     - targetCorrespondingSourceObject: {fileID: -9038585923029775698, guid: 51e947b46b98f054194fe80d35c2ee6b, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7859091141347721512}
@@ -187,6 +224,11 @@ MeshFilter:
 --- !u!33 &3721967417230934845 stripped
 MeshFilter:
   m_CorrespondingSourceObject: {fileID: -1295702415127999681, guid: 51e947b46b98f054194fe80d35c2ee6b, type: 3}
+  m_PrefabInstance: {fileID: 6747421530076923906}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4476190273227933576 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -2036410469228376182, guid: 51e947b46b98f054194fe80d35c2ee6b, type: 3}
   m_PrefabInstance: {fileID: 6747421530076923906}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &5864462902366565715 stripped
@@ -348,6 +390,36 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.DestructibleValue
   _monetaryValue: 100
   _onPropBrokenChannel: {fileID: 11400000, guid: 37b8722bda8598a408eba8a0c4bf61f5, type: 2}
+--- !u!114 &6924593365079071121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5864462902366565715}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5911cda17c04417785e6075a784c77cd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.BreakReactionHost
+  _watchPartCollider: {fileID: 0}
+  _reasonFilter: -1
+  _triggerOnce: 1
+  _debugLog: 0
+  _reactions:
+  - rid: 8038764936314748928
+  references:
+    version: 2
+    RefIds:
+    - rid: 8038764936314748928
+      type: {class: IntermittentSparksReaction, ns: OfficeDestruction, asm: Assembly-CSharp}
+      data:
+        _sparkBurstPrefab: {fileID: 6109838772399876656, guid: 04fa59d5a3c85504795be0b9461a149c, type: 3}
+        _zapClips: []
+        _mixerGroup: {fileID: 0}
+        _socket: {fileID: 869925372771257889}
+        _totalDuration: 6
+        _intervalRange: {x: 0.35, y: 1.4}
 --- !u!4 &6496743027056553961 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 51e947b46b98f054194fe80d35c2ee6b, type: 3}

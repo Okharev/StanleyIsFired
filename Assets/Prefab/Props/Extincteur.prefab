@@ -32,6 +32,37 @@ Transform:
   - {fileID: 7169546037381530399}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5033067179459941680
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6210907151874678610}
+  m_Layer: 0
+  m_Name: Nozzle
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6210907151874678610
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5033067179459941680}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.0214, z: 0.0115}
+  m_LocalScale: {x: 0.06666667, y: 0.06666667, z: 0.06666667}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7169546037381530399}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &7274968575122793716
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -118,7 +149,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 6a75e55549465f341ac08e21a5bd8eca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6210907151874678610}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6a75e55549465f341ac08e21a5bd8eca, type: 3}
       insertIndex: -1
@@ -131,10 +165,16 @@ PrefabInstance:
       addedObject: {fileID: 8157505925063255283}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6a75e55549465f341ac08e21a5bd8eca, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 6921538344772994454}
+      addedObject: {fileID: 7638320341827229053}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6a75e55549465f341ac08e21a5bd8eca, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 7638320341827229053}
+      addedObject: {fileID: 6990795879328502535}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6a75e55549465f341ac08e21a5bd8eca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2403369229326317418}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6a75e55549465f341ac08e21a5bd8eca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1510938411258152541}
   m_SourcePrefab: {fileID: 100100000, guid: 6a75e55549465f341ac08e21a5bd8eca, type: 3}
 --- !u!4 &7169546037381530399 stripped
 Transform:
@@ -154,7 +194,7 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7508776622407801253}
   serializedVersion: 5
-  m_Mass: 1
+  m_Mass: 10
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
@@ -206,7 +246,76 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.PhysicsGrabbable
   _profile: {fileID: 11400000, guid: 38cd96c65b383d14da0e27199cb77f32, type: 2}
   _canBeGrabbed: 1
---- !u!65 &6921538344772994454
+--- !u!114 &7638320341827229053
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7508776622407801253}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb15a05093a743e5b63948030f623fd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.DestructibleValue
+  _monetaryValue: 100
+  _onPropBrokenChannel: {fileID: 11400000, guid: 37b8722bda8598a408eba8a0c4bf61f5, type: 2}
+--- !u!114 &6990795879328502535
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7508776622407801253}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5911cda17c04417785e6075a784c77cd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.BreakReactionHost
+  _watchPartCollider: {fileID: 0}
+  _reasonFilter: -1
+  _triggerOnce: 1
+  _debugLog: 0
+  _reactions:
+  - rid: 8038764936314748929
+  references:
+    version: 2
+    RefIds:
+    - rid: 8038764936314748929
+      type: {class: PressurizedJetReaction, ns: OfficeDestruction, asm: Assembly-CSharp}
+      data:
+        _nozzleSocket: {fileID: 6210907151874678610}
+        _jetVfxPrefab: {fileID: 0}
+        _hissLoopClip: {fileID: 0}
+        _mixerGroup: {fileID: 0}
+        _duration: 4.5
+        _peakThrustForce: 316
+        _spinTorque: 6
+        _pressureCurve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+--- !u!65 &2403369229326317418
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -225,9 +334,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.021578444, y: 0.066440225, z: 0.040955517}
-  m_Center: {x: 0, y: 0.032689705, z: 0}
---- !u!114 &7638320341827229053
+  m_Size: {x: 0.017893465, y: 0.052876092, z: 0.016120099}
+  m_Center: {x: -0.0018425185, y: 0.025907638, z: 0.002254379}
+--- !u!114 &1510938411258152541
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -236,8 +345,20 @@ MonoBehaviour:
   m_GameObject: {fileID: 7508776622407801253}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bb15a05093a743e5b63948030f623fd5, type: 3}
+  m_Script: {fileID: 11500000, guid: 9a2361b349a94597856cb49a844e0a45, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.DestructibleValue
-  _monetaryValue: 100
-  _onPropBrokenChannel: {fileID: 11400000, guid: 37b8722bda8598a408eba8a0c4bf61f5, type: 2}
+  m_EditorClassIdentifier: Assembly-CSharp::ImpactThresholdBreakable
+  _breakReason: 1
+  _surface: 3
+  _breakImpulseThreshold: 2
+  _durability: 0
+  _minDamageImpulse: 6
+  _minCollisionSpeed: 4.5
+  _spawnGraceSeconds: 0.2
+  _applyImpulseOnDirectHit: 1
+  _directHitImpulseScale: 1
+  _cleaveThroughOnBreak: 0
+  _weakSpotCollider: {fileID: 0}
+  _weakSpotMultiplier: 2
+  _weakSpotTolerance: 0.08
+  _debugLogImpacts: 0
