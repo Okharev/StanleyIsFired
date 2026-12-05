@@ -12,6 +12,10 @@ namespace Player
         public bool GrabPressed;
         public bool ThrowHeld;
 
+        /// <summary>0 = none, 1..3 = weapon slot keys.</summary>
+        public int SlotPressed;
+        public bool HolsterPressed;
+
         public bool PrimaryPressed;
         public bool PrimaryHeld;
         public bool PrimaryReleased;
@@ -74,6 +78,12 @@ namespace Player
                 frame.SprintHeld = kb.leftShiftKey.isPressed;
                 frame.GrabPressed = kb.eKey.wasPressedThisFrame;
                 frame.ThrowHeld = kb.fKey.isPressed;
+
+                if (kb.digit1Key.wasPressedThisFrame) frame.SlotPressed = 1;
+                else if (kb.digit2Key.wasPressedThisFrame) frame.SlotPressed = 2;
+                else if (kb.digit3Key.wasPressedThisFrame) frame.SlotPressed = 3;
+
+                frame.HolsterPressed = kb.qKey.wasPressedThisFrame || kb.digit0Key.wasPressedThisFrame;
             }
 
             if (mouse != null)
@@ -92,7 +102,14 @@ namespace Player
             frame.LookDelta = new Vector2(Input.GetAxisRaw("Mouse X"), Input.GetAxisRaw("Mouse Y")) * (_mouseSensitivity * 14f);
             frame.JumpPressed = Input.GetKeyDown(KeyCode.Space);
             frame.SprintHeld = Input.GetKey(KeyCode.LeftShift);
-            frame.GrabPressed = Input.GetKey(KeyCode.E);
+            frame.GrabPressed = Input.GetKeyDown(KeyCode.E);
+            frame.ThrowHeld = Input.GetKey(KeyCode.F);
+
+            if (Input.GetKeyDown(KeyCode.Alpha1)) frame.SlotPressed = 1;
+            else if (Input.GetKeyDown(KeyCode.Alpha2)) frame.SlotPressed = 2;
+            else if (Input.GetKeyDown(KeyCode.Alpha3)) frame.SlotPressed = 3;
+
+            frame.HolsterPressed = Input.GetKeyDown(KeyCode.Q) || Input.GetKeyDown(KeyCode.Alpha0);
 
             frame.PrimaryPressed = Input.GetMouseButtonDown(0);
             frame.PrimaryHeld = Input.GetMouseButton(0);

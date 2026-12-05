@@ -26,6 +26,8 @@ namespace OfficeDestruction
         public event Action<SwingStartedEvent> OnSwingStarted;
         public event Action<MeleeHitEvent> OnHitLanded;
 
+        public bool IsIdle => _state == SwingState.Idle;
+
         private PlayerInputSource _input;
         private Transform _aimOrigin;
         private Transform _ownerRoot;
@@ -57,24 +59,55 @@ namespace OfficeDestruction
         private void Awake()
         {
             if (_weaponPivot == null) _weaponPivot = transform;
-            _ownerRoot = transform.root;
-            _input = GetComponentInParent<PlayerInputSource>();
+            if (_ownerRoot == null) _ownerRoot = transform.root;
+            if (_input == null) _input = GetComponentInParent<PlayerInputSource>();
 
-            var cam = GetComponentInParent<Camera>();
-            _aimOrigin = cam != null ? cam.transform : transform.parent;
+            if (_aimOrigin == null)
+            {
+                var cam = GetComponentInParent<Camera>();
+                _aimOrigin = cam != null ? cam.transform : transform.parent;
+            }
 
             if (_profile != null)
                 ApplyPose(_profile.RestPose.Position, _profile.RestPose.Rotation);
         }
 
+        private void OnDisable()
+        {
+            ResetState();
+        }
+
         /// <summary>
         /// Explicit injection hook when equipping weapon prefabs dynamically at runtime.
+        /// Safe to call while the weapon GameObject is inactive.
         /// </summary>
         public void Equip(PlayerInputSource input, Transform aimOrigin, Transform ownerRoot)
         {
+            if (_weaponPivot == null) _weaponPivot = transform;
             _input = input;
             _aimOrigin = aimOrigin;
             _ownerRoot = ownerRoot;
+            ResetState();
+        }
+
+        public void ResetState()
+        {
+            _state = SwingState.Idle;
+            _stateTimer = 0f;
+            _chargeTimer = 0f;
+            _chargeFactor = 0f;
+            _comboTimer = 0f;
+            _hitstopTimer = 0f;
+            _remainingImpulse = 0f;
+            _nextFlipped = false;
+            _hasPrevHeadPos = false;
+            _swayOffset = Vector3.zero;
+            _hitColliderIds.Clear();
+
+            ReportCharge(0f);
+
+            if (_weaponPivot != null && _profile != null)
+                ApplyPose(_profile.RestPose.Position, _profile.RestPose.Rotation);
         }
 
         private void Update()

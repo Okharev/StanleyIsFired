@@ -196,11 +196,11 @@ GameObject:
   m_Component:
   - component: {fileID: 4863165201182992106}
   - component: {fileID: 822731322877989200}
-  - component: {fileID: 1382246145136005562}
   - component: {fileID: 5220299257829847318}
   - component: {fileID: 5423757014695658301}
   - component: {fileID: 1409150873194295722}
-  - component: {fileID: 7113161349677172551}
+  - component: {fileID: 3247082755598735312}
+  - component: {fileID: 5567937050707726863}
   m_Layer: 0
   m_Name: PF_Player
   m_TagString: Untagged
@@ -251,20 +251,6 @@ CharacterController:
   m_SkinWidth: 0.08
   m_MinMoveDistance: 0.001
   m_Center: {x: 0, y: 0.9, z: 0}
---- !u!114 &1382246145136005562
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4348919551731354595}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6fffbb5adde645869052a91e0a297b69, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Player.FirstPersonPlayerBuilder
-  _buildOnStart: 1
-  _showCrosshair: 1
 --- !u!114 &5220299257829847318
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -316,11 +302,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.PlayerFeedbackBridge
   _motor: {fileID: 5423757014695658301}
-  _cameraRig: {fileID: 0}
-  _activeWeapon: {fileID: 0}
+  _cameraRig: {fileID: 5359595654211393116}
+  _activeWeapon: {fileID: 3288450150106745253}
   _minChargeSpeedMult: 0.72
   _referenceHeavyImpulse: 55
---- !u!114 &7113161349677172551
+--- !u!114 &3247082755598735312
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -329,19 +315,57 @@ MonoBehaviour:
   m_GameObject: {fileID: 4348919551731354595}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f08d73f0c88fe4d44a113eb5d07bf41f, type: 3}
+  m_Script: {fileID: 11500000, guid: 9071e3a46db5475e9e0c234e15737173, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerGrab
-  _input: {fileID: 0}
+  m_EditorClassIdentifier: Assembly-CSharp::Player.PhysicsGrabController
+  _input: {fileID: 5220299257829847318}
+  _motor: {fileID: 5423757014695658301}
+  _cameraRig: {fileID: 5359595654211393116}
+  _playerCollider: {fileID: 822731322877989200}
   _cameraTransform: {fileID: 1534320570097934524}
-  _grabbedOffset: {fileID: 0}
-  _InteractMask:
+  _interactMask:
     serializedVersion: 2
-    m_Bits: 64
-  _interactRange: 5
-  _minThrowForce: 500
-  _maxThrowForce: 2000
-  _chargingSpeed: 1
+    m_Bits: 4294967295
+  _grabRange: 2.6
+  _grabSphereRadius: 0.12
+  _baseHoldDistance: 1.45
+  _maxCarryMass: 45
+  _positionSpring: 240
+  _positionDamper: 26
+  _maxHoldForce: 320
+  _rotationSpring: 65
+  _rotationDamper: 10
+  _maxTorque: 55
+  _heavySagPerKg: 0.006
+  _allowPrimaryFireThrow: 1
+  _minThrowImpulse: 16
+  _maxThrowImpulse: 52
+  _chargeDuration: 0.65
+  _throwTumbleTorque: 4.5
+--- !u!114 &5567937050707726863
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4348919551731354595}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19cd66df218b499da5592aa0c7daf0ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player.PlayerHandsCoordinator
+  _input: {fileID: 5220299257829847318}
+  _motor: {fileID: 5423757014695658301}
+  _cameraRig: {fileID: 5359595654211393116}
+  _grabController: {fileID: 3247082755598735312}
+  _weaponSlots:
+  - SlotKey: 0
+    Weapon: {fileID: 3288450150106745253}
+  _startUnarmed: 1
+  _toggleSameSlotToHolster: 1
+  _reEquipWeaponAfterDrop: 0
+  _driveMotorSpeedMultiplier: 1
+  _minWeaponChargeSpeedMultiplier: 0.72
 --- !u!1 &5726457182007519564
 GameObject:
   m_ObjectHideFlags: 0
@@ -440,3 +464,14 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5693323528662043673, guid: 33f2f1febe045d0449a649850e30d042, type: 3}
   m_PrefabInstance: {fileID: 4627135298472355603}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &3288450150106745253 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7895945894035254966, guid: 33f2f1febe045d0449a649850e30d042, type: 3}
+  m_PrefabInstance: {fileID: 4627135298472355603}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8dbf90295e264678839f5f765a115883, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.MeleeWeaponController

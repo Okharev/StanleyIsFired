@@ -58,6 +58,28 @@ namespace OfficeDestruction
             SwingDirectionSign = swingDirSign;
         }
     }
+    
+    public readonly struct GrabContext
+    {
+        public readonly Transform HolderRoot;
+        public readonly Transform HoldAnchor;
+
+        public GrabContext(Transform holderRoot, Transform holdAnchor)
+        {
+            HolderRoot = holderRoot;
+            HoldAnchor = holdAnchor;
+        }
+    }
+
+    public interface IGrabbable
+    {
+        bool CanBeGrabbed { get; }
+        Rigidbody Body { get; }
+        GrabbableProfile Profile { get; }
+
+        void OnGrabbed(in GrabContext context);
+        void OnReleased(bool wasThrown, Vector3 throwImpulse);
+    }
 
     public readonly struct SwingStartedEvent
     {
