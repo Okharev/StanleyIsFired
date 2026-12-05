@@ -16,7 +16,7 @@ MonoBehaviour:
   HoldEulerOffset: {x: 0, y: 0, z: 0}
   AlignRotationToCamera: 1
   ExtraHoldDistance: 0.89
-  PerceivedMassScale: 0.77
+  PerceivedMassScale: 0.2
   AngularStiffnessScale: 1
   BreakDistance: 1.65
   MinImpactSpeed: 7.35
