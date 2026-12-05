@@ -52,7 +52,11 @@ namespace Player
 
             camRig.Bind(input, motor, transform, cam);
 
-            // 3. Procedural Sledgehammer Hierarchy
+            // 3. Grab
+            var grab = GetComponent<PlayerGrab>() ?? gameObject.AddComponent<PlayerGrab>();
+            grab.BindInput(input);
+
+            // 4. Procedural Sledgehammer Hierarchy
             var weaponPivot = new GameObject("SledgehammerPivot").transform;
             weaponPivot.SetParent(rigObj.transform, false);
 

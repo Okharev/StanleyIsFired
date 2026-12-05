@@ -41,7 +41,7 @@ namespace Player
 
         public event Action<float> OnLanded;
 
-        public void BindInput(PlayerInputSource input) => _input = input;
+        public void BindInput(PlayerInputSource input) => _input = input ;
 
         private void Awake()
         {

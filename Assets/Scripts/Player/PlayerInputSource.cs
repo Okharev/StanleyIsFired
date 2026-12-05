@@ -9,6 +9,8 @@ namespace Player
         public Vector2 LookDelta;
         public bool JumpPressed;
         public bool SprintHeld;
+        public bool GrabPressed;
+        public bool ThrowHeld;
 
         public bool PrimaryPressed;
         public bool PrimaryHeld;
@@ -70,6 +72,8 @@ namespace Player
                 frame.Move = Vector2.ClampMagnitude(new Vector2(x, y), 1f);
                 frame.JumpPressed = kb.spaceKey.wasPressedThisFrame;
                 frame.SprintHeld = kb.leftShiftKey.isPressed;
+                frame.GrabPressed = kb.eKey.wasPressedThisFrame;
+                frame.ThrowHeld = kb.fKey.isPressed;
             }
 
             if (mouse != null)
@@ -88,6 +92,7 @@ namespace Player
             frame.LookDelta = new Vector2(Input.GetAxisRaw("Mouse X"), Input.GetAxisRaw("Mouse Y")) * (_mouseSensitivity * 14f);
             frame.JumpPressed = Input.GetKeyDown(KeyCode.Space);
             frame.SprintHeld = Input.GetKey(KeyCode.LeftShift);
+            frame.GrabPressed = Input.GetKey(KeyCode.E);
 
             frame.PrimaryPressed = Input.GetMouseButtonDown(0);
             frame.PrimaryHeld = Input.GetMouseButton(0);
