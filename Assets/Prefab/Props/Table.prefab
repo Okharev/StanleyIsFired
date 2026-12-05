@@ -96,10 +96,30 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: -6483264720827800135, guid: b81978763f7a2154286180f559b71bd1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5d93f49342600664887724c0eca01515, type: 2}
     - target: {fileID: 919132149155446097, guid: b81978763f7a2154286180f559b71bd1, type: 3}
       propertyPath: m_Name
       value: SM_Table
       objectReference: {fileID: 0}
+    - target: {fileID: 2869344807088711131, guid: b81978763f7a2154286180f559b71bd1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 8536f067a1547d7499d24a987794890f, type: 2}
+    - target: {fileID: 4191509097384965755, guid: b81978763f7a2154286180f559b71bd1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5d93f49342600664887724c0eca01515, type: 2}
+    - target: {fileID: 4953232840523182856, guid: b81978763f7a2154286180f559b71bd1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5d93f49342600664887724c0eca01515, type: 2}
+    - target: {fileID: 7330095381222774183, guid: b81978763f7a2154286180f559b71bd1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5d93f49342600664887724c0eca01515, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -116,6 +136,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: b81978763f7a2154286180f559b71bd1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 5437525092731241685}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: b81978763f7a2154286180f559b71bd1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 613125734247416234}
     - targetCorrespondingSourceObject: {fileID: 6085036178219441596, guid: b81978763f7a2154286180f559b71bd1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 8038382235905209114}
@@ -394,11 +417,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7bb7ec15130c42319cb160cc4d1b9135, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.CompoundPropAssembly
+  _surface: 1
+  _scoreBreakThreshold: 0
   _nodes:
   - Collider: {fileID: 8038382235905209114}
     MeshFilter: {fileID: 8768965086070925811}
     Renderer: {fileID: 5783616916593092695}
     Profile: {fileID: 11400000, guid: 34371e695d8c5c1498c65071202b149a, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 0, z: 1}
     AxialStrengthMult: 2
     Durability: 78
@@ -410,6 +441,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 6816185606065020616}
     Renderer: {fileID: 5600584878554364919}
     Profile: {fileID: 11400000, guid: 34371e695d8c5c1498c65071202b149a, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 3.2
     Durability: 26
@@ -421,6 +458,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 2858527617132212497}
     Renderer: {fileID: 5878512534069602357}
     Profile: {fileID: 11400000, guid: 34371e695d8c5c1498c65071202b149a, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 3.2
     Durability: 26
@@ -432,6 +475,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 4442339282805063910}
     Renderer: {fileID: 1309360013593614379}
     Profile: {fileID: 11400000, guid: 34371e695d8c5c1498c65071202b149a, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 3.2
     Durability: 26
@@ -443,6 +492,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 7340069894633621515}
     Renderer: {fileID: 3688190884122476164}
     Profile: {fileID: 11400000, guid: 34371e695d8c5c1498c65071202b149a, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 0, y: 1, z: 0}
     AxialStrengthMult: 3.2
     Durability: 26
@@ -476,3 +531,17 @@ MonoBehaviour:
     JointLocalPos: {x: 0.37563187, y: 0.82044315, z: 0.82895017}
     IsBroken: 0
   _debugLogImpacts: 0
+--- !u!114 &613125734247416234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8886469334643765469}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb15a05093a743e5b63948030f623fd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.DestructibleValue
+  _monetaryValue: 100
+  _onPropBrokenChannel: {fileID: 11400000, guid: 37b8722bda8598a408eba8a0c4bf61f5, type: 2}

@@ -96,6 +96,22 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 6a75e55549465f341ac08e21a5bd8eca, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 8536f067a1547d7499d24a987794890f, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 6a75e55549465f341ac08e21a5bd8eca, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a0e5a0d712df3e14f81b7e7e501e133b, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 6a75e55549465f341ac08e21a5bd8eca, type: 3}
+      propertyPath: 'm_Materials.Array.data[2]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a0e5a0d712df3e14f81b7e7e501e133b, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 6a75e55549465f341ac08e21a5bd8eca, type: 3}
+      propertyPath: 'm_Materials.Array.data[4]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5d93f49342600664887724c0eca01515, type: 2}
     - target: {fileID: 919132149155446097, guid: 6a75e55549465f341ac08e21a5bd8eca, type: 3}
       propertyPath: m_Name
       value: SM_Extincteur
@@ -116,6 +132,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6a75e55549465f341ac08e21a5bd8eca, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6921538344772994454}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6a75e55549465f341ac08e21a5bd8eca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7638320341827229053}
   m_SourcePrefab: {fileID: 100100000, guid: 6a75e55549465f341ac08e21a5bd8eca, type: 3}
 --- !u!4 &7169546037381530399 stripped
 Transform:
@@ -208,3 +227,17 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.021578444, y: 0.066440225, z: 0.040955517}
   m_Center: {x: 0, y: 0.032689705, z: 0}
+--- !u!114 &7638320341827229053
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7508776622407801253}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb15a05093a743e5b63948030f623fd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.DestructibleValue
+  _monetaryValue: 100
+  _onPropBrokenChannel: {fileID: 11400000, guid: 37b8722bda8598a408eba8a0c4bf61f5, type: 2}

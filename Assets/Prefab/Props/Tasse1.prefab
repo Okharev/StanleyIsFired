@@ -96,6 +96,10 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 1d3b84b26949d1f498773ddb3d1ec509, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e9d6ed4ef631b0c4f861f4db57cbfd6e, type: 2}
     - target: {fileID: 919132149155446097, guid: 1d3b84b26949d1f498773ddb3d1ec509, type: 3}
       propertyPath: m_Name
       value: SM_Tasse1
@@ -116,6 +120,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1d3b84b26949d1f498773ddb3d1ec509, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7355195292883053425}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1d3b84b26949d1f498773ddb3d1ec509, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6487702130045612267}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1d3b84b26949d1f498773ddb3d1ec509, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5146600012717642697}
   m_SourcePrefab: {fileID: 100100000, guid: 1d3b84b26949d1f498773ddb3d1ec509, type: 3}
 --- !u!1 &8279168220552530186 stripped
 GameObject:
@@ -203,6 +213,37 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.26600817, y: 0.2047219, z: 0.17587924}
   m_Center: {x: 0.04506448, y: 0.10236095, z: 0}
+--- !u!114 &6487702130045612267
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8279168220552530186}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7bb7ec15130c42319cb160cc4d1b9135, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.CompoundPropAssembly
+  _surface: 1
+  _scoreBreakThreshold: 0
+  _nodes: []
+  _edges: []
+  _debugLogImpacts: 0
+--- !u!114 &5146600012717642697
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8279168220552530186}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb15a05093a743e5b63948030f623fd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.DestructibleValue
+  _monetaryValue: 20
+  _onPropBrokenChannel: {fileID: 11400000, guid: 37b8722bda8598a408eba8a0c4bf61f5, type: 2}
 --- !u!4 &8768036840625984432 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 1d3b84b26949d1f498773ddb3d1ec509, type: 3}

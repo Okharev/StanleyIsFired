@@ -96,10 +96,38 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: -3838735271085949761, guid: 91ebd19f0db951d42bbd5a6e1ec55e3c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 8536f067a1547d7499d24a987794890f, type: 2}
+    - target: {fileID: -3838735271085949761, guid: 91ebd19f0db951d42bbd5a6e1ec55e3c, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a43e614856619cf4c8c71e860f987287, type: 2}
+    - target: {fileID: -3838735271085949761, guid: 91ebd19f0db951d42bbd5a6e1ec55e3c, type: 3}
+      propertyPath: 'm_Materials.Array.data[2]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2b109410a5cddf84292162fe09281cdd, type: 2}
+    - target: {fileID: -1468662180276524799, guid: 91ebd19f0db951d42bbd5a6e1ec55e3c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a43e614856619cf4c8c71e860f987287, type: 2}
+    - target: {fileID: 584855923758527653, guid: 91ebd19f0db951d42bbd5a6e1ec55e3c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 8536f067a1547d7499d24a987794890f, type: 2}
     - target: {fileID: 919132149155446097, guid: 91ebd19f0db951d42bbd5a6e1ec55e3c, type: 3}
       propertyPath: m_Name
       value: SM_Toilette
       objectReference: {fileID: 0}
+    - target: {fileID: 1790868808166937211, guid: 91ebd19f0db951d42bbd5a6e1ec55e3c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e19a57e117bf3484783fdb4ef8a1c509, type: 2}
+    - target: {fileID: 3575641881151511511, guid: 91ebd19f0db951d42bbd5a6e1ec55e3c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 8536f067a1547d7499d24a987794890f, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -116,6 +144,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 91ebd19f0db951d42bbd5a6e1ec55e3c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6693152285361569622}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 91ebd19f0db951d42bbd5a6e1ec55e3c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3283262154085363979}
     - targetCorrespondingSourceObject: {fileID: -9070748969904699067, guid: 91ebd19f0db951d42bbd5a6e1ec55e3c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 359844066699758238}
@@ -389,11 +420,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7bb7ec15130c42319cb160cc4d1b9135, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.CompoundPropAssembly
+  _surface: 1
+  _scoreBreakThreshold: 0
   _nodes:
   - Collider: {fileID: 359844066699758238}
     MeshFilter: {fileID: 1697263148825995842}
     Renderer: {fileID: 2254991272112018812}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 1, y: 0, z: 0}
     AxialStrengthMult: 2
     Durability: 68
@@ -405,6 +444,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 3027254363187125015}
     Renderer: {fileID: 7786552967931948550}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 1, y: 0, z: 0}
     AxialStrengthMult: 2
     Durability: 27
@@ -416,6 +461,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 7535056377648496525}
     Renderer: {fileID: 4992854001021970346}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 1, y: 0, z: 0}
     AxialStrengthMult: 2
     Durability: 19
@@ -427,6 +478,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 3242196011587434478}
     Renderer: {fileID: 8991654665299822808}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 1, y: 0, z: 0}
     AxialStrengthMult: 2
     Durability: 19
@@ -438,6 +495,12 @@ MonoBehaviour:
     MeshFilter: {fileID: 5638278759515567526}
     Renderer: {fileID: 4498822825216196802}
     Profile: {fileID: 11400000, guid: f424a0a894a0544488394dd874737fe6, type: 2}
+    Breakability: 0
+    BlockStressTransmission: 0
+    IsAssemblyAnchor: 0
+    UseSubmeshFilter: 0
+    FracturableSubmeshMask: 0
+    PartialFractureConsumed: 0
     StrongAxisLocal: {x: 1, y: 0, z: 0}
     AxialStrengthMult: 2
     Durability: 78
@@ -483,6 +546,20 @@ MonoBehaviour:
     JointLocalPos: {x: 0.16381066, y: 1.0537678, z: 0.111098364}
     IsBroken: 0
   _debugLogImpacts: 0
+--- !u!114 &3283262154085363979
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8652677999504376108}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb15a05093a743e5b63948030f623fd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.DestructibleValue
+  _monetaryValue: 300
+  _onPropBrokenChannel: {fileID: 11400000, guid: 37b8722bda8598a408eba8a0c4bf61f5, type: 2}
 --- !u!23 &8991654665299822808 stripped
 MeshRenderer:
   m_CorrespondingSourceObject: {fileID: 584855923758527653, guid: 91ebd19f0db951d42bbd5a6e1ec55e3c, type: 3}

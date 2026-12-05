@@ -96,10 +96,42 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: -6945334209264721016, guid: 4c5d0f7a95e018d44a4b1f5daa14e4b8, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e19a57e117bf3484783fdb4ef8a1c509, type: 2}
+    - target: {fileID: -3198735338061907272, guid: 4c5d0f7a95e018d44a4b1f5daa14e4b8, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e19a57e117bf3484783fdb4ef8a1c509, type: 2}
+    - target: {fileID: -3191008975149387419, guid: 4c5d0f7a95e018d44a4b1f5daa14e4b8, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e19a57e117bf3484783fdb4ef8a1c509, type: 2}
+    - target: {fileID: -1399681035680475143, guid: 4c5d0f7a95e018d44a4b1f5daa14e4b8, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e19a57e117bf3484783fdb4ef8a1c509, type: 2}
     - target: {fileID: 919132149155446097, guid: 4c5d0f7a95e018d44a4b1f5daa14e4b8, type: 3}
       propertyPath: m_Name
       value: SM_Papers
       objectReference: {fileID: 0}
+    - target: {fileID: 1506819972886965881, guid: 4c5d0f7a95e018d44a4b1f5daa14e4b8, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e19a57e117bf3484783fdb4ef8a1c509, type: 2}
+    - target: {fileID: 1681916125738709495, guid: 4c5d0f7a95e018d44a4b1f5daa14e4b8, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e19a57e117bf3484783fdb4ef8a1c509, type: 2}
+    - target: {fileID: 3855421110253868517, guid: 4c5d0f7a95e018d44a4b1f5daa14e4b8, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e19a57e117bf3484783fdb4ef8a1c509, type: 2}
+    - target: {fileID: 8112326925559952604, guid: 4c5d0f7a95e018d44a4b1f5daa14e4b8, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e19a57e117bf3484783fdb4ef8a1c509, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
