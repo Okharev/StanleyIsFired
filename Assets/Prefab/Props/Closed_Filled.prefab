@@ -318,6 +318,10 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4253324990168662189, guid: 1cf4ccdefddfa104b873af7b6306a690, type: 3}
+      propertyPath: m_Mass
+      value: 25
+      objectReference: {fileID: 0}
     - target: {fileID: 5255627811116009063, guid: 1cf4ccdefddfa104b873af7b6306a690, type: 3}
       propertyPath: m_Name
       value: Closet
