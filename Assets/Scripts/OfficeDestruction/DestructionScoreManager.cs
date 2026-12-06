@@ -8,7 +8,7 @@ namespace OfficeDestruction
         [SerializeField] private PropBrokenEventChannelSO _onPropBrokenChannel;
 
         [Header("Outbound")]
-        [SerializeField] private ScoreChangedEventChannelSO _onScoreChangedChannel;
+        [SerializeField] private ScoreChangedEventChannelSo _onScoreChangedChannel;
 
         public int TotalDamageValue { get; private set; }
         public int BrokenPropCount { get; private set; }

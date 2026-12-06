@@ -168,6 +168,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d70d7fcab3231044ca4890d7010c0d22, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1435297351492817445}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d70d7fcab3231044ca4890d7010c0d22, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6988151643902015202}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d70d7fcab3231044ca4890d7010c0d22, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 967566678314955348}
   m_SourcePrefab: {fileID: 100100000, guid: d70d7fcab3231044ca4890d7010c0d22, type: 3}
 --- !u!1 &358528761492066583 stripped
 GameObject:
@@ -255,6 +261,46 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.PhysicsGrabbable
   _profile: {fileID: 11400000, guid: 38cd96c65b383d14da0e27199cb77f32, type: 2}
   _canBeGrabbed: 1
+--- !u!114 &6988151643902015202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 358528761492066583}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a2361b349a94597856cb49a844e0a45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ImpactThresholdBreakable
+  _breakReason: 1
+  _surface: 3
+  _breakImpulseThreshold: 1
+  _durability: 0.09
+  _minDamageImpulse: 4.3
+  _minCollisionSpeed: 4.5
+  _spawnGraceSeconds: 0.2
+  _applyImpulseOnDirectHit: 1
+  _directHitImpulseScale: 1
+  _cleaveThroughOnBreak: 0
+  _weakSpotCollider: {fileID: 0}
+  _weakSpotMultiplier: 2
+  _weakSpotTolerance: 0.08
+  _debugLogImpacts: 0
+--- !u!114 &967566678314955348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 358528761492066583}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb15a05093a743e5b63948030f623fd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.DestructibleValue
+  _monetaryValue: 40
+  _onPropBrokenChannel: {fileID: 11400000, guid: 37b8722bda8598a408eba8a0c4bf61f5, type: 2}
 --- !u!4 &1130984799504075693 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: d70d7fcab3231044ca4890d7010c0d22, type: 3}

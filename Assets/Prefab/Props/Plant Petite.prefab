@@ -108,6 +108,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ab73bb027f156684da81609cbaefb4c1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6255680459764400325}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ab73bb027f156684da81609cbaefb4c1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5510428786433603182}
     - targetCorrespondingSourceObject: {fileID: -6822582045128078898, guid: ab73bb027f156684da81609cbaefb4c1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3933790112651265316}
@@ -309,6 +312,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.PhysicsGrabbable
   _profile: {fileID: 11400000, guid: 38cd96c65b383d14da0e27199cb77f32, type: 2}
   _canBeGrabbed: 1
+--- !u!114 &5510428786433603182
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7856097027325693847}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb15a05093a743e5b63948030f623fd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.DestructibleValue
+  _monetaryValue: 20
+  _onPropBrokenChannel: {fileID: 11400000, guid: 37b8722bda8598a408eba8a0c4bf61f5, type: 2}
 --- !u!23 &9153032717530298459 stripped
 MeshRenderer:
   m_CorrespondingSourceObject: {fileID: 2216058597461641885, guid: ab73bb027f156684da81609cbaefb4c1, type: 3}

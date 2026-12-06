@@ -44,9 +44,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1274513889590819588}
     m_Modifications:
+    - target: {fileID: 437934626254883574, guid: 0137197cecf0b1b41bb8caf22f9e42f2, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 526293186617367791, guid: 0137197cecf0b1b41bb8caf22f9e42f2, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1492458983999848930, guid: 0137197cecf0b1b41bb8caf22f9e42f2, type: 3}
       propertyPath: m_Name
       value: OpenBox 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3662879839854685241, guid: 0137197cecf0b1b41bb8caf22f9e42f2, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4082378094375879276, guid: 0137197cecf0b1b41bb8caf22f9e42f2, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5621150574148130064, guid: 0137197cecf0b1b41bb8caf22f9e42f2, type: 3}
       propertyPath: m_LocalPosition.x
@@ -86,6 +102,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5621150574148130064, guid: 0137197cecf0b1b41bb8caf22f9e42f2, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7294356663930700120, guid: 0137197cecf0b1b41bb8caf22f9e42f2, type: 3}
+      propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []

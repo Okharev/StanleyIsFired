@@ -25,6 +25,7 @@ namespace Player
         public bool SecondaryReleased;
     }
 
+    [DefaultExecutionOrder(-100)]
     public sealed class PlayerInputSource : MonoBehaviour
     {
         [SerializeField] private float _mouseSensitivity = 0.14f;

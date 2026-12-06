@@ -26,15 +26,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: aaddf59156364774caf90fe0dd0b0c4e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.91064
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: aaddf59156364774caf90fe0dd0b0c4e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.34572
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: aaddf59156364774caf90fe0dd0b0c4e, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 67.07174
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: aaddf59156364774caf90fe0dd0b0c4e, type: 3}
       propertyPath: m_LocalRotation.w
@@ -96,7 +96,21 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: aaddf59156364774caf90fe0dd0b0c4e, type: 3}
       insertIndex: -1
       addedObject: {fileID: -3621613311740169716}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: aaddf59156364774caf90fe0dd0b0c4e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9047704083293952572}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: aaddf59156364774caf90fe0dd0b0c4e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5342435520596794710}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: aaddf59156364774caf90fe0dd0b0c4e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5215679327041321069}
   m_SourcePrefab: {fileID: 100100000, guid: aaddf59156364774caf90fe0dd0b0c4e, type: 3}
+--- !u!4 &3373432814839587664 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1970147578922553276, guid: aaddf59156364774caf90fe0dd0b0c4e, type: 3}
+  m_PrefabInstance: {fileID: 5366169190175691540}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &5096139239982919237 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: aaddf59156364774caf90fe0dd0b0c4e, type: 3}
@@ -131,7 +145,7 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5096139239982919237}
   serializedVersion: 5
-  m_Mass: 1
+  m_Mass: 10
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
@@ -162,8 +176,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 50c6d8e987d24dfaaf6f8c32f9ecc198, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.ThrownImpactRelay
-  _defaultMinImpactSpeed: 5.5
-  _defaultImpulseMultiplier: 1.35
+  _defaultMinImpactSpeed: 1.97
+  _defaultImpulseMultiplier: 0.78
   _defaultCleaveRetention: 0.65
   _defaultMaxHits: 3
   _defaultArmedDuration: 3.5
@@ -183,3 +197,73 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.PhysicsGrabbable
   _profile: {fileID: 11400000, guid: 38cd96c65b383d14da0e27199cb77f32, type: 2}
   _canBeGrabbed: 1
+--- !u!114 &9047704083293952572
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5096139239982919237}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a2361b349a94597856cb49a844e0a45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ImpactThresholdBreakable
+  _breakReason: 0
+  _surface: 2
+  _breakImpulseThreshold: 1.01
+  _durability: 0.44
+  _minDamageImpulse: 2.17
+  _minCollisionSpeed: 4.5
+  _spawnGraceSeconds: 0.2
+  _applyImpulseOnDirectHit: 1
+  _directHitImpulseScale: 1
+  _cleaveThroughOnBreak: 0
+  _weakSpotCollider: {fileID: 0}
+  _weakSpotMultiplier: 2
+  _weakSpotTolerance: 0.08
+  _debugLogImpacts: 0
+--- !u!114 &5342435520596794710
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5096139239982919237}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5911cda17c04417785e6075a784c77cd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.BreakReactionHost
+  _watchPartCollider: {fileID: -1889555790770252981}
+  _reasonFilter: -1
+  _triggerOnce: 1
+  _debugLog: 0
+  _reactions:
+  - rid: 8038764939456020546
+  references:
+    version: 2
+    RefIds:
+    - rid: 8038764939456020546
+      type: {class: IntermittentSparksReaction, ns: OfficeDestruction, asm: Assembly-CSharp}
+      data:
+        _sparkBurstPrefab: {fileID: 6109838772399876656, guid: 04fa59d5a3c85504795be0b9461a149c, type: 3}
+        _zapClips: []
+        _mixerGroup: {fileID: 0}
+        _socket: {fileID: 3373432814839587664}
+        _totalDuration: 6
+        _intervalRange: {x: 0.35, y: 1.4}
+--- !u!114 &5215679327041321069
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5096139239982919237}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb15a05093a743e5b63948030f623fd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.DestructibleValue
+  _monetaryValue: 85
+  _onPropBrokenChannel: {fileID: 11400000, guid: 37b8722bda8598a408eba8a0c4bf61f5, type: 2}
