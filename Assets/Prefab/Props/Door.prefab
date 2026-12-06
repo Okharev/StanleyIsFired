@@ -125,6 +125,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1b51de367400dd543aff9cbb0618400a, type: 3}
       insertIndex: -1
       addedObject: {fileID: 4681498859253162395}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1b51de367400dd543aff9cbb0618400a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4534999226671624651}
     - targetCorrespondingSourceObject: {fileID: -6359452356577084435, guid: 1b51de367400dd543aff9cbb0618400a, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3393884729620609168}
@@ -308,3 +311,17 @@ MonoBehaviour:
     MaxShardOverride: 14
   _edges: []
   _debugLogImpacts: 0
+--- !u!114 &4534999226671624651
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7980396840419913188}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb15a05093a743e5b63948030f623fd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.DestructibleValue
+  _monetaryValue: 50
+  _onPropBrokenChannel: {fileID: 11400000, guid: 37b8722bda8598a408eba8a0c4bf61f5, type: 2}
