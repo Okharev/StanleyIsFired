@@ -38977,7 +38977,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8401475059317108603, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 31.178505
+      value: 30.787
       objectReference: {fileID: 0}
     - target: {fileID: 8401475059317108603, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
       propertyPath: m_LocalRotation.w
@@ -96546,7 +96546,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8401475059317108603, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 0.04
       objectReference: {fileID: 0}
     - target: {fileID: 8401475059317108603, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
       propertyPath: m_LocalPosition.y
@@ -122050,7 +122050,33 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Player.ScoreDisplayView
   _scoreText: {fileID: 1711184061}
   _scoreChangedChannel: {fileID: 11400000, guid: e34fb99b9c2fbdf4394e860357696846, type: 2}
+  _scoreManager: {fileID: 0}
+  _comboGroup: {fileID: 0}
+  _comboMultiplierText: {fileID: 0}
+  _comboStreakText: {fileID: 0}
+  _comboFillBar: {fileID: 0}
+  _comboAccentBar: {fileID: 0}
+  _rankTitleText: {fileID: 0}
+  _rankNextText: {fileID: 0}
+  _rankProgressBar: {fileID: 0}
+  _rankAccentBar: {fileID: 0}
+  _bannerGroup: {fileID: 0}
+  _bannerRect: {fileID: 0}
+  _bannerTitleText: {fileID: 0}
+  _bannerSubtitleText: {fileID: 0}
+  _bannerTopStripe: {fileID: 0}
+  _bannerBottomStripe: {fileID: 0}
   _format: ${0:N0}
+  _useThousandSeparators: 1
+  _autoBuildMissingWidgets: 1
+  _autoPanelTopLeftOffset: {x: 20, y: -128}
+  _rollSpeed: 12
+  _scorePunchScale: 0.24
+  _comboPunchScale: 0.32
+  _punchRecoverySpeed: 14
+  _bannerHoldSeconds: 2.2
+  _hitFlashColor: {r: 1, g: 0.94, b: 0.48, a: 1}
+  _lowTimerColor: {r: 1, g: 0.24, b: 0.28, a: 1}
 --- !u!1 &1212202964
 GameObject:
   m_ObjectHideFlags: 0
@@ -136421,68 +136447,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1329581421}
   m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1001 &1329727602
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 2041759979}
-    m_Modifications:
-    - target: {fileID: 4490607142004331650, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
-      propertyPath: m_Name
-      value: Door
-      objectReference: {fileID: 0}
-    - target: {fileID: 8401475059317108603, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 15.52891
-      objectReference: {fileID: 0}
-    - target: {fileID: 8401475059317108603, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.022574067
-      objectReference: {fileID: 0}
-    - target: {fileID: 8401475059317108603, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -4.1878357
-      objectReference: {fileID: 0}
-    - target: {fileID: 8401475059317108603, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 8401475059317108603, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8401475059317108603, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 8401475059317108603, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8401475059317108603, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8401475059317108603, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 90
-      objectReference: {fileID: 0}
-    - target: {fileID: 8401475059317108603, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
---- !u!4 &1329727603 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8401475059317108603, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
-  m_PrefabInstance: {fileID: 1329727602}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1330096419
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -167574,6 +167538,42 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OfficeDestruction.DestructionScoreManager
   _onPropBrokenChannel: {fileID: 11400000, guid: 37b8722bda8598a408eba8a0c4bf61f5, type: 2}
   _onScoreChangedChannel: {fileID: 11400000, guid: e34fb99b9c2fbdf4394e860357696846, type: 2}
+  _enableComboMultiplier: 1
+  _comboWindowSeconds: 4
+  _hitsPerMultiplierStep: 2
+  _multiplierStep: 0.5
+  _maxMultiplier: 5
+  _rankTiers:
+  - Title: MODEL EMPLOYEE
+    Subtitle: Keep it up, Stanley.
+    MinDamage: 0
+    AccentColor: {r: 0.86, g: 0.9, b: 0.94, a: 1}
+  - Title: VERBAL WARNING
+    Subtitle: HR noticed that.
+    MinDamage: 150
+    AccentColor: {r: 1, g: 0.88, b: 0.4, a: 1}
+  - Title: WRITTEN UP
+    Subtitle: Sign on the dotted line.
+    MinDamage: 500
+    AccentColor: {r: 1, g: 0.66, b: 0.3, a: 1}
+  - Title: HR MEETING
+    Subtitle: Close the door behind you.
+    MinDamage: 1200
+    AccentColor: {r: 1, g: 0.42, b: 0.21, a: 1}
+  - Title: ESCORTED OUT
+    Subtitle: Security is on floor 3.
+    MinDamage: 2500
+    AccentColor: {r: 1, g: 0.23, b: 0.36, a: 1}
+  - Title: LAWSUIT PENDING
+    Subtitle: Legal has joined the chat.
+    MinDamage: 5000
+    AccentColor: {r: 0.9, g: 0.29, b: 0.5, a: 1}
+  - Title: STANLEY IS FIRED!
+    Subtitle: Clean out your cubicle.
+    MinDamage: 10000
+    AccentColor: {r: 1, g: 0.83, b: 0.23, a: 1}
+  _autoBootstrapPresentation: 1
+  _debugLogBreaks: 0
 --- !u!1 &1613814867
 GameObject:
   m_ObjectHideFlags: 0
@@ -169585,7 +169585,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8401475059317108603, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 39.52654
+      value: 39.341
       objectReference: {fileID: 0}
     - target: {fileID: 8401475059317108603, guid: 516d6085e4e19714490278fc0024dd0f, type: 3}
       propertyPath: m_LocalPosition.y
@@ -205062,7 +205062,6 @@ Transform:
   - {fileID: 515683794}
   - {fileID: 550276782}
   - {fileID: 1129784220}
-  - {fileID: 1329727603}
   - {fileID: 683852165}
   - {fileID: 1708180754}
   - {fileID: 801401787}
@@ -212993,63 +212992,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 69e69add3dc685c42a60aa1c329e1d74, type: 3}
---- !u!1001 &4380152921030961883
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 1400688602993618644, guid: 50af365b2ba068a4f8fc76593a4a385e, type: 3}
-      propertyPath: m_Name
-      value: SM_MeetingTable
-      objectReference: {fileID: 0}
-    - target: {fileID: 1746251447033345134, guid: 50af365b2ba068a4f8fc76593a4a385e, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 35.56
-      objectReference: {fileID: 0}
-    - target: {fileID: 1746251447033345134, guid: 50af365b2ba068a4f8fc76593a4a385e, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.66
-      objectReference: {fileID: 0}
-    - target: {fileID: 1746251447033345134, guid: 50af365b2ba068a4f8fc76593a4a385e, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 83.28
-      objectReference: {fileID: 0}
-    - target: {fileID: 1746251447033345134, guid: 50af365b2ba068a4f8fc76593a4a385e, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 1746251447033345134, guid: 50af365b2ba068a4f8fc76593a4a385e, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1746251447033345134, guid: 50af365b2ba068a4f8fc76593a4a385e, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 1746251447033345134, guid: 50af365b2ba068a4f8fc76593a4a385e, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1746251447033345134, guid: 50af365b2ba068a4f8fc76593a4a385e, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1746251447033345134, guid: 50af365b2ba068a4f8fc76593a4a385e, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: -90
-      objectReference: {fileID: 0}
-    - target: {fileID: 1746251447033345134, guid: 50af365b2ba068a4f8fc76593a4a385e, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 50af365b2ba068a4f8fc76593a4a385e, type: 3}
 --- !u!1001 &9190246004633660062
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -213137,7 +213079,6 @@ SceneRoots:
   - {fileID: 1290023905}
   - {fileID: 9190246004633660062}
   - {fileID: 383502375312406393}
-  - {fileID: 4380152921030961883}
   - {fileID: 383598250}
   - {fileID: 1691040588}
   - {fileID: 300442961}
