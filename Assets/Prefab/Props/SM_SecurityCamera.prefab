@@ -48,6 +48,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -5.512
       objectReference: {fileID: 0}
+    - target: {fileID: -5972869201728553862, guid: fc77f51148d72e84e9b5a1f868008b90, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5d93f49342600664887724c0eca01515, type: 2}
+    - target: {fileID: -2005254371454720145, guid: fc77f51148d72e84e9b5a1f868008b90, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5d93f49342600664887724c0eca01515, type: 2}
     - target: {fileID: 919132149155446097, guid: fc77f51148d72e84e9b5a1f868008b90, type: 3}
       propertyPath: m_Name
       value: SM_SecurityCamera
