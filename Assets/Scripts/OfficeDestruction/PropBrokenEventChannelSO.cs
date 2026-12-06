@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using UnityEngine;
 
 namespace OfficeDestruction
@@ -58,12 +58,38 @@ namespace OfficeDestruction
         public readonly int NewTotal;
         public readonly int Delta;
         public readonly Vector3 SourcePosition;
+        public readonly int BaseDelta;
+        public readonly int ComboCount;
+        public readonly float Multiplier;
+        public readonly int RankIndex;
+        public readonly bool RankChanged;
+        public readonly bool IsReset;
 
         public ScoreChangedEvent(int newTotal, int delta, Vector3 sourcePosition)
+            : this(newTotal, delta, delta, sourcePosition, comboCount: delta > 0 ? 1 : 0, multiplier: 1f, rankIndex: 0, rankChanged: false, isReset: newTotal == 0 && delta == 0)
+        {
+        }
+
+        public ScoreChangedEvent(
+            int newTotal,
+            int delta,
+            int baseDelta,
+            Vector3 sourcePosition,
+            int comboCount,
+            float multiplier,
+            int rankIndex,
+            bool rankChanged,
+            bool isReset)
         {
             NewTotal = newTotal;
             Delta = delta;
+            BaseDelta = baseDelta;
             SourcePosition = sourcePosition;
+            ComboCount = comboCount;
+            Multiplier = multiplier;
+            RankIndex = rankIndex;
+            RankChanged = rankChanged;
+            IsReset = isReset;
         }
     }
 
